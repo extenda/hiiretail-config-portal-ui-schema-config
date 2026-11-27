@@ -1,6 +1,6 @@
 {
   "#.label": "Checkout App: Receipt",
-  "#.description": "Split proposal B: by topic. Holds a sub-object per touchpoint: pos, sco, mpos. Prototype: not registered in CCC, so it renders but cannot be saved. Proposed IAM role: checkout-receipt-editor.",
+  "#.description": "Split proposal B: by topic. Holds a sub-object per touchpoint: pos, sco, mpos. Proposed IAM role: checkout-receipt-editor.",
   "#/properties/pos.label": "POS",
   "#/properties/pos.description": "Staffed till: the desktop Checkout App in POS mode.",
   "#/properties/pos/properties/receipt.label": "Receipt",

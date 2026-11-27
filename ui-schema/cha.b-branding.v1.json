@@ -7,57 +7,36 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Theme",
+          "label": "Training & Links",
           "elements": [
             {
-              "type": "Group",
-              "label": "Colors",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/theme/properties/colors/properties/primary"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/theme/properties/colors/properties/primaryDark"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/theme/properties/colors/properties/primaryLight"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/theme/properties/colors/properties/secondary"
-                }
-              ]
-            },
-            {
-              "type": "Group",
-              "label": "Font families",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/heading"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/default"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/monospace"
-                }
-              ]
-            },
-            {
               "type": "Control",
-              "scope": "#/properties/pos/properties/theme/properties/roundness"
+              "scope": "#/properties/pos/properties/inAppLinksEnabled",
+              "label": "Enable In-App Link Handling"
             }
           ]
         },
         {
-          "type": "Control",
-          "scope": "#/properties/pos/properties/wallpaperUri"
+          "type": "Group",
+          "label": "Wallpaper",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/pos/properties/wallpaperUri",
+              "label": "Wallpaper Image URI"
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Item Pictures",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/pos/properties/itemPicturesEnabled",
+              "label": "Show Item Pictures"
+            }
+          ]
         },
         {
           "type": "Group",
@@ -65,21 +44,88 @@
           "elements": [
             {
               "type": "Control",
-              "scope": "#/properties/pos/properties/externalLinks/properties/enabled"
+              "scope": "#/properties/pos/properties/externalLinks/properties/enabled",
+              "label": "Enable External Links"
             },
             {
               "type": "Control",
-              "scope": "#/properties/pos/properties/externalLinks/properties/links"
+              "scope": "#/properties/pos/properties/externalLinks/properties/links",
+              "label": "Links",
+              "rule": {
+                "effect": "SHOW",
+                "condition": {
+                  "scope": "#/properties/pos/properties/externalLinks/properties/enabled",
+                  "schema": {
+                    "const": true
+                  }
+                }
+              }
             }
           ]
         },
         {
-          "type": "Control",
-          "scope": "#/properties/pos/properties/inAppLinksEnabled"
-        },
-        {
-          "type": "Control",
-          "scope": "#/properties/pos/properties/itemPicturesEnabled"
+          "type": "Group",
+          "label": "Theming",
+          "elements": [
+            {
+              "type": "Group",
+              "label": "Theme",
+              "elements": [
+                {
+                  "type": "Group",
+                  "label": "Colors",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/theme/properties/colors/properties/primary",
+                      "label": "Primary"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/theme/properties/colors/properties/primaryDark",
+                      "label": "Primary dark"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/theme/properties/colors/properties/primaryLight",
+                      "label": "Primary light"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/theme/properties/colors/properties/secondary",
+                      "label": "Secondary"
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "label": "Font families",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/heading",
+                      "label": "Heading"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/default",
+                      "label": "Default"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/monospace",
+                      "label": "Monospace"
+                    }
+                  ]
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/theme/properties/roundness",
+                  "label": "Roundness"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -88,8 +134,15 @@
       "label": "Self-checkout",
       "elements": [
         {
-          "type": "Control",
-          "scope": "#/properties/sco/properties/logoUri"
+          "type": "Group",
+          "label": "Logo",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/sco/properties/logoUri",
+              "label": "Logo Image URI"
+            }
+          ]
         }
       ]
     },
@@ -99,57 +152,25 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Theme",
+          "label": "Training & Links",
           "elements": [
             {
-              "type": "Group",
-              "label": "Colors",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primary"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primaryDark"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primaryLight"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/theme/properties/colors/properties/secondary"
-                }
-              ]
-            },
-            {
-              "type": "Group",
-              "label": "Font families",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/theme/properties/fontFamilies/properties/heading"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/theme/properties/fontFamilies/properties/default"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/theme/properties/fontFamilies/properties/monospace"
-                }
-              ]
-            },
-            {
               "type": "Control",
-              "scope": "#/properties/mpos/properties/theme/properties/roundness"
+              "scope": "#/properties/mpos/properties/inAppLinksEnabled",
+              "label": "Enable In-App Link Handling"
             }
           ]
         },
         {
-          "type": "Control",
-          "scope": "#/properties/mpos/properties/wallpaperUri"
+          "type": "Group",
+          "label": "Wallpaper",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/mpos/properties/wallpaperUri",
+              "label": "Wallpaper Image URI"
+            }
+          ]
         },
         {
           "type": "Group",
@@ -157,17 +178,67 @@
           "elements": [
             {
               "type": "Control",
-              "scope": "#/properties/mpos/properties/externalLinks/properties/enabled"
+              "scope": "#/properties/mpos/properties/externalLinks/properties/enabled",
+              "label": "Enable External Links"
             },
             {
               "type": "Control",
-              "scope": "#/properties/mpos/properties/externalLinks/properties/links"
+              "scope": "#/properties/mpos/properties/externalLinks/properties/links",
+              "label": "Links",
+              "rule": {
+                "effect": "SHOW",
+                "condition": {
+                  "scope": "#/properties/mpos/properties/externalLinks/properties/enabled",
+                  "schema": {
+                    "const": true
+                  }
+                }
+              }
             }
           ]
         },
         {
-          "type": "Control",
-          "scope": "#/properties/mpos/properties/inAppLinksEnabled"
+          "type": "Group",
+          "label": "Theming",
+          "elements": [
+            {
+              "type": "Group",
+              "label": "Theme",
+              "elements": [
+                {
+                  "type": "Group",
+                  "label": "Colors",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primary",
+                      "label": "Primary"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primaryDark",
+                      "label": "Primary dark"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primaryLight",
+                      "label": "Primary light"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/theme/properties/colors/properties/secondary",
+                      "label": "Secondary"
+                    }
+                  ]
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/theme/properties/roundness",
+                  "label": "Roundness"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -176,8 +247,15 @@
       "label": "Customer display",
       "elements": [
         {
-          "type": "Control",
-          "scope": "#/properties/customerDisplay/properties/welcomeMessage"
+          "type": "Group",
+          "label": "Welcome Message",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/customerDisplay/properties/welcomeMessage",
+              "label": "Welcome Message"
+            }
+          ]
         }
       ]
     }

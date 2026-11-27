@@ -94,12 +94,18 @@
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/start",
-                  "label": "Window Start (UTC)"
+                  "label": "Window Start (UTC)",
+                  "options": {
+                    "format": "time"
+                  }
                 },
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/end",
-                  "label": "Window End (UTC)"
+                  "label": "Window End (UTC)",
+                  "options": {
+                    "format": "time"
+                  }
                 }
               ]
             },
@@ -1552,7 +1558,36 @@
             {
               "type": "Control",
               "scope": "#/properties/sco/properties/schedule/properties/days",
-              "label": "Opening hours per day"
+              "label": "Opening hours per day",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/start",
+                      "options": {
+                        "format": "time"
+                      }
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/end",
+                      "options": {
+                        "format": "time"
+                      }
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/deleted"
+                    }
+                  ]
+                }
+              }
             }
           ]
         },

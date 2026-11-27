@@ -1,6 +1,6 @@
 {
   "#.label": "Checkout App: Hardware & profile",
-  "#.description": "Split proposal B: by topic. Holds a sub-object per touchpoint: pos, sco, mpos, customerDisplay. Prototype: not registered in CCC, so it renders but cannot be saved. Proposed IAM role: checkout-profile-admin.",
+  "#.description": "Split proposal B: by topic. Holds a sub-object per touchpoint: pos, sco, mpos, customerDisplay. Proposed IAM role: checkout-profile-admin.",
   "#/properties/pos.label": "POS",
   "#/properties/pos.description": "Staffed till: the desktop Checkout App in POS mode.",
   "#/properties/pos/properties/peripherals.label": "Peripherals",

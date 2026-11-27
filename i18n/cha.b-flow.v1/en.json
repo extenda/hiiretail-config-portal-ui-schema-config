@@ -1,8 +1,6 @@
 {
   "#.label": "Checkout App: Sales flow",
-  "#.description": "Split proposal B: by topic. Holds a sub-object per touchpoint: pos, sco, mpos, customerDisplay. Prototype: not registered in CCC, so it renders but cannot be saved. Proposed IAM role: checkout-flow-editor.",
-  "#/properties/touchpoint.label": "Touchpoint",
-  "#/properties/touchpoint.description": "Which kind of workstation this value is for. Leave empty at tenant and store level so defaults for every touchpoint can be set. When set, sections that do not apply to the touchpoint are rejected.",
+  "#.description": "Split proposal B: by topic. Holds a sub-object per touchpoint: pos, sco, mpos, customerDisplay. Proposed IAM role: checkout-flow-editor.",
   "#/properties/pos.label": "POS",
   "#/properties/pos.description": "Staffed till: the desktop Checkout App in POS mode.",
   "#/properties/pos/properties/auth.label": "Authentication",

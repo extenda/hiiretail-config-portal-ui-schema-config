@@ -7,35 +7,93 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Server",
+          "label": "Checkout Engine Server",
           "elements": [
             {
               "type": "Control",
-              "scope": "#/properties/pos/properties/server/properties/host"
+              "scope": "#/properties/pos/properties/server/properties/host",
+              "label": "API Host"
             },
             {
               "type": "Control",
-              "scope": "#/properties/pos/properties/server/properties/networkCallTimeout"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Edge",
-          "elements": [
+              "scope": "#/properties/pos/properties/server/properties/networkCallTimeout",
+              "label": "Network Call Timeout (ms)"
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/pos/properties/edge/properties/host",
+              "label": "Edge Host URL"
+            },
             {
               "type": "Group",
               "label": "Offline",
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/edge/properties/offline/properties/enabled"
+                  "scope": "#/properties/pos/properties/edge/properties/offline/properties/enabled",
+                  "label": "Enabled"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Auto Update",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/pos/properties/autoUpdate/properties/channel",
+              "label": "Update Channel"
+            },
+            {
+              "type": "Label",
+              "text": "Maintenance Window"
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/start",
+                  "label": "Window Start (UTC)",
+                  "options": {
+                    "format": "time"
+                  }
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/end",
+                  "label": "Window End (UTC)",
+                  "options": {
+                    "format": "time"
+                  }
                 }
               ]
             },
             {
               "type": "Control",
-              "scope": "#/properties/pos/properties/edge/properties/host"
+              "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days",
+              "label": "Maintenance Days"
+            },
+            {
+              "type": "Label",
+              "text": "Maintenance Exclusion"
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start",
+                  "label": "Exclusion Start (UTC)"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/duration",
+                  "label": "Exclusion Duration (days)"
+                }
+              ]
             }
           ]
         },
@@ -45,49 +103,8 @@
           "elements": [
             {
               "type": "Control",
-              "scope": "#/properties/pos/properties/connect/properties/mode"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Auto update",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/autoUpdate/properties/channel"
-            },
-            {
-              "type": "Group",
-              "label": "Maintenance exclusion",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/duration"
-                }
-              ]
-            },
-            {
-              "type": "Group",
-              "label": "Maintenance window",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/start"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/end"
-                }
-              ]
+              "scope": "#/properties/pos/properties/connect/properties/mode",
+              "label": "Connection Mode"
             }
           ]
         },
@@ -97,7 +114,8 @@
           "elements": [
             {
               "type": "Control",
-              "scope": "#/properties/pos/properties/logs/properties/uploadEnabled"
+              "scope": "#/properties/pos/properties/logs/properties/uploadEnabled",
+              "label": "Enable Log Upload"
             }
           ]
         }
@@ -108,20 +126,37 @@
       "label": "Self-checkout",
       "elements": [
         {
-          "type": "Control",
-          "scope": "#/properties/sco/properties/sessionKeepAliveInterval"
-        },
-        {
           "type": "Group",
-          "label": "Lock",
+          "label": "Session & Lock",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/lock/properties/enabled"
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/lock/properties/timeout"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/sessionKeepAliveInterval",
+                  "label": "Session Keep-Alive Interval (ms)"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/lock/properties/enabled",
+                  "label": "Enable Lock Screen"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/lock/properties/timeout",
+                  "label": "Lock Screen Timeout (seconds)",
+                  "rule": {
+                    "effect": "SHOW",
+                    "condition": {
+                      "scope": "#/properties/sco/properties/lock/properties/enabled",
+                      "schema": {
+                        "const": true
+                      }
+                    }
+                  }
+                }
+              ]
             }
           ]
         }
@@ -137,21 +172,13 @@
           "elements": [
             {
               "type": "Control",
-              "scope": "#/properties/mpos/properties/server/properties/host"
+              "scope": "#/properties/mpos/properties/server/properties/host",
+              "label": "API Host"
             },
             {
               "type": "Control",
-              "scope": "#/properties/mpos/properties/server/properties/networkCallTimeout"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Payment Connect",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/connect/properties/provider"
+              "scope": "#/properties/mpos/properties/server/properties/networkCallTimeout",
+              "label": "Network Call Timeout (ms)"
             }
           ]
         },
@@ -161,7 +188,19 @@
           "elements": [
             {
               "type": "Control",
-              "scope": "#/properties/mpos/properties/autoUpdate/properties/channel"
+              "scope": "#/properties/mpos/properties/autoUpdate/properties/channel",
+              "label": "Update Channel"
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Payment Connect",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/mpos/properties/connect/properties/provider",
+              "label": "Soft Terminal Provider"
             }
           ]
         },
@@ -171,7 +210,8 @@
           "elements": [
             {
               "type": "Control",
-              "scope": "#/properties/mpos/properties/logs/properties/uploadEnabled"
+              "scope": "#/properties/mpos/properties/logs/properties/uploadEnabled",
+              "label": "Enable Log Upload"
             }
           ]
         }

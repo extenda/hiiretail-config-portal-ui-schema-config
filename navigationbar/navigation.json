@@ -58,6 +58,20 @@
                     "path": "/cha.settings.v2"
                 },
                 {
+                    "id": "cha.settings.v2",
+                    "label": "Infra",
+                    "type": "kind",
+                    "order": 1,
+                    "path": "/cha.settings.v2-infra"
+                },
+                {
+                    "id": "cha.settings.v2",
+                    "label": "Branding",
+                    "type": "kind",
+                    "order": 1,
+                    "path": "/cha.settings.v2-branding"
+                },
+                {
                     "id": "cha.pos-layout.preview",
                     "label": "POS buttons and layout (preview)",
                     "type": "kind",

@@ -10,34 +10,44 @@
           "label": "Receipt",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/receipt/properties/clearTimeout"
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/receipt/properties/displayInvalidatedItems"
-            },
-            {
-              "type": "Group",
-              "label": "Layout",
+              "type": "HorizontalLayout",
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/receipt/properties/layout/properties/identifierType"
+                  "scope": "#/properties/pos/properties/receipt/properties/clearTimeout",
+                  "label": "Clear Timeout (ms)"
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes"
+                  "scope": "#/properties/pos/properties/receipt/properties/roundedAmountDue",
+                  "label": "Show Rounded Amount Due"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/receipt/properties/displayInvalidatedItems",
+                  "label": "Show Voided Items"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/receipt/properties/linkedPromotionsIndicatorEnabled",
+                  "label": "Show Linked Promotion Indicators"
                 }
               ]
             },
             {
               "type": "Control",
-              "scope": "#/properties/pos/properties/receipt/properties/linkedPromotionsIndicatorEnabled"
+              "scope": "#/properties/pos/properties/receipt/properties/layout/properties/identifierType",
+              "label": "Item Identifier Type"
             },
             {
               "type": "Control",
-              "scope": "#/properties/pos/properties/receipt/properties/roundedAmountDue"
+              "scope": "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes",
+              "label": "Visible Item Attributes"
             }
           ]
         }
@@ -52,18 +62,14 @@
           "label": "Receipt",
           "elements": [
             {
-              "type": "Group",
-              "label": "Receipt",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/receipt/properties/layout/properties/identifierType"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes"
-                }
-              ]
+              "type": "Control",
+              "scope": "#/properties/sco/properties/receipt/properties/layout/properties/identifierType",
+              "label": "Item Identifier Type"
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes",
+              "label": "Visible Item Attributes"
             }
           ]
         }
@@ -78,34 +84,44 @@
           "label": "Receipt",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/receipt/properties/clearTimeout"
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/receipt/properties/displayInvalidatedItems"
-            },
-            {
-              "type": "Group",
-              "label": "Layout",
+              "type": "HorizontalLayout",
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType"
+                  "scope": "#/properties/mpos/properties/receipt/properties/clearTimeout",
+                  "label": "Clear Timeout (ms)"
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes"
+                  "scope": "#/properties/mpos/properties/receipt/properties/roundedAmountDue",
+                  "label": "Show Rounded Amount Due"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/receipt/properties/displayInvalidatedItems",
+                  "label": "Show Voided Items"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/receipt/properties/linkedPromotionsIndicatorEnabled",
+                  "label": "Show Linked Promotion Indicators"
                 }
               ]
             },
             {
               "type": "Control",
-              "scope": "#/properties/mpos/properties/receipt/properties/linkedPromotionsIndicatorEnabled"
+              "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType",
+              "label": "Item Identifier Type"
             },
             {
               "type": "Control",
-              "scope": "#/properties/mpos/properties/receipt/properties/roundedAmountDue"
+              "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes",
+              "label": "Visible Item Attributes"
             }
           ]
         }
