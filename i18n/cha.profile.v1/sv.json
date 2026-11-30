@@ -1,6 +1,6 @@
 {
   "#.label": "Checkout App: Hårdvara och profil",
-  "#.description": "Uppdelningsförslag B: per ämne. Har ett delobjekt per kontaktpunkt: pos, sco, mpos, customerDisplay. Föreslagen IAM-roll: checkout-profile-admin.",
+  "#.description": "Hårdvara och arbetsstationsprofil: kringutrustning, appfönster och zoom, driftläge, språk och träningsläge. Med en del per kontaktpunkt: POS, självutcheckning, mobil POS och kunddisplay.",
   "#/properties/pos.label": "POS",
   "#/properties/pos.description": "Bemannad kassa: Checkout App för dator i POS-läge.",
   "#/properties/pos/properties/peripherals.label": "Kringutrustning",

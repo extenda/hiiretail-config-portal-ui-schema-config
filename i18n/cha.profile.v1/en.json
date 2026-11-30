@@ -1,6 +1,6 @@
 {
   "#.label": "Checkout App: Hardware & profile",
-  "#.description": "Split proposal B: by topic. Holds a sub-object per touchpoint: pos, sco, mpos, customerDisplay. Proposed IAM role: checkout-profile-admin.",
+  "#.description": "Hardware and workstation profile: peripherals, app window and zoom, operating mode, language and training mode. With a section per touchpoint: POS, self-checkout, mobile POS and customer display.",
   "#/properties/pos.label": "POS",
   "#/properties/pos.description": "Staffed till: the desktop Checkout App in POS mode.",
   "#/properties/pos/properties/peripherals.label": "Peripherals",

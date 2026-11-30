@@ -1,6 +1,6 @@
 {
   "#.label": "Checkout App: Infrastructure",
-  "#.description": "Split proposal B: by topic. Holds a sub-object per touchpoint: pos, sco, mpos. Proposed IAM role: checkout-infra-admin.",
+  "#.description": "Connections to back-end services (Checkout Engine server, Edge, payment providers), software updates and log upload. With a section per touchpoint: POS, self-checkout and mobile POS.",
   "#/properties/pos.label": "POS",
   "#/properties/pos.description": "Staffed till: the desktop Checkout App in POS mode.",
   "#/properties/pos/properties/server.label": "Server",

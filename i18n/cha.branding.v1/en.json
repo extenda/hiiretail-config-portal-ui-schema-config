@@ -1,6 +1,6 @@
 {
   "#.label": "Checkout App: Branding",
-  "#.description": "Split proposal B: by topic. Holds a sub-object per touchpoint: pos, sco, mpos, customerDisplay. Proposed IAM role: checkout-branding-editor.",
+  "#.description": "Look and feel: theme colors and fonts, wallpaper and logo, item pictures, links and the customer display welcome message. With a section per touchpoint: POS, self-checkout, mobile POS and customer display.",
   "#/properties/pos.label": "POS",
   "#/properties/pos.description": "Staffed till: the desktop Checkout App in POS mode.",
   "#/properties/pos/properties/theme.label": "Theme",

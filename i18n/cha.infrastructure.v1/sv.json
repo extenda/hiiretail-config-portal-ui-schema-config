@@ -1,6 +1,6 @@
 {
   "#.label": "Checkout App: Infrastruktur",
-  "#.description": "Uppdelningsförslag B: per ämne. Har ett delobjekt per kontaktpunkt: pos, sco, mpos. Föreslagen IAM-roll: checkout-infra-admin.",
+  "#.description": "Anslutningar till bakomliggande tjänster (Checkout Engine-server, Edge, betalleverantörer), programuppdateringar och logguppladdning. Med en del per kontaktpunkt: POS, självutcheckning och mobil POS.",
   "#/properties/pos.label": "POS",
   "#/properties/pos.description": "Bemannad kassa: Checkout App för dator i POS-läge.",
   "#/properties/pos/properties/server.label": "Server",

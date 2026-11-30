@@ -1,6 +1,6 @@
 {
   "#.label": "Checkout App: Sales flow",
-  "#.description": "Split proposal B: by topic. Holds a sub-object per touchpoint: pos, sco, mpos, customerDisplay. Proposed IAM role: checkout-flow-editor.",
+  "#.description": "Sales flow: login and lock, transactions, prompts, PLU, customer orders, searches, keyboard shortcuts, bags, schedule and loyalty. With a section per touchpoint: POS, self-checkout, mobile POS and customer display.",
   "#/properties/pos.label": "POS",
   "#/properties/pos.description": "Staffed till: the desktop Checkout App in POS mode.",
   "#/properties/pos/properties/auth.label": "Authentication",
