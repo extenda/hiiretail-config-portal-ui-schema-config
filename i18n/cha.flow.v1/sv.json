@@ -531,6 +531,8 @@
   "#/properties/sco/properties/prompt/properties/keyboardOverrides/items.description": "Tangentbordstypen som används för dialogkoden.",
   "#/properties/sco/properties/paymentMenuSettings/items.description": "Inställningar för ett betalmenykommando i SCO-läge.",
   "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items.description": "Tangentbordstypen som används för dialogkoden.",
+  "#/properties/sco/properties/bags/properties/decreaseEnabled.label": "Tillåt minskning av antal kassar",
+  "#/properties/sco/properties/bags/properties/decreaseEnabled.description": "Aktiverar knappen för att minska antalet kassar i SCO-läge.",
   "#/properties/pos/properties/transactions/properties/auth.iam": "IAM",
   "#/properties/pos/properties/transactions/properties/auth.ocms": "OCMS",
   "#/properties/mpos/properties/transactions/properties/auth.iam": "IAM",

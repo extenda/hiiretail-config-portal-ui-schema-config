@@ -531,6 +531,8 @@
   "#/properties/sco/properties/prompt/properties/keyboardOverrides/items.description": "Specifies the keyboard type override for the corresponding prompt code.",
   "#/properties/sco/properties/paymentMenuSettings/items.description": "Settings for a payment menu command in SCO mode.",
   "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items.description": "Specifies the keyboard type override for the corresponding prompt code.",
+  "#/properties/sco/properties/bags/properties/decreaseEnabled.label": "Decrease enabled",
+  "#/properties/sco/properties/bags/properties/decreaseEnabled.description": "Enables the decrease button for bag quantity in SCO mode.",
   "#/properties/pos/properties/transactions/properties/auth.iam": "IAM",
   "#/properties/pos/properties/transactions/properties/auth.ocms": "OCMS",
   "#/properties/mpos/properties/transactions/properties/auth.iam": "IAM",

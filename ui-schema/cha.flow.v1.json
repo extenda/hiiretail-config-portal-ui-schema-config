@@ -576,6 +576,16 @@
                 },
                 {
                   "type": "Control",
+                  "scope": "#/properties/sco/properties/bags/properties/decreaseEnabled",
+                  "label": "Decrease enabled"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
                   "scope": "#/properties/sco/properties/plu/properties/enabled",
                   "label": "Enable PLU"
                 },
@@ -888,6 +898,17 @@
         },
         {
           "type": "Group",
+          "label": "Item details",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/sco/properties/itemDetails/properties/voidItemEnabled",
+              "label": "Void item enabled"
+            }
+          ]
+        },
+        {
+          "type": "Group",
           "label": "Payment menu settings",
           "elements": [
             {
@@ -914,16 +935,6 @@
                   ]
                 }
               }
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Item details",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/itemDetails/properties/voidItemEnabled"
             }
           ]
         }
