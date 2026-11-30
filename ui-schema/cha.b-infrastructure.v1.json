@@ -10,28 +10,32 @@
           "label": "Checkout Engine Server",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/server/properties/host",
-              "label": "API Host"
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/server/properties/networkCallTimeout",
-              "label": "Network Call Timeout (ms)"
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/edge/properties/host",
-              "label": "Edge Host URL"
-            },
-            {
-              "type": "Group",
-              "label": "Offline",
+              "type": "HorizontalLayout",
               "elements": [
                 {
                   "type": "Control",
+                  "scope": "#/properties/pos/properties/server/properties/host",
+                  "label": "API Host"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/server/properties/networkCallTimeout",
+                  "label": "Network Call Timeout (ms)"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/edge/properties/host",
+                  "label": "Edge Host URL"
+                },
+                {
+                  "type": "Control",
                   "scope": "#/properties/pos/properties/edge/properties/offline/properties/enabled",
-                  "label": "Enabled"
+                  "label": "Offline enabled"
                 }
               ]
             }
@@ -42,17 +46,13 @@
           "label": "Auto Update",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/autoUpdate/properties/channel",
-              "label": "Update Channel"
-            },
-            {
-              "type": "Label",
-              "text": "Maintenance Window"
-            },
-            {
               "type": "HorizontalLayout",
               "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/autoUpdate/properties/channel",
+                  "label": "Update Channel"
+                },
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/start",
@@ -74,7 +74,18 @@
             {
               "type": "Control",
               "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days",
-              "label": "Maintenance Days"
+              "label": "Maintenance Days",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "Label",
@@ -102,9 +113,22 @@
           "label": "Payment Connect",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/connect/properties/mode",
-              "label": "Connection Mode"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/connect/properties/mode",
+                  "label": "Connection Mode"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             }
           ]
         },
@@ -171,14 +195,19 @@
           "label": "Checkout Engine Server",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/server/properties/host",
-              "label": "API Host"
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/server/properties/networkCallTimeout",
-              "label": "Network Call Timeout (ms)"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/server/properties/host",
+                  "label": "API Host"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/server/properties/networkCallTimeout",
+                  "label": "Network Call Timeout (ms)"
+                }
+              ]
             }
           ]
         },
@@ -187,9 +216,22 @@
           "label": "Auto Update",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/autoUpdate/properties/channel",
-              "label": "Update Channel"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/autoUpdate/properties/channel",
+                  "label": "Update Channel"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             }
           ]
         },
@@ -198,9 +240,22 @@
           "label": "Payment Connect",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/connect/properties/provider",
-              "label": "Soft Terminal Provider"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/connect/properties/provider",
+                  "label": "Soft Terminal Provider"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             }
           ]
         },

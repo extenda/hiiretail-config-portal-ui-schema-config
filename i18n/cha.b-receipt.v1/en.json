@@ -49,5 +49,12 @@
   "#/properties/mpos/properties/receipt/properties/roundedAmountDue.description": "When true, the app displays the rounded amount due.",
   "POS": "POS",
   "Self-checkout": "Self-checkout",
-  "Mobile POS": "Mobile POS"
+  "Mobile POS": "Mobile POS",
+  "Receipt": "Receipt",
+  "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribute",
+  "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "The value. A store or workstation removes it by this value.",
+  "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribute",
+  "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "The value. A store or workstation removes it by this value.",
+  "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribute",
+  "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "The value. A store or workstation removes it by this value."
 }

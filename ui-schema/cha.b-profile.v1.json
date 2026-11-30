@@ -33,7 +33,7 @@
         },
         {
           "type": "Group",
-          "label": "Training & Links",
+          "label": "Training mode",
           "elements": [
             {
               "type": "Control",
@@ -191,32 +191,31 @@
                   "type": "Control",
                   "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/cashdrawerLogicalName",
                   "label": "Cash Drawer Logical Name"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/cashchanger/properties/enabled",
-                  "label": "Enable Cash Changer"
                 }
               ]
             },
             {
-              "type": "Group",
-              "label": "System printer",
+              "type": "Control",
+              "scope": "#/properties/pos/properties/peripherals/properties/cashchanger/properties/enabled",
+              "label": "Enable Cash Changer"
+            },
+            {
+              "type": "HorizontalLayout",
               "elements": [
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/enabled",
-                  "label": "Enabled"
+                  "label": "System printer enabled"
                 },
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/logicalName",
-                  "label": "Logical name"
+                  "label": "System printer logical name"
                 },
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/timeout",
-                  "label": "Timeout"
+                  "label": "System printer timeout"
                 }
               ]
             },
@@ -225,95 +224,102 @@
               "label": "ITAB",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/enabled",
-                  "label": "Enabled"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/model",
-                  "label": "Model"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/host",
-                  "label": "Host"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/port",
-                  "label": "Port"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/messageTimeoutMilliseconds",
-                  "label": "Message timeout milliseconds"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/responseTimeoutMilliseconds",
-                  "label": "Response timeout milliseconds"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/connectionTimeout",
-                  "label": "Connection timeout"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/connectionReconnectTime",
-                  "label": "Connection reconnect time"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/highestApiVersion",
-                  "label": "Highest API version"
-                },
-                {
-                  "type": "Group",
-                  "label": "Loss prevention",
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
                       "type": "Control",
-                      "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/lossPrevention/properties/enabled",
+                      "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/enabled",
                       "label": "Enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/model",
+                      "label": "Model"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/host",
+                      "label": "Host"
                     }
                   ]
                 },
                 {
-                  "type": "Group",
-                  "label": "Exit gate",
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/port",
+                      "label": "Port"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/messageTimeoutMilliseconds",
+                      "label": "Message timeout milliseconds"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/responseTimeoutMilliseconds",
+                      "label": "Response timeout milliseconds"
+                    }
+                  ]
+                },
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/connectionTimeout",
+                      "label": "Connection timeout"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/connectionReconnectTime",
+                      "label": "Connection reconnect time"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/highestApiVersion",
+                      "label": "Highest API version"
+                    }
+                  ]
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/lossPrevention/properties/enabled",
+                  "label": "Loss prevention enabled"
+                },
+                {
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
                       "type": "Control",
                       "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate/properties/enabled",
-                      "label": "Enabled"
+                      "label": "Exit gate enabled"
                     },
                     {
                       "type": "Control",
                       "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate/properties/host",
-                      "label": "Host"
+                      "label": "Exit gate host"
                     },
                     {
                       "type": "Control",
                       "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate/properties/port",
-                      "label": "Port"
+                      "label": "Exit gate port"
                     }
                   ]
                 },
                 {
-                  "type": "Group",
-                  "label": "Light tower",
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
                       "type": "Control",
                       "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/lightTower/properties/enabled",
-                      "label": "Enabled"
+                      "label": "Light tower enabled"
                     },
                     {
                       "type": "Control",
                       "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/lightTower/properties/serialPort",
-                      "label": "Serial port"
+                      "label": "Light tower serial port"
                     }
                   ]
                 }
@@ -324,29 +330,74 @@
               "label": "Line display",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/enabled",
-                  "label": "Enabled"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/columns",
-                  "label": "Columns"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/rows",
-                  "label": "Rows"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/enabled",
+                      "label": "Enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/columns",
+                      "label": "Columns"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/rows",
+                      "label": "Rows"
+                    }
+                  ]
                 },
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/thankYou",
-                  "label": "Thank you"
+                  "label": "Thank you",
+                  "options": {
+                    "detail": {
+                      "type": "VerticalLayout",
+                      "elements": [
+                        {
+                          "type": "HorizontalLayout",
+                          "elements": [
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/id"
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/text"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  }
                 },
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome",
-                  "label": "Welcome"
+                  "label": "Welcome",
+                  "options": {
+                    "detail": {
+                      "type": "VerticalLayout",
+                      "elements": [
+                        {
+                          "type": "HorizontalLayout",
+                          "elements": [
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/id"
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/text"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  }
                 }
               ]
             }
@@ -399,13 +450,13 @@
                   "type": "Control",
                   "scope": "#/properties/sco/properties/attendant/properties/enabled",
                   "label": "Enable Attendant Feature"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/sslp/properties/enabled",
-                  "label": "Enable SSLP"
                 }
               ]
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/sco/properties/sslp/properties/enabled",
+              "label": "Enable SSLP"
             }
           ]
         },
@@ -438,7 +489,7 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Training & Links",
+          "label": "Training mode",
           "elements": [
             {
               "type": "Control",
@@ -481,20 +532,25 @@
               ]
             },
             {
-              "type": "Group",
-              "label": "Camera scanner",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/enabled",
-                  "label": "Enabled"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts",
-                  "label": "Whitelisted prompts"
+              "type": "Control",
+              "scope": "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/enabled",
+              "label": "Camera scanner enabled"
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts",
+              "label": "Whitelisted prompts",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
                 }
-              ]
+              }
             }
           ]
         },

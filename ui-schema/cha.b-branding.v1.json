@@ -7,7 +7,7 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Training & Links",
+          "label": "In-app links",
           "elements": [
             {
               "type": "Control",
@@ -59,6 +59,43 @@
                     "const": true
                   }
                 }
+              },
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/url"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/name"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/shareAuthorizationToken"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/shareRetailInformation"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
           ]
@@ -69,11 +106,10 @@
           "elements": [
             {
               "type": "Group",
-              "label": "Theme",
+              "label": "Colors",
               "elements": [
                 {
-                  "type": "Group",
-                  "label": "Colors",
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
                       "type": "Control",
@@ -96,10 +132,15 @@
                       "label": "Secondary"
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Font families",
+              "elements": [
                 {
-                  "type": "Group",
-                  "label": "Font families",
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
                       "type": "Control",
@@ -117,11 +158,24 @@
                       "label": "Monospace"
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/theme/properties/roundness",
                   "label": "Roundness"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
                 }
               ]
             }
@@ -152,7 +206,7 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Training & Links",
+          "label": "In-app links",
           "elements": [
             {
               "type": "Control",
@@ -193,6 +247,43 @@
                     "const": true
                   }
                 }
+              },
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/url"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/name"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/shareAuthorizationToken"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/shareRetailInformation"
+                        }
+                      ]
+                    }
+                  ]
+                }
               }
             }
           ]
@@ -203,11 +294,10 @@
           "elements": [
             {
               "type": "Group",
-              "label": "Theme",
+              "label": "Colors",
               "elements": [
                 {
-                  "type": "Group",
-                  "label": "Colors",
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
                       "type": "Control",
@@ -230,11 +320,24 @@
                       "label": "Secondary"
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
                 {
                   "type": "Control",
                   "scope": "#/properties/mpos/properties/theme/properties/roundness",
                   "label": "Roundness"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
                 }
               ]
             }

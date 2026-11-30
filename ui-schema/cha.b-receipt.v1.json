@@ -40,14 +40,38 @@
               ]
             },
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/receipt/properties/layout/properties/identifierType",
-              "label": "Item Identifier Type"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/receipt/properties/layout/properties/identifierType",
+                  "label": "Item Identifier Type"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             },
             {
               "type": "Control",
               "scope": "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes",
-              "label": "Visible Item Attributes"
+              "label": "Visible Item Attributes",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
+                }
+              }
             }
           ]
         }
@@ -62,14 +86,38 @@
           "label": "Receipt",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/receipt/properties/layout/properties/identifierType",
-              "label": "Item Identifier Type"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/receipt/properties/layout/properties/identifierType",
+                  "label": "Item Identifier Type"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             },
             {
               "type": "Control",
               "scope": "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes",
-              "label": "Visible Item Attributes"
+              "label": "Visible Item Attributes",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
+                }
+              }
             }
           ]
         }
@@ -114,14 +162,38 @@
               ]
             },
             {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType",
-              "label": "Item Identifier Type"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType",
+                  "label": "Item Identifier Type"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             },
             {
               "type": "Control",
               "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes",
-              "label": "Visible Item Attributes"
+              "label": "Visible Item Attributes",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
+                }
+              }
             }
           ]
         }

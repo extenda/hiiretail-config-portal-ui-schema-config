@@ -10,9 +10,21 @@
           "label": "Customer Orders",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/customerOrder",
-              "label": "Customer Order Settings"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/customerOrder/properties/enabled"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/customerOrder/properties/searchEnabled"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/customerOrder/properties/cancelAllowed"
+                }
+              ]
             }
           ]
         },
@@ -50,8 +62,7 @@
               ]
             },
             {
-              "type": "Group",
-              "label": "Search",
+              "type": "HorizontalLayout",
               "elements": [
                 {
                   "type": "Control",
@@ -194,7 +205,31 @@
             {
               "type": "Control",
               "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/additionalItemProperties",
-              "label": "Facet Search Additional properties"
+              "label": "Facet Search Additional properties",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/displayName"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/enabled"
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "HorizontalLayout",
@@ -256,7 +291,27 @@
             {
               "type": "Control",
               "scope": "#/properties/pos/properties/prompt/properties/keyboardOverrides",
-              "label": "Keyboard overrides"
+              "label": "Keyboard overrides",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/keyboardType"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
             }
           ]
         },
@@ -287,12 +342,94 @@
             {
               "type": "Control",
               "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/menuCommand",
-              "label": "Menu command"
+              "label": "Menu command",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/keyCode"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/ctrlKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "Control",
               "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem",
-              "label": "Add item"
+              "label": "Add item",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/keyCode"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/ctrlKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "HorizontalLayout",
@@ -361,19 +498,35 @@
           "label": "On-Screen Keyboard",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/osk/properties/visibility",
-              "label": "Keyboard Visibility"
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/osk/properties/suggestions/properties/enabled",
-              "label": "Enable Word Suggestions"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/osk/properties/visibility",
+                  "label": "Keyboard Visibility"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/osk/properties/suggestions/properties/enabled",
+                  "label": "Enable Word Suggestions"
+                }
+              ]
             },
             {
               "type": "Control",
               "scope": "#/properties/pos/properties/osk/properties/suggestions/properties/items",
-              "label": "Suggestion Items"
+              "label": "Suggestion Items",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
+                }
+              }
             }
           ]
         },
@@ -436,7 +589,35 @@
             {
               "type": "Control",
               "scope": "#/properties/sco/properties/bags/properties/items",
-              "label": "Bags"
+              "label": "Bags",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/ean"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/title"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/imageUrl"
+                    }
+                  ]
+                }
+              }
             }
           ]
         },
@@ -481,9 +662,22 @@
           "label": "Schedule",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/schedule/properties/logoutTimeout",
-              "label": "Logout Timeout (minutes)"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/schedule/properties/logoutTimeout",
+                  "label": "Logout Timeout (minutes)"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             },
             {
               "type": "Control",
@@ -494,22 +688,27 @@
                   "type": "VerticalLayout",
                   "elements": [
                     {
-                      "type": "Control",
-                      "scope": "#/properties/id"
-                    },
-                    {
-                      "type": "Control",
-                      "scope": "#/properties/start",
-                      "options": {
-                        "format": "time"
-                      }
-                    },
-                    {
-                      "type": "Control",
-                      "scope": "#/properties/end",
-                      "options": {
-                        "format": "time"
-                      }
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/start",
+                          "options": {
+                            "format": "time"
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/end",
+                          "options": {
+                            "format": "time"
+                          }
+                        }
+                      ]
                     }
                   ]
                 }
@@ -524,12 +723,47 @@
             {
               "type": "Control",
               "scope": "#/properties/sco/properties/prompt/properties/whitelistedPrompts",
-              "label": "Whitelisted Prompts"
+              "label": "Whitelisted Prompts",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/whitelisted"
+                    }
+                  ]
+                }
+              }
             },
             {
               "type": "Control",
               "scope": "#/properties/sco/properties/prompt/properties/keyboardOverrides",
-              "label": "Keyboard overrides"
+              "label": "Keyboard overrides",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/keyboardType"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
             }
           ]
         },
@@ -659,7 +893,27 @@
             {
               "type": "Control",
               "scope": "#/properties/sco/properties/paymentMenuSettings",
-              "label": "Payment menu settings"
+              "label": "Payment menu settings",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/imageUrl"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
             }
           ]
         },
@@ -684,9 +938,21 @@
           "label": "Customer Orders",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/customerOrder",
-              "label": "Customer Order Settings"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/customerOrder/properties/enabled"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/customerOrder/properties/searchEnabled"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/customerOrder/properties/cancelAllowed"
+                }
+              ]
             }
           ]
         },
@@ -724,8 +990,7 @@
               ]
             },
             {
-              "type": "Group",
-              "label": "Search",
+              "type": "HorizontalLayout",
               "elements": [
                 {
                   "type": "Control",
@@ -824,7 +1089,27 @@
             {
               "type": "Control",
               "scope": "#/properties/mpos/properties/prompt/properties/keyboardOverrides",
-              "label": "Keyboard overrides"
+              "label": "Keyboard overrides",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/keyboardType"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
             }
           ]
         }

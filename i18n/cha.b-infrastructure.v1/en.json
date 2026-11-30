@@ -13,7 +13,7 @@
   "#/properties/pos/properties/edge.description": "Edge settings.",
   "#/properties/pos/properties/edge/properties/offline.label": "Offline",
   "#/properties/pos/properties/edge/properties/offline.description": "This is a definition of the offline settings.",
-  "#/properties/pos/properties/edge/properties/offline/properties/enabled.label": "Enabled",
+  "#/properties/pos/properties/edge/properties/offline/properties/enabled.label": "Offline enabled",
   "#/properties/pos/properties/edge/properties/offline/properties/enabled.description": "Enables offline integration. When enabled, losing connection to the Edge host will make the app switch to the offline local solution. Only works when the Edge host is configured. Not supported on mobile devices.",
   "#/properties/pos/properties/edge/properties/host.label": "Edge Host URL",
   "#/properties/pos/properties/edge/properties/host.description": "Edge host URL. Allows the application to switch to the Edge solution offline.",
@@ -26,7 +26,7 @@
   "#/properties/pos/properties/autoUpdate/properties/channel.label": "Update Channel",
   "#/properties/pos/properties/autoUpdate/properties/channel.description": "The channel for the update. Customers must use only the preview and stable channels - internal is reserved. All new updates will appear in the preview channel before being promoted to the stable channel. A preview channel will get preview and stable updates. A stable channel will get only stable updates. Customers are encouraged to setup a few tills on the preview channels to test drive new updates before being promoted to stable.",
   "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion.label": "Maintenance exclusion",
-  "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion.description": "The maintenance exclusion window for the update. The exclusion maintenance period takes precedence over any scheduled maintenance window. Maximum of 30 days allowed. The exlusion window is applied only for stable channel and only for major and minor updates(semantic versioning).",
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion.description": "The maintenance exclusion window for the update. The exclusion maintenance period takes precedence over any scheduled maintenance window. Maximum of 30 days allowed. The exclusion window is applied only for stable channel and only for major and minor updates(semantic versioning).",
   "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start.label": "Exclusion Start (UTC)",
   "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start.description": "The start date and time of the maintenance exclusion. Specify in the UTC time zone.",
   "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/duration.label": "Exclusion Duration (days)",
@@ -75,5 +75,13 @@
   "#/properties/mpos/properties/logs/properties/uploadEnabled.description": "Indicates if the logs should be uploaded to the server. This also enables the logs button in the settings drawer.",
   "POS": "POS",
   "Self-checkout": "Self-checkout",
-  "Mobile POS": "Mobile POS"
+  "Mobile POS": "Mobile POS",
+  "Checkout Engine Server": "Checkout Engine Server",
+  "Auto Update": "Auto Update",
+  "Maintenance Exclusion": "Maintenance Exclusion",
+  "Payment Connect": "Payment Connect",
+  "Log Upload": "Log Upload",
+  "Session & Lock": "Session & Lock",
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days/items/properties/id.label": "Day",
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days/items/properties/id.description": "One of the choices. Unticking it removes the entry."
 }
