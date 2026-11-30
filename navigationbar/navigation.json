@@ -750,6 +750,81 @@
                     "order": 0
                 }
             ]
+        },
+        {
+            "id": "others",
+            "label": "Others",
+            "type": "group",
+            "order": 20,
+            "icon": "more_horiz",
+            "children": [
+                {
+                    "id": "others-plu",
+                    "label": "PLU",
+                    "type": "app",
+                    "appId": "plu",
+                    "order": 0,
+                    "icon": "local_offer",
+                    "permissions": [
+                        "ccc.configuration.get"
+                    ]
+                },
+                {
+                    "id": "others-receipt-layout",
+                    "label": "Receipt Layout",
+                    "type": "app",
+                    "appId": "receipt-layout",
+                    "order": 1,
+                    "icon": "receipt_outlined",
+                    "permissions": [
+                        "ccc.configuration.get"
+                    ]
+                },
+                {
+                    "id": "others-exchange-rates",
+                    "label": "Exchange rates",
+                    "type": "app",
+                    "appId": "exchange-rates",
+                    "order": 2,
+                    "icon": "currency_exchange",
+                    "permissions": [
+                        "ccc.configuration.get"
+                    ]
+                },
+                {
+                    "id": "others-currencies",
+                    "label": "Currencies",
+                    "type": "app",
+                    "appId": "currencies",
+                    "order": 3,
+                    "icon": "payments_outlined",
+                    "permissions": [
+                        "ccc.configuration.get"
+                    ]
+                },
+                {
+                    "id": "others-ccc-history",
+                    "label": "CCC history",
+                    "type": "app",
+                    "appId": "ccc-history",
+                    "order": 4,
+                    "icon": "history",
+                    "permissions": [
+                        "ccc.configuration.get"
+                    ]
+                },
+                {
+                    "id": "others-surveys",
+                    "label": "Surveys",
+                    "type": "app",
+                    "appId": "surveys",
+                    "order": 5,
+                    "icon": "poll_outlined",
+                    "permissions": [
+                        "css.survey.read"
+                    ]
+                }
+            ]
         }
     ]
 }
