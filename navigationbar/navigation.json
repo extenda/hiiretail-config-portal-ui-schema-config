@@ -814,10 +814,10 @@
                     ]
                 },
                 {
-                    "id": "others-surveys",
+                    "id": "others-survey-ui",
                     "label": "Surveys",
                     "type": "app",
-                    "appId": "surveys",
+                    "appId": "survey-ui",
                     "order": 5,
                     "icon": "poll_outlined",
                     "permissions": [
