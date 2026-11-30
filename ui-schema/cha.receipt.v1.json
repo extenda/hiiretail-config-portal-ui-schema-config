@@ -1,0 +1,203 @@
+{
+  "type": "Categorization",
+  "elements": [
+    {
+      "type": "Category",
+      "label": "POS",
+      "elements": [
+        {
+          "type": "Group",
+          "label": "Receipt",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/receipt/properties/clearTimeout",
+                  "label": "Clear Timeout (ms)"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/receipt/properties/roundedAmountDue",
+                  "label": "Show Rounded Amount Due"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/receipt/properties/displayInvalidatedItems",
+                  "label": "Show Voided Items"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/receipt/properties/linkedPromotionsIndicatorEnabled",
+                  "label": "Show Linked Promotion Indicators"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/receipt/properties/layout/properties/identifierType",
+                  "label": "Item Identifier Type"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes",
+              "label": "Visible Item Attributes",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Category",
+      "label": "Self-checkout",
+      "elements": [
+        {
+          "type": "Group",
+          "label": "Receipt",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/receipt/properties/layout/properties/identifierType",
+                  "label": "Item Identifier Type"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes",
+              "label": "Visible Item Attributes",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Category",
+      "label": "Mobile POS",
+      "elements": [
+        {
+          "type": "Group",
+          "label": "Receipt",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/receipt/properties/clearTimeout",
+                  "label": "Clear Timeout (ms)"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/receipt/properties/roundedAmountDue",
+                  "label": "Show Rounded Amount Due"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/receipt/properties/displayInvalidatedItems",
+                  "label": "Show Voided Items"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/receipt/properties/linkedPromotionsIndicatorEnabled",
+                  "label": "Show Linked Promotion Indicators"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType",
+                  "label": "Item Identifier Type"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes",
+              "label": "Visible Item Attributes",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

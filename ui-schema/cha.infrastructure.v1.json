@@ -1,0 +1,276 @@
+{
+  "type": "Categorization",
+  "elements": [
+    {
+      "type": "Category",
+      "label": "POS",
+      "elements": [
+        {
+          "type": "Group",
+          "label": "Checkout Engine Server",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/server/properties/host",
+                  "label": "API Host"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/server/properties/networkCallTimeout",
+                  "label": "Network Call Timeout (ms)"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/edge/properties/host",
+                  "label": "Edge Host URL"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/edge/properties/offline/properties/enabled",
+                  "label": "Offline enabled"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Auto Update",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/autoUpdate/properties/channel",
+                  "label": "Update Channel"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/start",
+                  "label": "Window Start (UTC)",
+                  "options": {
+                    "format": "time"
+                  }
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/end",
+                  "label": "Window End (UTC)",
+                  "options": {
+                    "format": "time"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days",
+              "label": "Maintenance Days",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "Label",
+              "text": "Maintenance Exclusion"
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start",
+                  "label": "Exclusion Start (UTC)"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/duration",
+                  "label": "Exclusion Duration (days)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Payment Connect",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/connect/properties/mode",
+                  "label": "Connection Mode"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Log Upload",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/pos/properties/logs/properties/uploadEnabled",
+              "label": "Enable Log Upload"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Category",
+      "label": "Self-checkout",
+      "elements": [
+        {
+          "type": "Group",
+          "label": "Session & Lock",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/sessionKeepAliveInterval",
+                  "label": "Session Keep-Alive Interval (ms)"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/lock/properties/enabled",
+                  "label": "Enable Lock Screen"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/lock/properties/timeout",
+                  "label": "Lock Screen Timeout (seconds)",
+                  "rule": {
+                    "effect": "SHOW",
+                    "condition": {
+                      "scope": "#/properties/sco/properties/lock/properties/enabled",
+                      "schema": {
+                        "const": true
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Category",
+      "label": "Mobile POS",
+      "elements": [
+        {
+          "type": "Group",
+          "label": "Checkout Engine Server",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/server/properties/host",
+                  "label": "API Host"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/server/properties/networkCallTimeout",
+                  "label": "Network Call Timeout (ms)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Auto Update",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/autoUpdate/properties/channel",
+                  "label": "Update Channel"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Payment Connect",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/connect/properties/provider",
+                  "label": "Soft Terminal Provider"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Log Upload",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/mpos/properties/logs/properties/uploadEnabled",
+              "label": "Enable Log Upload"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
