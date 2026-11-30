@@ -756,7 +756,6 @@
             "label": "Others",
             "type": "group",
             "order": 20,
-            "icon": "more_horiz",
             "children": [
                 {
                     "id": "others-plu",
