@@ -97,7 +97,10 @@
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start",
-                  "label": "Exclusion Start (UTC)"
+                  "label": "Exclusion Start (UTC)",
+                  "options": {
+                    "dateTimeSaveFormat": "YYYY-MM-DDTHH:mm:ss[Z]"
+                  }
                 },
                 {
                   "type": "Control",
