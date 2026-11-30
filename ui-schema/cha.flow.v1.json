@@ -1125,7 +1125,7 @@
           "elements": [
             {
               "type": "Control",
-              "scope": "#/properties/customerDisplay/properties/loyalty/properties/showLoyaltyCard",
+              "scope": "#/properties/cfd/properties/loyalty/properties/showLoyaltyCard",
               "label": "Show Loyalty Card"
             }
           ]

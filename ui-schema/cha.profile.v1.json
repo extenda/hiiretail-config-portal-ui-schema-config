@@ -580,12 +580,12 @@
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/customerDisplay/properties/autoStart",
+                  "scope": "#/properties/cfd/properties/autoStart",
                   "label": "Auto-Start Display"
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/customerDisplay/properties/zoomFactor",
+                  "scope": "#/properties/cfd/properties/zoomFactor",
                   "label": "Zoom Factor"
                 }
               ]

@@ -26,7 +26,7 @@
   "#/properties/pos/properties/autoUpdate/properties/channel.label": "Uppdateringskanal",
   "#/properties/pos/properties/autoUpdate/properties/channel.description": "Kanalen för uppdateringen. Kunder får endast använda kanalerna preview och stable - internal är reserverad. Alla nya uppdateringar visas först i preview-kanalen innan de befordras till stable-kanalen. En preview-kanal får både preview- och stable-uppdateringar. En stable-kanal får endast stable-uppdateringar. Kunder uppmuntras att sätta upp några kassor på preview-kanalerna för att testköra nya uppdateringar innan de befordras till stable.",
   "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion.label": "Undantag från underhåll",
-  "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion.description": "The maintenance exclusion window for the update. The exclusion maintenance period takes precedence over any scheduled maintenance window. Maximum of 30 days allowed. The exlusion window is applied only for stable channel and only for major and minor updates(semantic versioning).",
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion.description": "Undantagsfönster för uppdateringen. Undantagsperioden har företräde framför schemalagda underhållsfönster. Högst 30 dagar. Undantagsfönstret gäller bara stabil kanal och bara större och mindre uppdateringar (semantisk versionshantering).",
   "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start.label": "Undantagets start (UTC)",
   "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start.description": "Startdatum och -tid för underhållsundantaget. Ange i tidszonen UTC.",
   "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/duration.label": "Undantagets varaktighet (dagar)",
@@ -83,5 +83,5 @@
   "Log Upload": "Logguppladdning",
   "Session & Lock": "Session och lås",
   "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days/items/properties/id.label": "Dag",
-  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days/items/properties/id.description": "One of the choices. Unticking it removes the entry."
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days/items/properties/id.description": "Ett av alternativen. Avmarkera det för att ta bort posten."
 }

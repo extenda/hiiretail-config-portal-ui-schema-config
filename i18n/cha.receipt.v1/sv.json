@@ -51,10 +51,10 @@
   "Self-checkout": "Självutcheckning",
   "Mobile POS": "Mobil POS",
   "Receipt": "Kvitto",
-  "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribute",
-  "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "The value. A store or workstation removes it by this value.",
-  "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribute",
-  "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "The value. A store or workstation removes it by this value.",
-  "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribute",
-  "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "The value. A store or workstation removes it by this value."
+  "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribut",
+  "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "Värdet. En butik eller arbetsstation tar bort posten med det här värdet.",
+  "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribut",
+  "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "Värdet. En butik eller arbetsstation tar bort posten med det här värdet.",
+  "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribut",
+  "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "Värdet. En butik eller arbetsstation tar bort posten med det här värdet."
 }
