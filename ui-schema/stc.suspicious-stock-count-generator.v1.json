@@ -1,0 +1,79 @@
+{
+  "type": "VerticalLayout",
+  "elements": [
+    {
+      "type": "Control",
+      "scope": "#/properties/doGenerateStockCountForSuspiciousItems"
+    },
+    {
+      "type": "HorizontalLayout",
+      "elements": [
+        {
+          "type": "Control",
+          "scope": "#/properties/intervalInWeeks",
+          "rule": {
+            "effect": "DISABLE",
+            "condition": {
+              "scope": "#/properties/doGenerateStockCountForSuspiciousItems",
+              "schema": {
+                "const": false
+              }
+            }
+          }
+        },
+        {
+          "type": "Control",
+          "scope": "#/properties/weekdayToBeGenerated",
+          "rule": {
+            "effect": "DISABLE",
+            "condition": {
+              "scope": "#/properties/doGenerateStockCountForSuspiciousItems",
+              "schema": {
+                "const": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/minNumberOfWeeksSinceLastCount",
+      "rule": {
+        "effect": "DISABLE",
+        "condition": {
+          "scope": "#/properties/doGenerateStockCountForSuspiciousItems",
+          "schema": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/slowSalesFactorThreshold",
+      "rule": {
+        "effect": "DISABLE",
+        "condition": {
+          "scope": "#/properties/doGenerateStockCountForSuspiciousItems",
+          "schema": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/nameOfStockCountGenerated",
+      "rule": {
+        "effect": "DISABLE",
+        "condition": {
+          "scope": "#/properties/doGenerateStockCountForSuspiciousItems",
+          "schema": {
+            "const": false
+          }
+        }
+      }
+    }
+  ]
+}
