@@ -110,6 +110,13 @@
                         },
                         {
                           "type": "Control",
+                          "scope": "#/properties/applicationTypes/properties/MOBILE_TABLET_POS",
+                          "options": {
+                            "checkbox": true
+                          }
+                        },
+                        {
+                          "type": "Control",
                           "scope": "#/properties/applicationTypes/properties/SELF_CHECKOUT",
                           "options": {
                             "checkbox": true
@@ -190,6 +197,28 @@
                 },
                 {
                   "type": "Group",
+                  "i18n": "checkoutAppTranslationKey",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/checkoutAppTranslationKey/properties/name",
+                      "i18n": "checkoutAppTranslationKeyName",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/checkoutAppTranslationKey/properties/description",
+                      "i18n": "checkoutAppTranslationKeyDescription",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
                   "i18n": "appearance",
                   "elements": [
                     {
@@ -205,14 +234,21 @@
                         },
                         {
                           "type": "Control",
-                          "scope": "#/properties/icon",
-                          "i18n": "menuGroupIcon",
+                          "scope": "#/properties/size",
                           "options": {
-                            "imagePreview": true,
                             "showUnfocusedDescription": true
                           }
                         }
                       ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/icon",
+                      "i18n": "menuGroupIcon",
+                      "options": {
+                        "imagePreview": true,
+                        "showUnfocusedDescription": true
+                      }
                     }
                   ]
                 }
@@ -271,6 +307,28 @@
                       "type": "Control",
                       "scope": "#/properties/sequenceNumber",
                       "i18n": "menuItemSequenceNumber",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "i18n": "checkoutAppTranslationKey",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/checkoutAppTranslationKey/properties/name",
+                      "i18n": "checkoutAppTranslationKeyName",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/checkoutAppTranslationKey/properties/description",
+                      "i18n": "checkoutAppTranslationKeyDescription",
                       "options": {
                         "showUnfocusedDescription": true
                       }
