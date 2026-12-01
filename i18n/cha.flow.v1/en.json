@@ -535,6 +535,16 @@
   "#/properties/sco/properties/bags/properties/decreaseEnabled.description": "Enables the decrease button for bag quantity in SCO mode.",
   "#/properties/pos/properties/transactions/properties/auth.iam": "IAM",
   "#/properties/pos/properties/transactions/properties/auth.ocms": "OCMS",
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.ALPHA_NUMERIC": "Alphanumeric",
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.NUMERIC": "Numeric",
+  "#/properties/pos/properties/osk/properties/visibility.auto": "Automatic",
+  "#/properties/pos/properties/osk/properties/visibility.manual": "Manual",
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.ALPHA_NUMERIC": "Alphanumeric",
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.NUMERIC": "Numeric",
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/type.image": "Image",
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/type.video": "Video",
   "#/properties/mpos/properties/transactions/properties/auth.iam": "IAM",
-  "#/properties/mpos/properties/transactions/properties/auth.ocms": "OCMS"
+  "#/properties/mpos/properties/transactions/properties/auth.ocms": "OCMS",
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.ALPHA_NUMERIC": "Alphanumeric",
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.NUMERIC": "Numeric"
 }

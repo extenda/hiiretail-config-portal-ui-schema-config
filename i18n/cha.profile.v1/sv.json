@@ -211,5 +211,8 @@
   "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome/items/properties/text.label": "Text",
   "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome/items/properties/text.description": "Texten som visas på raden.",
   "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts/items/properties/id.label": "Dialogkod",
-  "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts/items/properties/id.description": "Värdet. En butik eller arbetsstation tar bort posten med det här värdet."
+  "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts/items/properties/id.description": "Värdet. En butik eller arbetsstation tar bort posten med det här värdet.",
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.TWINFLOW": "TwinFlow",
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.MOVEFLOW": "MoveFlow",
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.EASYFLOW": "EasyFlow"
 }

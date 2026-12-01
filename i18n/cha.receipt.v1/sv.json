@@ -56,5 +56,11 @@
   "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribut",
   "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "Värdet. En butik eller arbetsstation tar bort posten med det här värdet.",
   "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribut",
-  "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "Värdet. En butik eller arbetsstation tar bort posten med det här värdet."
+  "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "Värdet. En butik eller arbetsstation tar bort posten med det här värdet.",
+  "#/properties/pos/properties/receipt/properties/layout/properties/identifierType.id": "ID",
+  "#/properties/pos/properties/receipt/properties/layout/properties/identifierType.barcode": "Streckkod",
+  "#/properties/sco/properties/receipt/properties/layout/properties/identifierType.id": "ID",
+  "#/properties/sco/properties/receipt/properties/layout/properties/identifierType.barcode": "Streckkod",
+  "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType.id": "ID",
+  "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType.barcode": "Streckkod"
 }

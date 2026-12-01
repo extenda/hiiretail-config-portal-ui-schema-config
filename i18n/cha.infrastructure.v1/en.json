@@ -83,5 +83,15 @@
   "Log Upload": "Log Upload",
   "Session & Lock": "Session & Lock",
   "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days/items/properties/id.label": "Day",
-  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days/items/properties/id.description": "One of the choices. Unticking it removes the entry."
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days/items/properties/id.description": "One of the choices. Unticking it removes the entry.",
+  "#/properties/pos/properties/connect/properties/mode.local": "Local",
+  "#/properties/pos/properties/connect/properties/mode.cloud": "Cloud",
+  "#/properties/pos/properties/autoUpdate/properties/channel.internal": "Internal",
+  "#/properties/pos/properties/autoUpdate/properties/channel.preview": "Preview",
+  "#/properties/pos/properties/autoUpdate/properties/channel.stable": "Stable",
+  "#/properties/mpos/properties/connect/properties/provider.viva": "Viva",
+  "#/properties/mpos/properties/connect/properties/provider.softpay": "Softpay",
+  "#/properties/mpos/properties/autoUpdate/properties/channel.internal": "Internal",
+  "#/properties/mpos/properties/autoUpdate/properties/channel.preview": "Preview",
+  "#/properties/mpos/properties/autoUpdate/properties/channel.stable": "Stable"
 }

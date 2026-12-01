@@ -535,6 +535,16 @@
   "#/properties/sco/properties/bags/properties/decreaseEnabled.description": "Aktiverar knappen för att minska antalet kassar i SCO-läge.",
   "#/properties/pos/properties/transactions/properties/auth.iam": "IAM",
   "#/properties/pos/properties/transactions/properties/auth.ocms": "OCMS",
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.ALPHA_NUMERIC": "Alfanumeriskt",
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.NUMERIC": "Numeriskt",
+  "#/properties/pos/properties/osk/properties/visibility.auto": "Automatiskt",
+  "#/properties/pos/properties/osk/properties/visibility.manual": "Manuellt",
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.ALPHA_NUMERIC": "Alfanumeriskt",
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.NUMERIC": "Numeriskt",
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/type.image": "Bild",
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/type.video": "Video",
   "#/properties/mpos/properties/transactions/properties/auth.iam": "IAM",
-  "#/properties/mpos/properties/transactions/properties/auth.ocms": "OCMS"
+  "#/properties/mpos/properties/transactions/properties/auth.ocms": "OCMS",
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.ALPHA_NUMERIC": "Alfanumeriskt",
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.NUMERIC": "Numeriskt"
 }

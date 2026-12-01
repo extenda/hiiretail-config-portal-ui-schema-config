@@ -203,6 +203,26 @@
               ]
             },
             {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds",
+                  "label": "Business Unit IDs"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds",
+                  "label": "Deposit & Fee Rule IDs"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags",
+                  "label": "Tags"
+                }
+              ]
+            },
+            {
               "type": "Control",
               "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/additionalItemProperties",
               "label": "Facet Search Additional properties",
@@ -230,26 +250,6 @@
                   ]
                 }
               }
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds",
-                  "label": "Business Unit IDs"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds",
-                  "label": "Deposit & Fee Rule IDs"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags",
-                  "label": "Tags"
-                }
-              ]
             }
           ]
         },
@@ -258,9 +258,17 @@
           "label": "Quick Search",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/quickSearch/properties/showItemIdentifier",
-              "label": "Item Identifier in Quick Search"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/quickSearch/properties/showItemIdentifier/properties/enabled"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/quickSearch/properties/showItemIdentifier/properties/additionalPropertyId"
+                }
+              ]
             },
             {
               "type": "Control",
@@ -336,6 +344,61 @@
                   "type": "Control",
                   "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/secondaryPaymentMethod",
                   "label": "Secondary Payment Method"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openPLU",
+                  "label": "Open PLU"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openTransactionsSearch",
+                  "label": "Open Transaction Search"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openWebBrowser",
+                  "label": "Open Embedded Web Browser"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openVariantSearch",
+                  "label": "Open Variant Search"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openRescans",
+                  "label": "Open Rescan"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch",
+                  "label": "Open Item Search"
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openB2BCustomerSearch",
+                  "label": "Open B2B Customer Search"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openCustomerOrderSearch",
+                  "label": "Open Customer Order Search"
                 }
               ]
             },
@@ -430,61 +493,6 @@
                   ]
                 }
               }
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openPLU",
-                  "label": "Open PLU"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openTransactionsSearch",
-                  "label": "Open Transaction Search"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openWebBrowser",
-                  "label": "Open Embedded Web Browser"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openVariantSearch",
-                  "label": "Open Variant Search"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openRescans",
-                  "label": "Open Rescan"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch",
-                  "label": "Open Item Search"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openB2BCustomerSearch",
-                  "label": "Open B2B Customer Search"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openCustomerOrderSearch",
-                  "label": "Open Customer Order Search"
-                }
-              ]
             },
             {
               "type": "Control",

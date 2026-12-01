@@ -211,5 +211,8 @@
   "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome/items/properties/text.label": "Text",
   "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome/items/properties/text.description": "Text shown on this line.",
   "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts/items/properties/id.label": "Prompt code",
-  "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts/items/properties/id.description": "The value. A store or workstation removes it by this value."
+  "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts/items/properties/id.description": "The value. A store or workstation removes it by this value.",
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.TWINFLOW": "TwinFlow",
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.MOVEFLOW": "MoveFlow",
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.EASYFLOW": "EasyFlow"
 }

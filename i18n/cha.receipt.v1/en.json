@@ -56,5 +56,11 @@
   "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribute",
   "#/properties/sco/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "The value. A store or workstation removes it by this value.",
   "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribute",
-  "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "The value. A store or workstation removes it by this value."
+  "#/properties/mpos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "The value. A store or workstation removes it by this value.",
+  "#/properties/pos/properties/receipt/properties/layout/properties/identifierType.id": "ID",
+  "#/properties/pos/properties/receipt/properties/layout/properties/identifierType.barcode": "Barcode",
+  "#/properties/sco/properties/receipt/properties/layout/properties/identifierType.id": "ID",
+  "#/properties/sco/properties/receipt/properties/layout/properties/identifierType.barcode": "Barcode",
+  "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType.id": "ID",
+  "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType.barcode": "Barcode"
 }
