@@ -93,15 +93,14 @@
   "Customer display": "Kunddisplay",
   "Wallpaper": "Bakgrundsbild",
   "Item Pictures": "Artikelbilder",
-  "External Links": "Externa länkar",
   "Theming": "Tema",
   "Colors": "Färger",
   "Logo": "Logotyp",
   "Welcome Message": "Välkomstmeddelande",
-  "In-app links": "Länkar i appen",
   "Font families": "Typsnitt",
   "#/properties/pos/properties/externalLinks/properties/links/items/properties/id.label": "ID",
   "#/properties/pos/properties/externalLinks/properties/links/items/properties/id.description": "Postens unika ID. En butik eller arbetsstation ändrar eller tar bort posten med detta ID.",
   "#/properties/mpos/properties/externalLinks/properties/links/items/properties/id.label": "ID",
-  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/id.description": "Postens unika ID. En butik eller arbetsstation ändrar eller tar bort posten med detta ID."
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/id.description": "Postens unika ID. En butik eller arbetsstation ändrar eller tar bort posten med detta ID.",
+  "Links": "Länkar"
 }

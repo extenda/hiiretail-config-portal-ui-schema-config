@@ -93,15 +93,14 @@
   "Customer display": "Customer display",
   "Wallpaper": "Wallpaper",
   "Item Pictures": "Item Pictures",
-  "External Links": "External Links",
   "Theming": "Theming",
   "Colors": "Colors",
   "Logo": "Logo",
   "Welcome Message": "Welcome Message",
-  "In-app links": "In-app links",
   "Font families": "Font families",
   "#/properties/pos/properties/externalLinks/properties/links/items/properties/id.label": "ID",
   "#/properties/pos/properties/externalLinks/properties/links/items/properties/id.description": "Unique id of this entry. A store or workstation changes or removes the entry by its id.",
   "#/properties/mpos/properties/externalLinks/properties/links/items/properties/id.label": "ID",
-  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/id.description": "Unique id of this entry. A store or workstation changes or removes the entry by its id."
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/id.description": "Unique id of this entry. A store or workstation changes or removes the entry by its id.",
+  "Links": "Links"
 }
