@@ -1,0 +1,393 @@
+{
+  "type": "VerticalLayout",
+  "elements": [
+    {
+      "type": "Label",
+      "i18n": "menuTreesIntro"
+    },
+    {
+      "type": "TreeWithDetail",
+      "scope": "#/properties/menuTrees",
+      "options": {
+        "childrenProp": "content",
+        "labelProp": "name",
+        "idProp": "id",
+        "nodeTypes": [
+          {
+            "role": "root",
+            "label": "menuList",
+            "canHaveChildren": true,
+            "icon": "root",
+            "defaults": {
+              "content": [],
+              "applicationTypes": {
+                "DEFAULT": true
+              }
+            },
+            "detail": {
+              "type": "VerticalLayout",
+              "elements": [
+                {
+                  "type": "Group",
+                  "i18n": "menuListDetails",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/name",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/description",
+                      "options": {
+                        "multi": true,
+                        "showUnfocusedDescription": true
+                      }
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/numberOfColumns",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "i18n": "menuListPlacement",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/type",
+                          "i18n": "menuListType",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/mode",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/applicationTypes/properties/DEFAULT",
+                          "options": {
+                            "checkbox": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/applicationTypes/properties/MOBILE_POS",
+                          "options": {
+                            "checkbox": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/applicationTypes/properties/MOBILE_TABLET_POS",
+                          "options": {
+                            "checkbox": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/applicationTypes/properties/SELF_CHECKOUT",
+                          "options": {
+                            "checkbox": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/applicationTypes/properties/SELF_CHECKOUT_ATTENDANT",
+                          "options": {
+                            "checkbox": true
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "discriminator": {
+              "field": "type",
+              "value": "GROUP"
+            },
+            "label": "menuGroup",
+            "canHaveChildren": true,
+            "icon": "folder",
+            "defaults": {
+              "type": "GROUP",
+              "content": []
+            },
+            "detail": {
+              "type": "VerticalLayout",
+              "elements": [
+                {
+                  "type": "Group",
+                  "i18n": "groupDetails",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/name",
+                          "i18n": "menuGroupName",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id",
+                          "i18n": "menuGroupId",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/description",
+                      "i18n": "menuGroupDescription",
+                      "options": {
+                        "multi": true,
+                        "showUnfocusedDescription": true
+                      }
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sequenceNumber",
+                      "i18n": "menuGroupSequenceNumber",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "i18n": "checkoutAppTranslationKey",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/checkoutAppTranslationKey/properties/name",
+                      "i18n": "checkoutAppTranslationKeyName",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/checkoutAppTranslationKey/properties/description",
+                      "i18n": "checkoutAppTranslationKeyDescription",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "i18n": "appearance",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/color",
+                          "i18n": "menuGroupColor",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/size",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/icon",
+                      "i18n": "menuGroupIcon",
+                      "options": {
+                        "imagePreview": true,
+                        "showUnfocusedDescription": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "discriminator": {
+              "field": "type",
+              "value": "ITEM"
+            },
+            "label": "menuItem",
+            "canHaveChildren": false,
+            "icon": "item",
+            "defaults": {
+              "type": "ITEM"
+            },
+            "detail": {
+              "type": "VerticalLayout",
+              "elements": [
+                {
+                  "type": "Group",
+                  "i18n": "itemDetails",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/name",
+                          "i18n": "menuItemName",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id",
+                          "i18n": "menuItemId",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/description",
+                      "i18n": "menuItemDescription",
+                      "options": {
+                        "multi": true,
+                        "showUnfocusedDescription": true
+                      }
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sequenceNumber",
+                      "i18n": "menuItemSequenceNumber",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "i18n": "checkoutAppTranslationKey",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/checkoutAppTranslationKey/properties/name",
+                      "i18n": "checkoutAppTranslationKeyName",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/checkoutAppTranslationKey/properties/description",
+                      "i18n": "checkoutAppTranslationKeyDescription",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "i18n": "actionGroup",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/action",
+                      "options": {
+                        "showUnfocusedDescription": true
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "i18n": "appearance",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/color",
+                          "i18n": "menuItemColor",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/size",
+                          "options": {
+                            "showUnfocusedDescription": true
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/icon",
+                      "i18n": "menuItemIcon",
+                      "options": {
+                        "imagePreview": true,
+                        "showUnfocusedDescription": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
