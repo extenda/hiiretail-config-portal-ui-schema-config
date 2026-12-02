@@ -30,17 +30,45 @@
             "order": 1,
             "children": [
                 {
-                    "id": "cha.settings.v1",
-                    "label": "Settings",
+                    "id": "cha.infrastructure.v1",
+                    "label": "Infrastructure",
                     "type": "kind",
                     "order": 0,
-                    "path": "/cha.settings.v1"
+                    "path": "/cha.infrastructure.v1"
+                },
+                {
+                    "id": "cha.profile.v1",
+                    "label": "Hardware & profile",
+                    "type": "kind",
+                    "order": 1,
+                    "path": "/cha.profile.v1"
+                },
+                {
+                    "id": "cha.branding.v1",
+                    "label": "Branding",
+                    "type": "kind",
+                    "order": 2,
+                    "path": "/cha.branding.v1"
+                },
+                {
+                    "id": "cha.receipt.v1",
+                    "label": "Receipt",
+                    "type": "kind",
+                    "order": 3,
+                    "path": "/cha.receipt.v1"
+                },
+                {
+                    "id": "cha.flow.v1",
+                    "label": "Sales flow",
+                    "type": "kind",
+                    "order": 4,
+                    "path": "/cha.flow.v1"
                 },
                 {
                     "id": "cha.pos-layout.preview",
                     "label": "POS buttons and layout (preview)",
                     "type": "kind",
-                    "order": 2,
+                    "order": 5,
                     "path": "/cha.pos-layout.preview"
                 }
             ]
@@ -217,49 +245,6 @@
                     "permissions": [
                         "ccc.configuration.get"
                     ]
-                }
-            ]
-        },
-        {
-            "id": "cha-settings-by-topic",
-            "label": "Checkout App settings by topic",
-            "type": "group",
-            "order": 17,
-            "children": [
-                {
-                    "id": "cha.infrastructure.v1",
-                    "label": "Infrastructure",
-                    "type": "kind",
-                    "order": 0,
-                    "path": "/cha.infrastructure.v1"
-                },
-                {
-                    "id": "cha.profile.v1",
-                    "label": "Hardware & profile",
-                    "type": "kind",
-                    "order": 1,
-                    "path": "/cha.profile.v1"
-                },
-                {
-                    "id": "cha.branding.v1",
-                    "label": "Branding",
-                    "type": "kind",
-                    "order": 2,
-                    "path": "/cha.branding.v1"
-                },
-                {
-                    "id": "cha.receipt.v1",
-                    "label": "Receipt",
-                    "type": "kind",
-                    "order": 3,
-                    "path": "/cha.receipt.v1"
-                },
-                {
-                    "id": "cha.flow.v1",
-                    "label": "Sales flow",
-                    "type": "kind",
-                    "order": 4,
-                    "path": "/cha.flow.v1"
                 }
             ]
         },

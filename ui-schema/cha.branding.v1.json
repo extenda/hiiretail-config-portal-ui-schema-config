@@ -7,45 +7,26 @@
       "elements": [
         {
           "type": "Group",
-          "label": "In-app links",
+          "label": "Links",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/inAppLinksEnabled",
-              "label": "Enable In-App Link Handling"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Wallpaper",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/wallpaperUri",
-              "label": "Wallpaper Image URI"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Item Pictures",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/itemPicturesEnabled",
-              "label": "Show Item Pictures"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "External Links",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/externalLinks/properties/enabled",
-              "label": "Enable External Links"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/inAppLinksEnabled",
+                  "label": "Enable In-App Link Handling"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/externalLinks/properties/enabled",
+                  "label": "Enable External Links"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             },
             {
               "type": "Control",
@@ -97,6 +78,37 @@
                   ]
                 }
               }
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Wallpaper",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/wallpaperUri",
+                  "label": "Wallpaper Image URI"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Item Pictures",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/pos/properties/itemPicturesEnabled",
+              "label": "Show Item Pictures"
             }
           ]
         },
@@ -179,7 +191,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "scope": "#/properties/pos/properties/theme",
+          "options": {
+            "deletable": true
+          }
         }
       ]
     },
@@ -192,9 +208,18 @@
           "label": "Logo",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/logoUri",
-              "label": "Logo Image URI"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/logoUri",
+                  "label": "Logo Image URI"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             }
           ]
         }
@@ -206,34 +231,26 @@
       "elements": [
         {
           "type": "Group",
-          "label": "In-app links",
+          "label": "Links",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/inAppLinksEnabled",
-              "label": "Enable In-App Link Handling"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Wallpaper",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/wallpaperUri",
-              "label": "Wallpaper Image URI"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "External Links",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/externalLinks/properties/enabled",
-              "label": "Enable External Links"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/inAppLinksEnabled",
+                  "label": "Enable In-App Link Handling"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/externalLinks/properties/enabled",
+                  "label": "Enable External Links"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             },
             {
               "type": "Control",
@@ -290,6 +307,26 @@
         },
         {
           "type": "Group",
+          "label": "Wallpaper",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/wallpaperUri",
+                  "label": "Wallpaper Image URI"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
           "label": "Theming",
           "elements": [
             {
@@ -341,7 +378,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "scope": "#/properties/mpos/properties/theme",
+          "options": {
+            "deletable": true
+          }
         }
       ]
     },
@@ -354,9 +395,18 @@
           "label": "Welcome Message",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/cfd/properties/welcomeMessage",
-              "label": "Welcome Message"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/cfd/properties/welcomeMessage",
+                  "label": "Welcome Message"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             }
           ]
         }

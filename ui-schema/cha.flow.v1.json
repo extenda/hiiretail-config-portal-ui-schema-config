@@ -26,7 +26,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "scope": "#/properties/pos/properties/customerOrder",
+          "options": {
+            "deletable": true
+          }
         },
         {
           "type": "Group",
@@ -39,15 +43,6 @@
             },
             {
               "type": "HorizontalLayout",
-              "rule": {
-                "effect": "SHOW",
-                "condition": {
-                  "scope": "#/properties/pos/properties/b2bCustomer/properties/enabled",
-                  "schema": {
-                    "const": true
-                  }
-                }
-              },
               "elements": [
                 {
                   "type": "Control",
@@ -80,32 +75,6 @@
         },
         {
           "type": "Group",
-          "label": "Operator Login & Lock",
-          "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/auth/properties/operatorIdCard/properties/prefix",
-                  "label": "Operator Card ID Prefix"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/auth/properties/operatorIdCard/properties/suffix",
-                  "label": "Operator Card ID Suffix"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/lock/properties/timeout",
-                  "label": "Auto-Lock Timeout (seconds)"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
           "label": "Transactions",
           "elements": [
             {
@@ -113,20 +82,20 @@
               "elements": [
                 {
                   "type": "Control",
+                  "scope": "#/properties/pos/properties/transactions/properties/shortcutsEnabled",
+                  "label": "Enable Transaction Search Shortcut"
+                },
+                {
+                  "type": "Control",
                   "scope": "#/properties/pos/properties/transactions/properties/auth",
                   "label": "Authorization Provider"
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/transactions/properties/shortcutsEnabled",
-                  "label": "Enable Transaction Search Shortcut"
+                  "scope": "#/properties/pos/properties/transactions/properties/internal/properties/pattern",
+                  "label": "Internal Order Number Pattern"
                 }
               ]
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/transactions/properties/internal/properties/pattern",
-              "label": "Internal Order Number Pattern"
             },
             {
               "type": "HorizontalLayout",
@@ -139,23 +108,45 @@
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/transactions/properties/external/properties/pattern",
-                  "label": "External Order Number Pattern",
-                  "rule": {
-                    "effect": "SHOW",
-                    "condition": {
-                      "scope": "#/properties/pos/properties/transactions/properties/external/properties/enabled",
-                      "schema": {
-                        "const": true
-                      }
-                    }
-                  }
+                  "label": "External Order Number Pattern"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
                 }
               ]
             },
             {
-              "type": "Control",
+              "type": "Group",
+              "label": "Transaction Search Actions",
               "scope": "#/properties/pos/properties/transactions/properties/actions",
-              "label": "Transaction Search Actions"
+              "options": {
+                "defaultExpanded": false,
+                "deletable": true
+              },
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/transactions/properties/actions/properties/refundPreviousOrder"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/transactions/properties/actions/properties/complaintPreviousOrder"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/transactions/properties/actions/properties/printCopy"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/transactions/properties/actions/properties/printGiftReceipt"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -164,17 +155,22 @@
           "label": "Variant Search",
           "elements": [
             {
-              "type": "HorizontalLayout",
+              "type": "Control",
+              "scope": "#/properties/pos/properties/variantSearch/properties/enabled",
+              "label": "Enable Variant Search"
+            },
+            {
+              "type": "Group",
+              "label": "Inventory Settings",
+              "scope": "#/properties/pos/properties/variantSearch/properties/inventory",
+              "options": {
+                "defaultExpanded": false,
+                "deletable": true
+              },
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/variantSearch/properties/enabled",
-                  "label": "Enable Variant Search"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/variantSearch/properties/inventory",
-                  "label": "Inventory Settings"
+                  "scope": "#/properties/pos/properties/variantSearch/properties/inventory/properties/showIncomingDeliveries"
                 }
               ]
             },
@@ -186,19 +182,123 @@
               "type": "HorizontalLayout",
               "elements": [
                 {
-                  "type": "Control",
+                  "type": "Group",
+                  "label": "Assortment Policy Type",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType",
-                  "label": "Assortment Policy Type"
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType/properties/enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType/properties/displayName"
+                    }
+                  ]
                 },
                 {
-                  "type": "Control",
+                  "type": "Group",
+                  "label": "Assortment Tags",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags",
-                  "label": "Assortment Tags"
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags/properties/enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags/properties/displayName"
+                    }
+                  ]
                 },
                 {
-                  "type": "Control",
+                  "type": "Group",
+                  "label": "Brand",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/brand",
-                  "label": "Brand"
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/brand/properties/enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/brand/properties/displayName"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Group",
+                  "label": "Business Unit IDs",
+                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds/properties/enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds/properties/displayName"
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "label": "Deposit & Fee Rule IDs",
+                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds/properties/enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds/properties/displayName"
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "label": "Tags",
+                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags/properties/enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags/properties/displayName"
+                    }
+                  ]
                 }
               ]
             },
@@ -230,26 +330,6 @@
                   ]
                 }
               }
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds",
-                  "label": "Business Unit IDs"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds",
-                  "label": "Deposit & Fee Rule IDs"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags",
-                  "label": "Tags"
-                }
-              ]
             }
           ]
         },
@@ -258,14 +338,22 @@
           "label": "Quick Search",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/quickSearch/properties/showItemIdentifier",
-              "label": "Item Identifier in Quick Search"
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/quickSearch/properties/additionalFilterExpression",
-              "label": "Additional filter expression"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/quickSearch/properties/showItemIdentifier/properties/enabled"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/quickSearch/properties/showItemIdentifier/properties/additionalPropertyId"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/quickSearch/properties/additionalFilterExpression",
+                  "label": "Additional filter expression"
+                }
+              ]
             }
           ]
         },
@@ -323,19 +411,474 @@
               "type": "HorizontalLayout",
               "elements": [
                 {
-                  "type": "Control",
+                  "type": "Group",
+                  "label": "Lock",
                   "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock",
-                  "label": "Lock"
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
-                  "type": "Control",
+                  "type": "Group",
+                  "label": "Primary Payment Method",
                   "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/primaryPaymentMethod",
-                  "label": "Primary Payment Method"
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/primaryPaymentMethod/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/primaryPaymentMethod/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/primaryPaymentMethod/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/primaryPaymentMethod/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/primaryPaymentMethod/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
-                  "type": "Control",
+                  "type": "Group",
+                  "label": "Secondary Payment Method",
                   "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/secondaryPaymentMethod",
-                  "label": "Secondary Payment Method"
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/secondaryPaymentMethod/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/secondaryPaymentMethod/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/secondaryPaymentMethod/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/secondaryPaymentMethod/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/secondaryPaymentMethod/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Group",
+                  "label": "Open PLU",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openPLU",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openPLU/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openPLU/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openPLU/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openPLU/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openPLU/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "label": "Open Transaction Search",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openTransactionsSearch",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openTransactionsSearch/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openTransactionsSearch/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openTransactionsSearch/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openTransactionsSearch/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openTransactionsSearch/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "label": "Open Embedded Web Browser",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openWebBrowser",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openWebBrowser/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openWebBrowser/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openWebBrowser/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openWebBrowser/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openWebBrowser/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Group",
+                  "label": "Open Variant Search",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openVariantSearch",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openVariantSearch/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openVariantSearch/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openVariantSearch/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openVariantSearch/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openVariantSearch/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "label": "Open Rescan",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openRescans",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openRescans/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openRescans/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openRescans/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openRescans/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openRescans/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "label": "Open Item Search",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Group",
+                  "label": "Open B2B Customer Search",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openB2BCustomerSearch",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openB2BCustomerSearch/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openB2BCustomerSearch/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openB2BCustomerSearch/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openB2BCustomerSearch/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openB2BCustomerSearch/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "label": "Open Customer Order Search",
+                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openCustomerOrderSearch",
+                  "options": {
+                    "defaultExpanded": false,
+                    "deletable": true
+                  },
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openCustomerOrderSearch/properties/keyCode"
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openCustomerOrderSearch/properties/altKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openCustomerOrderSearch/properties/ctrlKey"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openCustomerOrderSearch/properties/shiftKey"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openCustomerOrderSearch/properties/metaKey"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
                 }
               ]
             },
@@ -432,61 +975,6 @@
               }
             },
             {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openPLU",
-                  "label": "Open PLU"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openTransactionsSearch",
-                  "label": "Open Transaction Search"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openWebBrowser",
-                  "label": "Open Embedded Web Browser"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openVariantSearch",
-                  "label": "Open Variant Search"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openRescans",
-                  "label": "Open Rescan"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch",
-                  "label": "Open Item Search"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openB2BCustomerSearch",
-                  "label": "Open B2B Customer Search"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openCustomerOrderSearch",
-                  "label": "Open Customer Order Search"
-                }
-              ]
-            },
-            {
               "type": "Control",
               "scope": "#/properties/pos/properties/keyboardShortcuts/properties/fastCommands/properties/registerWithQuantity/properties/enabled",
               "label": "Enable Register-With-Quantity Fast Command"
@@ -564,7 +1052,7 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Bags & PLU",
+          "label": "Bags",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -576,13 +1064,8 @@
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/sco/properties/plu/properties/enabled",
-                  "label": "Enable PLU"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/plu/properties/shortcutsEnabled",
-                  "label": "Enable PLU Shortcuts"
+                  "scope": "#/properties/sco/properties/bags/properties/decreaseEnabled",
+                  "label": "Decrease enabled"
                 }
               ]
             },
@@ -623,6 +1106,27 @@
         },
         {
           "type": "Group",
+          "label": "PLU",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/plu/properties/enabled",
+                  "label": "Enable PLU"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/plu/properties/shortcutsEnabled",
+                  "label": "Enable PLU Shortcuts"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
           "label": "General",
           "elements": [
             {
@@ -637,6 +1141,11 @@
                   "type": "Control",
                   "scope": "#/properties/sco/properties/callAssistantEnabled",
                   "label": "Enable Call Assistant"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/decreaseEnabled",
+                  "label": "Allow Quantity Decrease"
                 }
               ]
             },
@@ -645,13 +1154,17 @@
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/sco/properties/decreaseEnabled",
-                  "label": "Allow Quantity Decrease"
+                  "scope": "#/properties/sco/properties/spotCheckEnabled",
+                  "label": "Show Spot Check Message"
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/sco/properties/spotCheckEnabled",
-                  "label": "Show Spot Check Message"
+                  "scope": "#/properties/sco/properties/itemDetails/properties/voidItemEnabled",
+                  "label": "Void item enabled"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
                 }
               ]
             }
@@ -887,45 +1400,29 @@
           ]
         },
         {
-          "type": "Group",
+          "type": "Control",
+          "scope": "#/properties/sco/properties/paymentMenuSettings",
           "label": "Payment menu settings",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/paymentMenuSettings",
-              "label": "Payment menu settings",
-              "options": {
-                "detail": {
-                  "type": "VerticalLayout",
+          "options": {
+            "detail": {
+              "type": "VerticalLayout",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
-                      "type": "HorizontalLayout",
-                      "elements": [
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/id"
-                        },
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/imageUrl"
-                        }
-                      ]
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/imageUrl"
                     }
                   ]
                 }
-              }
+              ]
             }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Item details",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/itemDetails/properties/voidItemEnabled"
-            }
-          ]
+          }
         }
       ]
     },
@@ -954,7 +1451,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "scope": "#/properties/mpos/properties/customerOrder",
+          "options": {
+            "deletable": true
+          }
         },
         {
           "type": "Group",
@@ -967,15 +1468,6 @@
             },
             {
               "type": "HorizontalLayout",
-              "rule": {
-                "effect": "SHOW",
-                "condition": {
-                  "scope": "#/properties/mpos/properties/b2bCustomer/properties/enabled",
-                  "schema": {
-                    "const": true
-                  }
-                }
-              },
               "elements": [
                 {
                   "type": "Control",
@@ -1008,22 +1500,12 @@
         },
         {
           "type": "Group",
-          "label": "Lock & PLU",
+          "label": "PLU",
           "elements": [
             {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/lock/properties/timeout",
-                  "label": "Auto-Lock Timeout (seconds)"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/plu/properties/enabled",
-                  "label": "Enable PLU"
-                }
-              ]
+              "type": "Control",
+              "scope": "#/properties/mpos/properties/plu/properties/enabled",
+              "label": "Enable PLU"
             }
           ]
         },
@@ -1036,20 +1518,20 @@
               "elements": [
                 {
                   "type": "Control",
+                  "scope": "#/properties/mpos/properties/transactions/properties/shortcutsEnabled",
+                  "label": "Enable Transaction Search Shortcut"
+                },
+                {
+                  "type": "Control",
                   "scope": "#/properties/mpos/properties/transactions/properties/auth",
                   "label": "Authorization Provider"
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/mpos/properties/transactions/properties/shortcutsEnabled",
-                  "label": "Enable Transaction Search Shortcut"
+                  "scope": "#/properties/mpos/properties/transactions/properties/internal/properties/pattern",
+                  "label": "Internal Order Number Pattern"
                 }
               ]
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/transactions/properties/internal/properties/pattern",
-              "label": "Internal Order Number Pattern"
             },
             {
               "type": "HorizontalLayout",
@@ -1062,23 +1544,45 @@
                 {
                   "type": "Control",
                   "scope": "#/properties/mpos/properties/transactions/properties/external/properties/pattern",
-                  "label": "External Order Number Pattern",
-                  "rule": {
-                    "effect": "SHOW",
-                    "condition": {
-                      "scope": "#/properties/mpos/properties/transactions/properties/external/properties/enabled",
-                      "schema": {
-                        "const": true
-                      }
-                    }
-                  }
+                  "label": "External Order Number Pattern"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
                 }
               ]
             },
             {
-              "type": "Control",
+              "type": "Group",
+              "label": "Transaction Search Actions",
               "scope": "#/properties/mpos/properties/transactions/properties/actions",
-              "label": "Transaction Search Actions"
+              "options": {
+                "defaultExpanded": false,
+                "deletable": true
+              },
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/transactions/properties/actions/properties/refundPreviousOrder"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/transactions/properties/actions/properties/complaintPreviousOrder"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/transactions/properties/actions/properties/printCopy"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/transactions/properties/actions/properties/printGiftReceipt"
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },

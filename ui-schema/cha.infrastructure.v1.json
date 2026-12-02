@@ -7,7 +7,7 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Checkout Engine Server",
+          "label": "Cloud",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -23,7 +23,13 @@
                   "label": "Network Call Timeout (ms)"
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Edge / Offline",
+          "elements": [
             {
               "type": "HorizontalLayout",
               "elements": [
@@ -53,6 +59,23 @@
                   "scope": "#/properties/pos/properties/autoUpdate/properties/channel",
                   "label": "Update Channel"
                 },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "type": "Label",
+              "text": "Maintenance Window"
+            },
+            {
+              "type": "HorizontalLayout",
+              "elements": [
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/start",
@@ -97,7 +120,10 @@
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start",
-                  "label": "Exclusion Start (UTC)"
+                  "label": "Exclusion Start (UTC)",
+                  "options": {
+                    "dateTimeSaveFormat": "YYYY-MM-DDTHH:mm:ss[Z]"
+                  }
                 },
                 {
                   "type": "Control",
@@ -110,7 +136,33 @@
         },
         {
           "type": "Group",
-          "label": "Payment Connect",
+          "label": "Login & Lock",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/auth/properties/operatorIdCard/properties/prefix",
+                  "label": "Operator Card ID Prefix"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/auth/properties/operatorIdCard/properties/suffix",
+                  "label": "Operator Card ID Suffix"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/lock/properties/timeout",
+                  "label": "Auto-Lock Timeout (seconds)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Payment",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -134,7 +186,7 @@
         },
         {
           "type": "Group",
-          "label": "Log Upload",
+          "label": "Logs",
           "elements": [
             {
               "type": "Control",
@@ -183,6 +235,41 @@
               ]
             }
           ]
+        },
+        {
+          "type": "Group",
+          "label": "Mode",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/enabled",
+                  "label": "Enable SCO Mode"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/hybrid",
+                  "label": "Enable Hybrid Mode",
+                  "rule": {
+                    "effect": "DISABLE",
+                    "condition": {
+                      "scope": "#/properties/sco/properties/enabled",
+                      "schema": {
+                        "const": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/attendant/properties/enabled",
+                  "label": "Enable Attendant"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -192,7 +279,7 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Checkout Engine Server",
+          "label": "Cloud",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -237,7 +324,31 @@
         },
         {
           "type": "Group",
-          "label": "Payment Connect",
+          "label": "Lock",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/lock/properties/timeout",
+                  "label": "Auto-Lock Timeout (seconds)"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Payment",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -261,7 +372,7 @@
         },
         {
           "type": "Group",
-          "label": "Log Upload",
+          "label": "Logs",
           "elements": [
             {
               "type": "Control",
