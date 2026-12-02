@@ -7,7 +7,7 @@
       "elements": [
         {
           "type": "Group",
-          "label": "App Window",
+          "label": "App",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -26,108 +26,6 @@
                   "type": "Control",
                   "scope": "#/properties/pos/properties/zoomFactor",
                   "label": "Zoom Factor"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Training mode",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/trainingModeAvailable",
-              "label": "Training Mode Available"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Peripherals",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/peripherals/properties/legacy",
-              "label": "Use Legacy MQTT Peripherals"
-            },
-            {
-              "type": "Label",
-              "text": "Scale"
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/scale/properties/enabled",
-                  "label": "Enable Scale"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/scale/properties/autoConnect",
-                  "label": "Auto Connect",
-                  "rule": {
-                    "effect": "SHOW",
-                    "condition": {
-                      "scope": "#/properties/pos/properties/peripherals/properties/scale/properties/enabled",
-                      "schema": {
-                        "const": true
-                      }
-                    }
-                  }
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/scale/properties/logicalName",
-                  "label": "Logical Name",
-                  "rule": {
-                    "effect": "SHOW",
-                    "condition": {
-                      "scope": "#/properties/pos/properties/peripherals/properties/scale/properties/enabled",
-                      "schema": {
-                        "const": true
-                      }
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "type": "Label",
-              "text": "Scanner 1"
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/scanner1/properties/logicalName",
-                  "label": "Logical Name"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/scanner1/properties/autoConnect",
-                  "label": "Auto Connect"
-                }
-              ]
-            },
-            {
-              "type": "Label",
-              "text": "Scanner 2"
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/scanner2/properties/logicalName",
-                  "label": "Logical Name"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/scanner2/properties/autoConnect",
-                  "label": "Auto Connect"
                 }
               ]
             },
@@ -154,68 +52,173 @@
                   "label": "Error Sound"
                 }
               ]
-            },
-            {
-              "type": "Label",
-              "text": "Printer & Cash"
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/enabled",
-                  "label": "Enable Printer"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/autoConnect",
-                  "label": "Auto Connect"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/logicalName",
-                  "label": "Printer Logical Name"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/cashdrawerEnabled",
-                  "label": "Enable Cash Drawer"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/cashdrawerLogicalName",
-                  "label": "Cash Drawer Logical Name"
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Training mode",
+          "elements": [
             {
               "type": "Control",
-              "scope": "#/properties/pos/properties/peripherals/properties/cashchanger/properties/enabled",
-              "label": "Enable Cash Changer"
-            },
+              "scope": "#/properties/pos/properties/trainingModeAvailable",
+              "label": "Training Mode Available"
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Peripherals",
+          "elements": [
             {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "Scale",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/enabled",
-                  "label": "System printer enabled"
-                },
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/scale/properties/enabled",
+                      "label": "Enable Scale"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/scale/properties/autoConnect",
+                      "label": "Auto Connect"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/scale/properties/logicalName",
+                      "label": "Logical Name"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Scanner",
+              "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/logicalName",
-                  "label": "System printer logical name"
-                },
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/scanner1/properties/logicalName",
+                      "label": "Logical Name"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/scanner1/properties/autoConnect",
+                      "label": "Auto Connect"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Printer",
+              "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/timeout",
-                  "label": "System printer timeout"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/enabled",
+                      "label": "Enable Printer"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/autoConnect",
+                      "label": "Auto Connect"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/logicalName",
+                      "label": "Printer Logical Name"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Cash drawer",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/cashdrawerEnabled",
+                      "label": "Enable Cash Drawer"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/printer/properties/cashdrawerLogicalName",
+                      "label": "Cash Drawer Logical Name"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Cash changer",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/cashchanger/properties/enabled",
+                      "label": "Enable Cash Changer"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "System printer",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/enabled",
+                      "label": "System printer enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/logicalName",
+                      "label": "System printer logical name"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/timeout",
+                      "label": "System printer timeout"
+                    }
+                  ]
                 }
               ]
             },
@@ -320,10 +323,18 @@
                       "type": "Control",
                       "scope": "#/properties/pos/properties/peripherals/properties/itab/properties/lightTower/properties/serialPort",
                       "label": "Light tower serial port"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
                     }
                   ]
                 }
-              ]
+              ],
+              "scope": "#/properties/pos/properties/peripherals/properties/itab",
+              "options": {
+                "deletable": true
+              }
             },
             {
               "type": "Group",
@@ -352,7 +363,7 @@
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/thankYou",
-                  "label": "Thank you",
+                  "label": "Farewell message",
                   "options": {
                     "detail": {
                       "type": "VerticalLayout",
@@ -399,7 +410,11 @@
                     }
                   }
                 }
-              ]
+              ],
+              "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay",
+              "options": {
+                "deletable": true
+              }
             }
           ]
         },
@@ -424,35 +439,6 @@
           "type": "Group",
           "label": "Mode",
           "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/enabled",
-                  "label": "Enable SCO Mode"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/hybrid",
-                  "label": "Enable Hybrid Mode",
-                  "rule": {
-                    "effect": "DISABLE",
-                    "condition": {
-                      "scope": "#/properties/sco/properties/enabled",
-                      "schema": {
-                        "const": false
-                      }
-                    }
-                  }
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/attendant/properties/enabled",
-                  "label": "Enable Attendant Feature"
-                }
-              ]
-            },
             {
               "type": "Control",
               "scope": "#/properties/sco/properties/sslp/properties/enabled",
@@ -489,23 +475,25 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Training mode",
+          "label": "App",
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/trainingModeAvailable",
-              "label": "Training Mode Available"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Peripherals",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/peripherals/properties/printer/properties/enabled",
-              "label": "Enable Printing"
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/trainingModeAvailable",
+                  "label": "Training Mode Available"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
             },
             {
               "type": "Label",
@@ -530,27 +518,76 @@
                   "label": "Error Sound"
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Peripherals",
+          "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/enabled",
-              "label": "Camera scanner enabled"
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts",
-              "label": "Whitelisted prompts",
-              "options": {
-                "detail": {
-                  "type": "VerticalLayout",
+              "type": "Group",
+              "label": "Printer",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
                       "type": "Control",
-                      "scope": "#/properties/id"
+                      "scope": "#/properties/mpos/properties/peripherals/properties/printer/properties/enabled",
+                      "label": "Enable Printing"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
                     }
                   ]
                 }
-              }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Camera scanner",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/enabled",
+                      "label": "Camera scanner enabled"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts",
+                  "label": "Whitelisted prompts",
+                  "options": {
+                    "detail": {
+                      "type": "VerticalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
             }
           ]
         },

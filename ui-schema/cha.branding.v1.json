@@ -179,7 +179,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "scope": "#/properties/pos/properties/theme",
+          "options": {
+            "deletable": true
+          }
         }
       ]
     },
@@ -341,7 +345,11 @@
                 }
               ]
             }
-          ]
+          ],
+          "scope": "#/properties/mpos/properties/theme",
+          "options": {
+            "deletable": true
+          }
         }
       ]
     },
