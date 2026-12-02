@@ -48,6 +48,8 @@
           },
           "params": {
             "title": "Webhook credentials",
+            "note": "To receive payment response from Adyen, create a standard Webhook in Adyen's Customer Area with Basic Authentication and paste these three values there. After you close this view you won't be able to see or copy the password in clear text again.",
+            "overwriteWarning": "If you have already created your webhook in Adyen's Customer Area, accepting these values and submitting the change in the config portal will break the integration with Adyen unless you create a new webhook in Adyen's Customer Area with the new values.",
             "fields": [
               {
                 "scope": "#/properties/webhook/properties/url",
@@ -74,19 +76,26 @@
             {
               "type": "Control",
               "scope": "#/properties/webhook/properties/url",
-              "label": "Webhook ID"
+              "label": "Webhook ID",
+              "options": {
+                "readonly": true
+              }
             },
             {
               "type": "Control",
               "scope": "#/properties/webhook/properties/username",
-              "label": "Username"
+              "label": "Username",
+              "options": {
+                "readonly": true
+              }
             },
             {
               "type": "Control",
               "scope": "#/properties/webhook/properties/password",
               "label": "Password",
               "options": {
-                "mask": true
+                "mask": true,
+                "readonly": true
               }
             }
           ]
