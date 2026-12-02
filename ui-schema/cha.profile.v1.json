@@ -106,7 +106,7 @@
                     {
                       "type": "Control",
                       "scope": "#/properties/pos/properties/peripherals/properties/scanner1/properties/logicalName",
-                      "label": "Logical Name"
+                      "label": "Scanner Logical Name"
                     },
                     {
                       "type": "Control",
@@ -455,15 +455,34 @@
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/sco/properties/language/properties/availableLanguages",
-                  "label": "Available Languages (comma-separated)"
-                },
-                {
-                  "type": "Control",
                   "scope": "#/properties/sco/properties/language/properties/defaultLanguage",
                   "label": "Default Language"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
                 }
               ]
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/sco/properties/language/properties/availableLanguages",
+              "label": "Available Languages",
+              "options": {
+                "detail": {
+                  "type": "VerticalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    }
+                  ]
+                }
+              }
             }
           ]
         }

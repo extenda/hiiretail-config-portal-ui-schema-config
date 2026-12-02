@@ -75,32 +75,6 @@
         },
         {
           "type": "Group",
-          "label": "Operator Login & Lock",
-          "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/auth/properties/operatorIdCard/properties/prefix",
-                  "label": "Operator Card ID Prefix"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/auth/properties/operatorIdCard/properties/suffix",
-                  "label": "Operator Card ID Suffix"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/lock/properties/timeout",
-                  "label": "Auto-Lock Timeout (seconds)"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
           "label": "Transactions",
           "elements": [
             {
@@ -108,13 +82,13 @@
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/transactions/properties/auth",
-                  "label": "Authorization Provider"
+                  "scope": "#/properties/pos/properties/transactions/properties/shortcutsEnabled",
+                  "label": "Enable Transaction Search Shortcut"
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/transactions/properties/shortcutsEnabled",
-                  "label": "Enable Transaction Search Shortcut"
+                  "scope": "#/properties/pos/properties/transactions/properties/auth",
+                  "label": "Authorization Provider"
                 },
                 {
                   "type": "Control",
@@ -134,16 +108,7 @@
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/transactions/properties/external/properties/pattern",
-                  "label": "External Order Number Pattern",
-                  "rule": {
-                    "effect": "SHOW",
-                    "condition": {
-                      "scope": "#/properties/pos/properties/transactions/properties/external/properties/enabled",
-                      "schema": {
-                        "const": true
-                      }
-                    }
-                  }
+                  "label": "External Order Number Pattern"
                 },
                 {
                   "type": "VerticalLayout",
@@ -1087,7 +1052,7 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Bags & PLU",
+          "label": "Bags",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -1101,21 +1066,6 @@
                   "type": "Control",
                   "scope": "#/properties/sco/properties/bags/properties/decreaseEnabled",
                   "label": "Decrease enabled"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/plu/properties/enabled",
-                  "label": "Enable PLU"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/plu/properties/shortcutsEnabled",
-                  "label": "Enable PLU Shortcuts"
                 }
               ]
             },
@@ -1156,6 +1106,27 @@
         },
         {
           "type": "Group",
+          "label": "PLU",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/plu/properties/enabled",
+                  "label": "Enable PLU"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/plu/properties/shortcutsEnabled",
+                  "label": "Enable PLU Shortcuts"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
           "label": "General",
           "elements": [
             {
@@ -1170,6 +1141,11 @@
                   "type": "Control",
                   "scope": "#/properties/sco/properties/callAssistantEnabled",
                   "label": "Enable Call Assistant"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/decreaseEnabled",
+                  "label": "Allow Quantity Decrease"
                 }
               ]
             },
@@ -1178,13 +1154,17 @@
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/sco/properties/decreaseEnabled",
-                  "label": "Allow Quantity Decrease"
+                  "scope": "#/properties/sco/properties/spotCheckEnabled",
+                  "label": "Show Spot Check Message"
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/sco/properties/spotCheckEnabled",
-                  "label": "Show Spot Check Message"
+                  "scope": "#/properties/sco/properties/itemDetails/properties/voidItemEnabled",
+                  "label": "Void item enabled"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
                 }
               ]
             }
@@ -1420,46 +1400,29 @@
           ]
         },
         {
-          "type": "Group",
-          "label": "Item details",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/itemDetails/properties/voidItemEnabled",
-              "label": "Void item enabled"
-            }
-          ]
-        },
-        {
-          "type": "Group",
+          "type": "Control",
+          "scope": "#/properties/sco/properties/paymentMenuSettings",
           "label": "Payment menu settings",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/paymentMenuSettings",
-              "label": "Payment menu settings",
-              "options": {
-                "detail": {
-                  "type": "VerticalLayout",
+          "options": {
+            "detail": {
+              "type": "VerticalLayout",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
-                      "type": "HorizontalLayout",
-                      "elements": [
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/id"
-                        },
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/imageUrl"
-                        }
-                      ]
+                      "type": "Control",
+                      "scope": "#/properties/id"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/imageUrl"
                     }
                   ]
                 }
-              }
+              ]
             }
-          ]
+          }
         }
       ]
     },
@@ -1537,22 +1500,12 @@
         },
         {
           "type": "Group",
-          "label": "Lock & PLU",
+          "label": "PLU",
           "elements": [
             {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/lock/properties/timeout",
-                  "label": "Auto-Lock Timeout (seconds)"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/plu/properties/enabled",
-                  "label": "Enable PLU"
-                }
-              ]
+              "type": "Control",
+              "scope": "#/properties/mpos/properties/plu/properties/enabled",
+              "label": "Enable PLU"
             }
           ]
         },
@@ -1565,13 +1518,13 @@
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/mpos/properties/transactions/properties/auth",
-                  "label": "Authorization Provider"
+                  "scope": "#/properties/mpos/properties/transactions/properties/shortcutsEnabled",
+                  "label": "Enable Transaction Search Shortcut"
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/mpos/properties/transactions/properties/shortcutsEnabled",
-                  "label": "Enable Transaction Search Shortcut"
+                  "scope": "#/properties/mpos/properties/transactions/properties/auth",
+                  "label": "Authorization Provider"
                 },
                 {
                   "type": "Control",
@@ -1591,16 +1544,7 @@
                 {
                   "type": "Control",
                   "scope": "#/properties/mpos/properties/transactions/properties/external/properties/pattern",
-                  "label": "External Order Number Pattern",
-                  "rule": {
-                    "effect": "SHOW",
-                    "condition": {
-                      "scope": "#/properties/mpos/properties/transactions/properties/external/properties/enabled",
-                      "schema": {
-                        "const": true
-                      }
-                    }
-                  }
+                  "label": "External Order Number Pattern"
                 },
                 {
                   "type": "VerticalLayout",

@@ -136,6 +136,32 @@
         },
         {
           "type": "Group",
+          "label": "Login & Lock",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/auth/properties/operatorIdCard/properties/prefix",
+                  "label": "Operator Card ID Prefix"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/auth/properties/operatorIdCard/properties/suffix",
+                  "label": "Operator Card ID Suffix"
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/lock/properties/timeout",
+                  "label": "Auto-Lock Timeout (seconds)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
           "label": "Payment",
           "elements": [
             {
@@ -283,6 +309,30 @@
                   "type": "Control",
                   "scope": "#/properties/mpos/properties/autoUpdate/properties/channel",
                   "label": "Update Channel"
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                },
+                {
+                  "type": "VerticalLayout",
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Lock",
+          "elements": [
+            {
+              "type": "HorizontalLayout",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/lock/properties/timeout",
+                  "label": "Auto-Lock Timeout (seconds)"
                 },
                 {
                   "type": "VerticalLayout",
