@@ -73,5 +73,13 @@
   "menuGroupColor.label": "Color",
   "menuGroupColor.description": "The background color of the button",
   "menuItemIcon.label": "Menu item icon",
-  "menuItemIcon.description": "The icon URI."
+  "menuItemIcon.description": "The icon URI.",
+  "connectionModes.label": "Connection modes",
+  "connectionModes.description": "Connection modes in which the menu item is enabled. In other modes it is shown disabled.",
+  "menuItemConnectionModeOnline.label": "Online",
+  "menuItemConnectionModeOnline.description": "Connected to the cloud Checkout Engine.",
+  "menuItemConnectionModeEdge.label": "Edge",
+  "menuItemConnectionModeEdge.description": "Connected to the Edge host instead of the cloud.",
+  "menuItemConnectionModeOffline.label": "Offline",
+  "menuItemConnectionModeOffline.description": "Running offline after losing connection to the Edge host. Not supported on mobile devices."
 }

@@ -264,7 +264,10 @@
             "canHaveChildren": false,
             "icon": "item",
             "defaults": {
-              "type": "ITEM"
+              "type": "ITEM",
+              "connectionModes": {
+                "cloud": true
+              }
             },
             "detail": {
               "type": "VerticalLayout",
@@ -345,6 +348,41 @@
                       "options": {
                         "showUnfocusedDescription": true
                       }
+                    }
+                  ]
+                },
+                {
+                  "type": "Group",
+                  "i18n": "connectionModes",
+                  "elements": [
+                    {
+                      "type": "VerticalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/connectionModes/properties/cloud",
+                          "i18n": "menuItemConnectionModeOnline",
+                          "options": {
+                            "checkbox": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/connectionModes/properties/edge",
+                          "i18n": "menuItemConnectionModeEdge",
+                          "options": {
+                            "checkbox": true
+                          }
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/connectionModes/properties/localhost",
+                          "i18n": "menuItemConnectionModeOffline",
+                          "options": {
+                            "checkbox": true
+                          }
+                        }
+                      ]
                     }
                   ]
                 },

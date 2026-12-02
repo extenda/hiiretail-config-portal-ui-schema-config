@@ -72,5 +72,13 @@
   "menuGroupColor.label": "Färg",
   "menuGroupColor.description": "Knappens bakgrundsfärg.",
   "menuItemIcon.label": "Menypostens ikon",
-  "menuItemIcon.description": "Ikonens URI."
+  "menuItemIcon.description": "Ikonens URI.",
+  "connectionModes.label": "Anslutningslägen",
+  "connectionModes.description": "Anslutningslägen där menyposten är aktiverad. I andra lägen visas den inaktiverad.",
+  "menuItemConnectionModeOnline.label": "Online",
+  "menuItemConnectionModeOnline.description": "Ansluten till Checkout Engine i molnet.",
+  "menuItemConnectionModeEdge.label": "Edge",
+  "menuItemConnectionModeEdge.description": "Ansluten till Edge-värden i stället för molnet.",
+  "menuItemConnectionModeOffline.label": "Offline",
+  "menuItemConnectionModeOffline.description": "Körs offline efter att ha tappat anslutningen till Edge-värden. Stöds inte på mobila enheter."
 }
