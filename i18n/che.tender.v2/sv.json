@@ -12,7 +12,7 @@
     "#/items/properties/terminal.description": "Hårdvara och inställningar för betalningsleverantör. Tillgängliga alternativ beror på den valda betalmedelstypen ovan. För integrerade alternativ härleder Store Data rätt betalningsplugin från kombinationen av integrationstyp och leverantör.",
     "#/items/properties/terminal/properties/card_integration.label": "Kortterminalsintegration",
     "#/items/properties/terminal/properties/card_integration.description": "Hur kortterminalen ansluter till kassan. 'Integrerad' innebär att kassan skickar beloppet till terminalen automatiskt via ett plugin — kassören ber bara kunden trycka/sätta in/dra kortet. 'Fristående' innebär att kassören manuellt anger beloppet på en separat, ej ansluten terminal; inget plugin används.",
-    "#/items/properties/terminal/properties/card_provider.label": "Kortbetalningskoppling",
+    "#/items/properties/terminal/properties/card_provider.label": "Kortbetalningsleverantör",
     "#/items/properties/terminal/properties/card_provider.description": "Betalningsleverantören (PSP) för denna integrerade kortterminal. Store Data använder detta för att ansluta rätt betalningsplugin till kassamotorn. Ej tillämpligt för fristående terminaler.",
     "#/items/properties/terminal/properties/mobile_integration.label": "Mobilbetalningsintegration",
     "#/items/properties/terminal/properties/mobile_integration.description": "Hur mobilbetalningen behandlas. 'Integrerad' innebär att kassan skickar en betalningsförfrågan direkt till kundens app via ett plugin — ingen manuell beloppsinmatning krävs. 'Fristående' innebär att en separat terminal används; inget plugin är inblandat.",

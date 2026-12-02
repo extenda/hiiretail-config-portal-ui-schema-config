@@ -19,7 +19,7 @@
   "#/items/properties/terminal/properties/card_integration.label": "Card Terminal Integration",
   "#/items/properties/terminal/properties/card_integration.description": "How the card terminal connects to the POS. 'Integrated' means the POS sends the amount to the terminal automatically via a plugin — the cashier only asks the customer to tap/insert/swipe. 'Standalone' means the cashier manually types the amount on a separate, unconnected terminal; no plugin is used.",
 
-  "#/items/properties/terminal/properties/card_provider.label": "Card Payment Connector",
+  "#/items/properties/terminal/properties/card_provider.label": "Card Payment Provider",
   "#/items/properties/terminal/properties/card_provider.description": "The payment service provider (PSP) for this integrated card terminal. Store Data uses this to connect the correct payment plugin to the checkout engine. Not applicable for standalone terminals.",
 
   "#/items/properties/terminal/properties/mobile_integration.label": "Mobile Payment Integration",
