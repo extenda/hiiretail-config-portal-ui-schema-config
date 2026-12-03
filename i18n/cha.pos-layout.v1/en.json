@@ -81,5 +81,12 @@
   "menuItemConnectionModeEdge.label": "Edge",
   "menuItemConnectionModeEdge.description": "Connected to the Edge host instead of the cloud.",
   "menuItemConnectionModeOffline.label": "Offline",
-  "menuItemConnectionModeOffline.description": "Running offline after losing connection to the Edge host. Not supported on mobile devices."
+  "menuItemConnectionModeOffline.description": "Running offline after losing connection to the Edge host. Not supported on mobile devices.",
+  "allMenusTab.label": "All menus",
+  "appTypeTabIntro.text": "Menu lists enabled for this application type. A list enabled for several application types is shared: editing it here changes it everywhere. New lists created here are enabled for this application type; use the checkboxes in the list details to share it with others.",
+  "appTypeTab.DEFAULT.label": "POS",
+  "appTypeTab.MOBILE_POS.label": "Mobile POS",
+  "appTypeTab.MOBILE_TABLET_POS.label": "Mobile Tablet POS",
+  "appTypeTab.SELF_CHECKOUT.label": "Self checkout",
+  "appTypeTab.SELF_CHECKOUT_ATTENDANT.label": "Attendant SCO"
 }
