@@ -29,6 +29,8 @@
   "This key encrypts every message sent to Adyen's Tap to Pay app and decrypts the responses from Adyen. The three values must match the ones stored in Adyen's Customer Area.": "Nyckeln krypterar alla meddelanden som skickas till Adyens Tap to Pay-app och dekrypterar svaren från Adyen. De tre värdena måste stämma med dem som finns sparade i Adyens Customer Area.",
   "Generate webhook credentials": "Generera webhook-uppgifter",
   "Webhook credentials": "Webhook-uppgifter",
+  "To receive payment response from Adyen, create a standard Webhook in Adyen's Customer Area with Basic Authentication and paste these three values there. After you close this view you won't be able to see or copy the password in clear text again.": "För att ta emot betalningssvar från Adyen skapar du en standard-webhook i Adyens Customer Area med Basic Authentication och klistrar in de här tre värdena där. När du stänger den här vyn kan du inte längre se eller kopiera lösenordet i klartext.",
+  "If you have already created your webhook in Adyen's Customer Area, accepting these values and submitting the change in the config portal will break the integration with Adyen unless you create a new webhook in Adyen's Customer Area with the new values.": "Om du redan har skapat din webhook i Adyens Customer Area bryts integrationen med Adyen när du accepterar de här värdena och sparar ändringen i konfigurationsportalen, om du inte skapar en ny webhook i Adyens Customer Area med de nya värdena.",
   "Webhook URL": "Webhook-URL",
   "Username": "Användarnamn",
   "Password": "Lösenord"

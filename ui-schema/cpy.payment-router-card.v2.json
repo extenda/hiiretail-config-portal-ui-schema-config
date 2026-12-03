@@ -4,7 +4,7 @@
     {
       "type": "Control",
       "scope": "#/properties/connector",
-      "label": "Card payment provider"
+      "label": "Card payment connector"
     },
     {
       "type": "Label",

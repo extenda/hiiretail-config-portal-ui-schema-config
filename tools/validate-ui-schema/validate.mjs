@@ -112,7 +112,7 @@ const walk = (el, ctx, path, ctxId, seenControls) => {
       errors.push(`${here}: options.elementLabelProp must be a property path or a list of them`);
     }
   }
-  for (const flag of ['mask', 'editGuard', 'viewable', 'deletable']) {
+  for (const flag of ['mask', 'editGuard', 'viewable', 'deletable', 'readonly']) {
     if (el.options?.[flag] !== undefined && typeof el.options[flag] !== 'boolean') {
       errors.push(`${here}: options.${flag} must be true or false`);
     }
@@ -197,8 +197,8 @@ if (i18n) {
     if (el.type === 'Label' && el.text) titles.push(el.text);
     if (el.type === 'Action') {
       if (el.label) titles.push(el.label);
-      const { title, note, fields } = el.params ?? {};
-      for (const t of [title, note, ...(fields ?? []).map((f) => f?.label)]) if (typeof t === 'string') titles.push(t);
+      const { title, note, overwriteWarning, fields } = el.params ?? {};
+      for (const t of [title, note, overwriteWarning, ...(fields ?? []).map((f) => f?.label)]) if (typeof t === 'string') titles.push(t);
     }
     (el.elements ?? []).forEach(collect);
     if (el.options?.detail) collect(el.options.detail);
