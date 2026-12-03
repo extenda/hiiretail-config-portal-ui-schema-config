@@ -336,6 +336,51 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "goods-received",
+            "label": "Goods received",
+            "type": "group",
+            "order": 21,
+            "children": [
+                {
+                    "id": "grc.default-reason-codes.v1",
+                    "label": "Default reason codes",
+                    "type": "kind",
+                    "order": 0,
+                    "path": "/grc.default-reason-codes.v1"
+                }
+            ]
+        },
+        {
+            "id": "stock-counts",
+            "label": "Stock counts",
+            "type": "group",
+            "order": 22,
+            "children": [
+                {
+                    "id": "stc.suspicious-stock-count-generator.v1",
+                    "label": "Suspicious item counts",
+                    "type": "kind",
+                    "order": 0,
+                    "path": "/stc.suspicious-stock-count-generator.v1"
+                }
+            ]
+        },
+        {
+            "id": "basket",
+            "label": "Basket",
+            "type": "group",
+            "order": 23,
+            "children": [
+                {
+                    "id": "ubm.default-price-calculation-engine.v1",
+                    "label": "Price calculation",
+                    "type": "kind",
+                    "order": 0,
+                    "path": "/ubm.default-price-calculation-engine.v1"
+                }
+            ]
         }
     ]
 }

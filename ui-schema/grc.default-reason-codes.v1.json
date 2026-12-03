@@ -1,0 +1,13 @@
+{
+  "type": "VerticalLayout",
+  "elements": [
+    {
+      "type": "Control",
+      "scope": "#/properties/defaultReasonCodeIdPositiveCorrections"
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/defaultReasonCodeIdNegativeCorrections"
+    }
+  ]
+}
