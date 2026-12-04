@@ -1,0 +1,45 @@
+{
+  "type": "Control",
+  "scope": "#",
+  "options": {
+    "elementLabelProp": "id",
+    "detail": {
+      "type": "VerticalLayout",
+      "elements": [
+        {
+          "type": "HorizontalLayout",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/id"
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/config/properties/type"
+            }
+          ]
+        },
+        {
+          "type": "Control",
+          "scope": "#/properties/config/properties/accountId"
+        },
+        {
+          "type": "Control",
+          "scope": "#/properties/config/properties/value",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "not": {
+                  "const": "DEFAULT"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

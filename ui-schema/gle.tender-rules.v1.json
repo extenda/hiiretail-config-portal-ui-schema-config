@@ -1,0 +1,101 @@
+{
+  "type": "Control",
+  "scope": "#",
+  "options": {
+    "elementLabelProp": "id",
+    "detail": {
+      "type": "VerticalLayout",
+      "elements": [
+        {
+          "type": "HorizontalLayout",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/id"
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/config/properties/type"
+            }
+          ]
+        },
+        {
+          "type": "Control",
+          "scope": "#/properties/config/properties/accountId"
+        },
+        {
+          "type": "Label",
+          "text": "Payment method name: enter it exactly as the payment carries it.",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "const": "PAYMENT_METHOD_NAME"
+              }
+            }
+          }
+        },
+        {
+          "type": "Label",
+          "text": "Payment provider id: enter the id of the payment provider.",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "const": "PROVIDER_ID"
+              }
+            }
+          }
+        },
+        {
+          "type": "Label",
+          "text": "Tender id: enter the id of the tender.",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "const": "INTERNAL_TENDER_ID"
+              }
+            }
+          }
+        },
+        {
+          "type": "Label",
+          "text": "Reference on rounding lines (optional). It is shown on every rounding line in the export.",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "const": "ROUNDING"
+              }
+            }
+          }
+        },
+        {
+          "type": "Control",
+          "scope": "#/properties/config/properties/value",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "not": {
+                  "const": "DEFAULT"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
