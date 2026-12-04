@@ -236,6 +236,7 @@
                               "scope": "#/properties/color",
                               "i18n": "menuGroupColor",
                               "options": {
+                                "preview": "color",
                                 "showUnfocusedDescription": true
                               }
                             },
@@ -466,6 +467,7 @@
                                   "scope": "#/properties/color",
                                   "i18n": "menuItemColor",
                                   "options": {
+                                    "preview": "color",
                                     "showUnfocusedDescription": true
                                   }
                                 },
@@ -746,6 +748,7 @@
                               "scope": "#/properties/color",
                               "i18n": "menuGroupColor",
                               "options": {
+                                "preview": "color",
                                 "showUnfocusedDescription": true
                               }
                             },
@@ -976,6 +979,7 @@
                                   "scope": "#/properties/color",
                                   "i18n": "menuItemColor",
                                   "options": {
+                                    "preview": "color",
                                     "showUnfocusedDescription": true
                                   }
                                 },
@@ -1256,6 +1260,7 @@
                               "scope": "#/properties/color",
                               "i18n": "menuGroupColor",
                               "options": {
+                                "preview": "color",
                                 "showUnfocusedDescription": true
                               }
                             },
@@ -1486,6 +1491,7 @@
                                   "scope": "#/properties/color",
                                   "i18n": "menuItemColor",
                                   "options": {
+                                    "preview": "color",
                                     "showUnfocusedDescription": true
                                   }
                                 },
@@ -1766,6 +1772,7 @@
                               "scope": "#/properties/color",
                               "i18n": "menuGroupColor",
                               "options": {
+                                "preview": "color",
                                 "showUnfocusedDescription": true
                               }
                             },
@@ -1996,6 +2003,7 @@
                                   "scope": "#/properties/color",
                                   "i18n": "menuItemColor",
                                   "options": {
+                                    "preview": "color",
                                     "showUnfocusedDescription": true
                                   }
                                 },
@@ -2276,6 +2284,7 @@
                               "scope": "#/properties/color",
                               "i18n": "menuGroupColor",
                               "options": {
+                                "preview": "color",
                                 "showUnfocusedDescription": true
                               }
                             },
@@ -2506,6 +2515,7 @@
                                   "scope": "#/properties/color",
                                   "i18n": "menuItemColor",
                                   "options": {
+                                    "preview": "color",
                                     "showUnfocusedDescription": true
                                   }
                                 },
@@ -2786,6 +2796,7 @@
                               "scope": "#/properties/color",
                               "i18n": "menuGroupColor",
                               "options": {
+                                "preview": "color",
                                 "showUnfocusedDescription": true
                               }
                             },
@@ -3016,6 +3027,7 @@
                                   "scope": "#/properties/color",
                                   "i18n": "menuItemColor",
                                   "options": {
+                                    "preview": "color",
                                     "showUnfocusedDescription": true
                                   }
                                 },
