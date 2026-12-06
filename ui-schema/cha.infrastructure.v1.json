@@ -221,16 +221,7 @@
                 {
                   "type": "Control",
                   "scope": "#/properties/sco/properties/lock/properties/timeout",
-                  "label": "Lock Screen Timeout (seconds)",
-                  "rule": {
-                    "effect": "SHOW",
-                    "condition": {
-                      "scope": "#/properties/sco/properties/lock/properties/enabled",
-                      "schema": {
-                        "const": true
-                      }
-                    }
-                  }
+                  "label": "Lock Screen Timeout (seconds)"
                 }
               ]
             }
@@ -251,16 +242,7 @@
                 {
                   "type": "Control",
                   "scope": "#/properties/sco/properties/hybrid",
-                  "label": "Enable Hybrid Mode",
-                  "rule": {
-                    "effect": "DISABLE",
-                    "condition": {
-                      "scope": "#/properties/sco/properties/enabled",
-                      "schema": {
-                        "const": false
-                      }
-                    }
-                  }
+                  "label": "Enable Hybrid Mode"
                 },
                 {
                   "type": "Control",

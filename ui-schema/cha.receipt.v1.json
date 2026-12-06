@@ -14,19 +14,9 @@
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/receipt/properties/clearTimeout",
-                  "label": "Clear Timeout (ms)"
-                },
-                {
-                  "type": "Control",
                   "scope": "#/properties/pos/properties/receipt/properties/roundedAmountDue",
                   "label": "Show Rounded Amount Due"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
+                },
                 {
                   "type": "Control",
                   "scope": "#/properties/pos/properties/receipt/properties/displayInvalidatedItems",
@@ -44,12 +34,13 @@
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/receipt/properties/layout/properties/identifierType",
-                  "label": "Item Identifier Type"
+                  "scope": "#/properties/pos/properties/receipt/properties/clearTimeout",
+                  "label": "Clear Timeout (ms)"
                 },
                 {
-                  "type": "VerticalLayout",
-                  "elements": []
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/receipt/properties/layout/properties/identifierType",
+                  "label": "Item Identifier Type"
                 },
                 {
                   "type": "VerticalLayout",
@@ -136,19 +127,9 @@
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/mpos/properties/receipt/properties/clearTimeout",
-                  "label": "Clear Timeout (ms)"
-                },
-                {
-                  "type": "Control",
                   "scope": "#/properties/mpos/properties/receipt/properties/roundedAmountDue",
                   "label": "Show Rounded Amount Due"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
+                },
                 {
                   "type": "Control",
                   "scope": "#/properties/mpos/properties/receipt/properties/displayInvalidatedItems",
@@ -166,12 +147,13 @@
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType",
-                  "label": "Item Identifier Type"
+                  "scope": "#/properties/mpos/properties/receipt/properties/clearTimeout",
+                  "label": "Clear Timeout (ms)"
                 },
                 {
-                  "type": "VerticalLayout",
-                  "elements": []
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/receipt/properties/layout/properties/identifierType",
+                  "label": "Item Identifier Type"
                 },
                 {
                   "type": "VerticalLayout",

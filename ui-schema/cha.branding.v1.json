@@ -32,15 +32,6 @@
               "type": "Control",
               "scope": "#/properties/pos/properties/externalLinks/properties/links",
               "label": "Links",
-              "rule": {
-                "effect": "SHOW",
-                "condition": {
-                  "scope": "#/properties/pos/properties/externalLinks/properties/enabled",
-                  "schema": {
-                    "const": true
-                  }
-                }
-              },
               "options": {
                 "detail": {
                   "type": "VerticalLayout",
@@ -256,15 +247,6 @@
               "type": "Control",
               "scope": "#/properties/mpos/properties/externalLinks/properties/links",
               "label": "Links",
-              "rule": {
-                "effect": "SHOW",
-                "condition": {
-                  "scope": "#/properties/mpos/properties/externalLinks/properties/enabled",
-                  "schema": {
-                    "const": true
-                  }
-                }
-              },
               "options": {
                 "detail": {
                   "type": "VerticalLayout",
