@@ -285,11 +285,11 @@
                     "path": "/eva.voucher-api.v1"
                 },
                 {
-                    "id": "eva.b2b-customer-api.v1",
+                    "id": "eva.business-customer-api.v1",
                     "label": "Hii Connect – B2B",
                     "type": "kind",
                     "order": 8,
-                    "path": "/eva.b2b-customer-api.v1"
+                    "path": "/eva.business-customer-api.v1"
                 },
                 {
                     "id": "eva.bank-id-connector-config.v1",
