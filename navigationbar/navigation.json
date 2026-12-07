@@ -217,17 +217,7 @@
                     "label": "Hii Connect – Loyalty – SPI",
                     "type": "kind",
                     "order": 2,
-                    "path": "/loy.external-api.v1",
-                    "rule": {
-                        "effect": "DISABLE",
-                        "condition": {
-                            "kind": "loy.routing-api.v1",
-                            "field": "connector",
-                            "in": [
-                                "UNIFIED_SPI"
-                            ]
-                        }
-                    }
+                    "path": "/loy.external-api.v1"
                 },
                 {
                     "id": "loy.voyado-api.v1",
