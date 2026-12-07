@@ -497,6 +497,7 @@
               "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem",
               "label": "Add item",
               "options": {
+                "deletable": true,
                 "detail": {
                   "type": "VerticalLayout",
                   "elements": [
