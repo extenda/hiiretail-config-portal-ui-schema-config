@@ -381,6 +381,71 @@
                     "path": "/ubm.default-price-calculation-engine.v1"
                 }
             ]
+        },
+        {
+            "id": "general-ledger",
+            "label": "General ledger",
+            "type": "group",
+            "order": 24,
+            "children": [
+                {
+                    "id": "gle.tender-rules.v1",
+                    "label": "Tender rules",
+                    "type": "kind",
+                    "order": 0,
+                    "path": "/gle.tender-rules.v1"
+                },
+                {
+                    "id": "gle.tax-rules.v1",
+                    "label": "Tax rules",
+                    "type": "kind",
+                    "order": 1,
+                    "path": "/gle.tax-rules.v1"
+                },
+                {
+                    "id": "gle.sales-and-returns-rules.v1",
+                    "label": "Sales and returns rules",
+                    "type": "kind",
+                    "order": 2,
+                    "path": "/gle.sales-and-returns-rules.v1"
+                },
+                {
+                    "id": "gle.expense-rules.v1",
+                    "label": "Expense rules",
+                    "type": "kind",
+                    "order": 3,
+                    "path": "/gle.expense-rules.v1"
+                },
+                {
+                    "id": "gle.income-rules.v1",
+                    "label": "Income rules",
+                    "type": "kind",
+                    "order": 4,
+                    "path": "/gle.income-rules.v1"
+                },
+                {
+                    "id": "gle.gift-card-rules.v1",
+                    "label": "Gift card rules",
+                    "type": "kind",
+                    "order": 5,
+                    "path": "/gle.gift-card-rules.v1"
+                }
+            ]
+        },
+        {
+            "id": "cash-management",
+            "label": "Cash management",
+            "type": "group",
+            "order": 25,
+            "children": [
+                {
+                    "id": "cmm.safe-audits-mandatory-properties.v1",
+                    "label": "Safe audit properties",
+                    "type": "kind",
+                    "order": 0,
+                    "path": "/cmm.safe-audits-mandatory-properties.v1"
+                }
+            ]
         }
     ]
 }

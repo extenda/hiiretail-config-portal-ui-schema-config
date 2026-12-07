@@ -1,0 +1,87 @@
+{
+  "type": "Control",
+  "scope": "#",
+  "options": {
+    "elementLabelProp": "id",
+    "detail": {
+      "type": "VerticalLayout",
+      "elements": [
+        {
+          "type": "HorizontalLayout",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/id"
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/config/properties/type"
+            }
+          ]
+        },
+        {
+          "type": "Control",
+          "scope": "#/properties/config/properties/accountId"
+        },
+        {
+          "type": "Label",
+          "text": "Item id: enter the id of the item.",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "const": "ITEM_ID"
+              }
+            }
+          }
+        },
+        {
+          "type": "Label",
+          "text": "Item category id: enter the id of the item category.",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "const": "CATEGORY_ID"
+              }
+            }
+          }
+        },
+        {
+          "type": "Label",
+          "text": "Tax group id: enter the id of the tax group.",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "const": "TAX_GROUP_ID"
+              }
+            }
+          }
+        },
+        {
+          "type": "Control",
+          "scope": "#/properties/config/properties/value",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "not": {
+                  "const": "DEFAULT"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
