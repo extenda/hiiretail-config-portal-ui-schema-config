@@ -1,0 +1,8 @@
+{
+  "#.label": "Pantroutning",
+  "#.description": "Vilken pantkoppling som hanterar pant för det här målet. Ändringar gäller inom 5 minuter.",
+  "#/oneOf/0.title": "Tomra",
+  "#/oneOf/0.description": "Pant går till Tomra. Inställningarna finns under Hii Connect – Deposit – Tomra.",
+  "#/oneOf/1.title": "RVM-pant-SPI",
+  "#/oneOf/1.description": "Pant går till RVM-pant-SPI. Inställningarna finns under Hii Connect – Deposit – SPI."
+}

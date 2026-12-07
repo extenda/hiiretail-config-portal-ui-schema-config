@@ -1,18 +1,24 @@
 {
   "type": "VerticalLayout",
-  "options": {
-    "activeWhen": {
-      "kind": "loy.routing-api.v1",
-      "path": "connector",
-      "equals": "VOYADO",
-      "whenMissing": "UNIFIED_SPI"
-    }
-  },
   "elements": [
     {
       "type": "Control",
-      "scope": "#",
-      "label": "Voyado connector"
+      "scope": "#/properties/baseUrl"
+    },
+    {
+      "type": "Group",
+      "label": "Authentication",
+      "i18n": "authenticationConfig",
+      "elements": [
+        {
+          "type": "Control",
+          "scope": "#/properties/authenticationConfig/properties/key"
+        }
+      ]
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/enabledBalancePoints"
     }
   ]
 }

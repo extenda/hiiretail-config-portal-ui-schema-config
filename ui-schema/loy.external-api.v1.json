@@ -1,18 +1,14 @@
 {
   "type": "VerticalLayout",
-  "options": {
-    "activeWhen": {
-      "kind": "loy.routing-api.v1",
-      "path": "connector",
-      "equals": "UNIFIED_SPI",
-      "whenMissing": "UNIFIED_SPI"
-    }
-  },
   "elements": [
     {
       "type": "Control",
+      "scope": "#/properties/baseUrl"
+    },
+    {
+      "type": "Control",
       "scope": "#",
-      "label": "Loyalty Configuration Type"
+      "label": "Authentication"
     }
   ]
 }

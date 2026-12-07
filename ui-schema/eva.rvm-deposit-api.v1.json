@@ -1,0 +1,22 @@
+{
+  "type": "VerticalLayout",
+  "elements": [
+    {
+      "type": "Control",
+      "scope": "#/properties/baseUrl"
+    },
+    {
+      "type": "Control",
+      "scope": "#",
+      "label": "Authentication"
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/refundValues"
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/depositValidation"
+    }
+  ]
+}

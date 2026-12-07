@@ -1,0 +1,18 @@
+{
+  "type": "VerticalLayout",
+  "elements": [
+    {
+      "type": "Control",
+      "scope": "#",
+      "label": "Tomra account"
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/refundValues"
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/depositValidation"
+    }
+  ]
+}
