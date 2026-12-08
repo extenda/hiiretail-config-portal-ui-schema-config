@@ -39,5 +39,7 @@
   "#/properties/baseUrl.label": "Base URL",
   "#/properties/baseUrl.description": "Address of the API, for example https://api.example.com.",
   "#/properties/baseUrl.error.format": "Enter an https:// address without a slash at the end.",
-  "#/properties/baseUrl.error.pattern": "Enter an https:// address without a slash at the end."
+  "#/properties/baseUrl.error.pattern": "Enter an https:// address without a slash at the end.",
+  "#/oneOf/3.title": "Not configured",
+  "#/oneOf/3.description": "No B2B connection is set for this target."
 }

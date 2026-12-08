@@ -13,5 +13,7 @@
     "#/properties/authenticationConfig/properties/privateKey.label": "Privat nyckel",
     "#/properties/authenticationConfig/properties/privateKey.description": "Privat nyckel i PEM-format: ladda upp .pem-filen. Så hämtar ni den ur .p12-filen: openssl pkcs12 -in bankid.p12 -nocerts -out private-key.pem (lägg till -legacy med OpenSSL 3 om filen inte går att öppna).",
     "#/properties/authenticationConfig/properties/passphrase.label": "Lösenfras",
-    "#/properties/authenticationConfig/properties/passphrase.description": "Lösenfras för den privata nyckeln, den ni valde när ni hämtade ut den ur .p12-filen."
+    "#/properties/authenticationConfig/properties/passphrase.description": "Lösenfras för den privata nyckeln, den ni valde när ni hämtade ut den ur .p12-filen.",
+    "#/oneOf/2.title": "Inte konfigurerad",
+    "#/oneOf/2.description": "Ingen BankID-anslutning är angiven för det här målet."
 }

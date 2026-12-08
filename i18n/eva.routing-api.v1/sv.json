@@ -4,5 +4,7 @@
   "#/oneOf/0.title": "Tomra",
   "#/oneOf/0.description": "Pant går till Tomra. Inställningarna finns under Hii Connect – Deposit – Tomra.",
   "#/oneOf/1.title": "RVM-pant-SPI",
-  "#/oneOf/1.description": "Pant går till RVM-pant-SPI. Inställningarna finns under Hii Connect – Deposit – SPI."
+  "#/oneOf/1.description": "Pant går till RVM-pant-SPI. Inställningarna finns under Hii Connect – Deposit – SPI.",
+  "#/oneOf/2.title": "Inte konfigurerad",
+  "#/oneOf/2.description": "Pant avvisas: ingen pantkoppling är vald."
 }

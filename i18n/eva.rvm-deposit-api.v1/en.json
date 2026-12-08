@@ -69,5 +69,7 @@
   "#/properties/depositValidation/properties/storeIdCheck/oneOf/0.title": "Reject RVM vouchers from other stores",
   "#/properties/depositValidation/properties/storeIdCheck/oneOf/1.title": "Reject RVM vouchers from other stores",
   "#/properties/depositValidation/properties/storeIdCheck/properties/storeId.label": "Store ID in barcode",
-  "#/properties/depositValidation/properties/storeIdCheck/properties/storeId.description": "Optional. The store ID this store has in deposit barcodes, when it differs from the store ID in Hii Retail."
+  "#/properties/depositValidation/properties/storeIdCheck/properties/storeId.description": "Optional. The store ID this store has in deposit barcodes, when it differs from the store ID in Hii Retail.",
+  "#/oneOf/3.title": "Not configured",
+  "#/oneOf/3.description": "No RVM deposit SPI connection is set for this target."
 }

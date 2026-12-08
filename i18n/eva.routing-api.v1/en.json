@@ -4,5 +4,7 @@
   "#/oneOf/0.title": "Tomra",
   "#/oneOf/0.description": "Deposits go to Tomra. Its settings are under Hii Connect – Deposit – Tomra.",
   "#/oneOf/1.title": "RVM deposit SPI",
-  "#/oneOf/1.description": "Deposits go to the RVM deposit SPI. Its settings are under Hii Connect – Deposit – SPI."
+  "#/oneOf/1.description": "Deposits go to the RVM deposit SPI. Its settings are under Hii Connect – Deposit – SPI.",
+  "#/oneOf/2.title": "Not configured",
+  "#/oneOf/2.description": "Deposits are rejected: no deposit connector is set."
 }

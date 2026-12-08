@@ -13,5 +13,7 @@
     "#/properties/authenticationConfig/properties/privateKey.label": "Private key",
     "#/properties/authenticationConfig/properties/privateKey.description": "Private key in PEM format: upload the .pem file. To get it from the .p12 file: openssl pkcs12 -in bankid.p12 -nocerts -out private-key.pem (add -legacy with OpenSSL 3 if the file does not open).",
     "#/properties/authenticationConfig/properties/passphrase.label": "Passphrase",
-    "#/properties/authenticationConfig/properties/passphrase.description": "Passphrase of the private key, the one you chose when extracting it from the .p12 file."
+    "#/properties/authenticationConfig/properties/passphrase.description": "Passphrase of the private key, the one you chose when extracting it from the .p12 file.",
+    "#/oneOf/2.title": "Not configured",
+    "#/oneOf/2.description": "No BankID connection is set for this target."
 }

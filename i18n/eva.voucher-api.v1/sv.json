@@ -39,5 +39,7 @@
   "#/properties/baseUrl.label": "Bas-URL",
   "#/properties/baseUrl.description": "API:ets adress, till exempel https://api.example.com.",
   "#/properties/baseUrl.error.format": "Ange en https://-adress utan snedstreck i slutet.",
-  "#/properties/baseUrl.error.pattern": "Ange en https://-adress utan snedstreck i slutet."
+  "#/properties/baseUrl.error.pattern": "Ange en https://-adress utan snedstreck i slutet.",
+  "#/oneOf/3.title": "Inte konfigurerad",
+  "#/oneOf/3.description": "Ingen anslutning till voucher-SPI är angiven för det här målet."
 }

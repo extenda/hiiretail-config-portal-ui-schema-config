@@ -46,5 +46,7 @@
   "#/properties/depositValidation/properties/storeIdCheck/oneOf/0.title": "Avvisa pantkvitton från pantautomater i andra butiker",
   "#/properties/depositValidation/properties/storeIdCheck/oneOf/1.title": "Avvisa pantkvitton från pantautomater i andra butiker",
   "#/properties/depositValidation/properties/storeIdCheck/properties/storeId.label": "Butiks-ID i streckkoden",
-  "#/properties/depositValidation/properties/storeIdCheck/properties/storeId.description": "Valfritt. Butiks-ID som den här butiken har i pantstreckkoder, när det skiljer sig från butiks-ID i Hii Retail."
+  "#/properties/depositValidation/properties/storeIdCheck/properties/storeId.description": "Valfritt. Butiks-ID som den här butiken har i pantstreckkoder, när det skiljer sig från butiks-ID i Hii Retail.",
+  "#/oneOf/2.title": "Inte konfigurerad",
+  "#/oneOf/2.description": "Inget Tomra-konto är angivet för det här målet."
 }
