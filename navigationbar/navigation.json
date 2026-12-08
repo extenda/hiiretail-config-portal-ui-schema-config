@@ -261,41 +261,24 @@
                     }
                 },
                 {
-                    "id": "eva.tomra-api.v1",
-                    "label": "Hii Connect – Deposit – Tomra",
-                    "type": "kind",
-                    "order": 6,
-                    "path": "/eva.tomra-api.v1",
-                    "rule": {
-                        "effect": "DISABLE",
-                        "condition": {
-                            "kind": "eva.routing-api.v1",
-                            "field": "depositConnector",
-                            "in": [
-                                "TOMRA"
-                            ]
-                        }
-                    }
-                },
-                {
                     "id": "eva.voucher-api.v1",
                     "label": "Hii Connect – Voucher – SPI",
                     "type": "kind",
-                    "order": 7,
+                    "order": 6,
                     "path": "/eva.voucher-api.v1"
                 },
                 {
                     "id": "eva.business-customer-api.v1",
                     "label": "Hii Connect – B2B",
                     "type": "kind",
-                    "order": 8,
+                    "order": 7,
                     "path": "/eva.business-customer-api.v1"
                 },
                 {
                     "id": "eva.bank-id-connector-config.v1",
                     "label": "Hii Connect – BankID",
                     "type": "kind",
-                    "order": 9,
+                    "order": 8,
                     "path": "/eva.bank-id-connector-config.v1"
                 },
                 {
