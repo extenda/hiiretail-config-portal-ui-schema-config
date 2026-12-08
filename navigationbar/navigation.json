@@ -211,6 +211,13 @@
                     "type": "kind",
                     "order": 13,
                     "path": "/svi.omnium-oms-connector-config.v3"
+                },
+                {
+                    "id": "svi.tms-config.v1",
+                    "label": "TMS Connector",
+                    "type": "kind",
+                    "order": 14,
+                    "path": "/svi.tms-config.v1"
                 }
             ]
         },
