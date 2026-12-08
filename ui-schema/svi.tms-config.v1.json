@@ -1,0 +1,120 @@
+{
+  "type": "VerticalLayout",
+  "elements": [
+    {
+      "type": "Group",
+      "label": "Store settings",
+      "elements": [
+        {
+          "type": "Label",
+          "text": "Used for the delivery options, prices and bookings of this store. Set the values once for the tenant; set a value on a store only when that store is different."
+        },
+        {
+          "type": "Control",
+          "scope": "#/properties/provider",
+          "label": "Transport provider",
+          "options": {
+            "showUnfocusedDescription": true
+          }
+        },
+        {
+          "type": "HorizontalLayout",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/currency",
+              "label": "Currency",
+              "options": {
+                "showUnfocusedDescription": true,
+                "enumSource": {
+                  "type": "request",
+                  "request": {
+                    "url": "{api:ccc-api}/api/v1/config/cur.currencies.v1/values/{target.path}"
+                  },
+                  "response": {
+                    "itemsPath": "value",
+                    "valueKey": "id",
+                    "labelKey": "id"
+                  }
+                }
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/locale",
+              "label": "Locale",
+              "options": {
+                "showUnfocusedDescription": true
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Group",
+      "label": "nShift account",
+      "elements": [
+        {
+          "type": "Label",
+          "text": "Get these values from nShift. Values set for the tenant apply to every store; set them on a store only if it uses its own nShift account. Secret fields are encrypted when saved and are never shown again: to replace one, click Edit and type the new value."
+        },
+        {
+          "type": "Group",
+          "label": "Checkout: delivery options",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/nshift/properties/clientId",
+              "label": "Checkout client ID",
+              "options": {
+                "showUnfocusedDescription": true
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/nshift/properties/clientSecret",
+              "label": "Checkout client secret",
+              "options": {
+                "showUnfocusedDescription": true,
+                "mask": true
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/nshift/properties/checkoutConnectionId",
+              "label": "Checkout connection ID",
+              "options": {
+                "showUnfocusedDescription": true
+              }
+            }
+          ]
+        },
+        {
+          "type": "Group",
+          "label": "Delivery: booking and labels",
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/nshift/properties/deliveryApiKey",
+              "label": "Delivery API key",
+              "options": {
+                "showUnfocusedDescription": true,
+                "mask": true
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/nshift/properties/deliveryApiSecret",
+              "label": "Delivery API secret",
+              "options": {
+                "showUnfocusedDescription": true,
+                "mask": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
