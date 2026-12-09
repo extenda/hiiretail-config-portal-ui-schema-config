@@ -331,7 +331,7 @@
                     "enumSource": {
                       "type": "request",
                       "request": {
-                        "url": "{api:ccc-api}/api/v1/config/che.tender.preview/values/{target.path}"
+                        "url": "{api:ccc-api}/api/v1/config/che.tender.v3/values/{target.path}"
                       },
                       "response": {
                         "itemsPath": "value",
