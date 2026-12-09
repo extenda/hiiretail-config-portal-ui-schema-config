@@ -15,11 +15,11 @@
                     "path": "/che.tender.v2"
                 },
                 {
-                    "id": "che.tender.preview",
+                    "id": "che.tender.v3",
                     "label": "List and create tenders (new, preview)",
                     "type": "kind",
                     "order": 1,
-                    "path": "/che.tender.preview"
+                    "path": "/che.tender.v3"
                 }
             ]
         },

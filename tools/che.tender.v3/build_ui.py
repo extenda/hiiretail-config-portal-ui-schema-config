@@ -1,7 +1,7 @@
-"""Builds the che.tender.preview UI schema and the English i18n file from the data schema.
+"""Builds the che.tender.v3 UI schema and the English i18n file from the data schema.
 
 Usage, from the repository root:
-    python tools/che.tender.preview/build_ui.py <path to hiiretail-json-schema-registry>/customer-config/checkout-config/che.tender.preview.json
+    python tools/che.tender.v3/build_ui.py <path to hiiretail-json-schema-registry>/customer-config/checkout-config/che.tender.preview.json
 
 Every setting is offered for every tender type. The foreign currency group, which shows the currency field, is read
 from the schema's $defs, and every label and help text from the schema's titles and descriptions, so rerunning it
@@ -20,8 +20,8 @@ if len(sys.argv) < 2:
 
 ROOT = Path(__file__).resolve().parents[2]
 SCHEMA_PATH = Path(sys.argv[1])
-UI_SCHEMA_PATH = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "ui-schema" / "che.tender.preview.json"
-TEXTS_PATH = Path(sys.argv[3]) if len(sys.argv) > 3 else ROOT / "i18n" / "che.tender.preview" / "en.json"
+UI_SCHEMA_PATH = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "ui-schema" / "che.tender.v3.json"
+TEXTS_PATH = Path(sys.argv[3]) if len(sys.argv) > 3 else ROOT / "i18n" / "che.tender.v3" / "en.json"
 
 SCHEMA = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
 TENDER = SCHEMA["items"]
@@ -162,7 +162,7 @@ def change_fields():
              "enabled tender, neither loyalty points nor a mobile payment whose connection is INTEGRATED, that allows refunds, has no minimum "
              "amounts and does not have 'No Split Payment' on."),
         control(CHANGE + "tenderId",
-                **enum_source("{api:ccc-api}/api/v1/config/che.tender.preview/values/{target.path}", "name",
+                **enum_source("{api:ccc-api}/api/v1/config/che.tender.v3/values/{target.path}", "name",
                               "type.kind", columns=[("type.integration", "Connection")])),
         horizontal([control(CHANGE + "threshold"), control(CHANGE + "autoCompleteLimit")]),
     ])

@@ -60,10 +60,10 @@ Contains theme configuration files for different tenants. Each tenant can have i
 
 Generators for forms that are built from their data schema instead of written by hand.
 
-`tools/che.tender.preview/build_ui.py` writes `ui-schema/che.tender.preview.json` and `i18n/che.tender.preview/en.json` from the tender schema in hiiretail-json-schema-registry. Labels, help texts and the foreign currency group the currency field uses all come from that schema, so change the schema first and then run, from the repository root:
+`tools/che.tender.v3/build_ui.py` writes `ui-schema/che.tender.v3.json` and `i18n/che.tender.v3/en.json` from the tender schema in hiiretail-json-schema-registry. That schema is still `che.tender.preview.json`, which `che.tender.v3` uses until the schema is final. Labels, help texts and the foreign currency group the currency field uses all come from that schema, so change the schema first and then run, from the repository root:
 
 ```bash
-python tools/che.tender.preview/build_ui.py ../hiiretail-json-schema-registry/customer-config/checkout-config/che.tender.preview.json
+python tools/che.tender.v3/build_ui.py ../hiiretail-json-schema-registry/customer-config/checkout-config/che.tender.preview.json
 ```
 
 Do not edit the two generated files by hand: the next run overwrites them.
@@ -261,7 +261,7 @@ PR checklist (copy into the description):
 | Label missing or a raw path shows in the portal | The `en.json` key is missing or mis-prefixed. Array-root schemas use `#/items/properties/...` for labels but `#/properties/...` for scopes. |
 | I need a permission or an API-backed dropdown | Tell the agent the permission string, or the exact endpoint plus `valueKey`/`labelKey`; it will not guess. |
 | The schema has no `title`/`description` | Labels derive from property names and descriptions are absent. Improving the schema beats hand-editing the output; then re-run. |
-| I hand-edited and want to regenerate | A re-run on an existing kind is an update that keeps valid labels, groups, permissions; review the diff. Kinds with their own generator in `tools/` (`che.tender.preview`) use that. |
+| I hand-edited and want to regenerate | A re-run on an existing kind is an update that keeps valid labels, groups, permissions; review the diff. Kinds with their own generator in `tools/` (`che.tender.v3`) use that. |
 | Output differs between runs | Layout is a judgement call. Ask for the grouping you want; the validator guarantees correctness, not taste. |
 
 ### 11. How the agent is built, changing it, getting help
