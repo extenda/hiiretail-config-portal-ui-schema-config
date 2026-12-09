@@ -322,7 +322,8 @@
                       "scope": "#/properties/enabled"
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             }
           ]
@@ -392,7 +393,8 @@
                       ]
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             }
           ]
@@ -535,7 +537,8 @@
                       ]
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             },
             {
@@ -581,7 +584,8 @@
                       "scope": "#/properties/id"
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             }
           ]
@@ -690,7 +694,8 @@
                       "scope": "#/properties/imageUrl"
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             }
           ]
@@ -749,7 +754,8 @@
                       ]
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             }
           ]
@@ -775,7 +781,8 @@
                       "scope": "#/properties/whitelisted"
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             },
             {
@@ -800,7 +807,8 @@
                       ]
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             }
           ]
@@ -1065,7 +1073,8 @@
                       ]
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             }
           ]

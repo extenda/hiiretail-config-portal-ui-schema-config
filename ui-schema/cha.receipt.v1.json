@@ -61,7 +61,8 @@
                       "scope": "#/properties/id"
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             }
           ]
@@ -107,7 +108,8 @@
                       "scope": "#/properties/id"
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             }
           ]
@@ -174,7 +176,8 @@
                       "scope": "#/properties/id"
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             }
           ]
