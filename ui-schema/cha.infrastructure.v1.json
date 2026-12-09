@@ -107,7 +107,8 @@
                       "scope": "#/properties/id"
                     }
                   ]
-                }
+                },
+                "deletable": true
               }
             },
             {
