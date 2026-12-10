@@ -1,0 +1,122 @@
+name: Translations
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - translations/**
+      - tools/translations/**
+      - .github/workflows/translations.yml
+  pull_request:
+    paths:
+      - translations/**
+      - tools/translations/**
+      - .github/workflows/translations.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && format('ui-translations-dry-run-{0}', github.event.pull_request.number) || 'ui-translations-publish' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      modules: ${{ steps.modules.outputs.modules }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Test the check script
+        run: node --test tools/translations/check.test.mjs
+
+      - name: Check translations
+        run: node tools/translations/check.mjs
+
+      - name: List modules
+        id: modules
+        run: |
+          modules=$(find translations -mindepth 2 -maxdepth 2 -name en-US.json -printf '%h\n' \
+            | xargs -n1 basename | sort | jq -Rnc '[inputs]')
+          echo "modules=$modules" >> "$GITHUB_OUTPUT"
+
+  dry-run:
+    if: github.event_name == 'pull_request'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJSON(needs.check.outputs.modules) }}
+    env:
+      SERVICE_ACCOUNT_KEY: ${{ secrets.GCLOUD_AUTH_STAGING }}
+    steps:
+      - name: Skip without credentials
+        if: env.SERVICE_ACCOUNT_KEY == ''
+        run: echo "::notice::No staging credentials for this pull request, the dry run of ${{ matrix.module }} is skipped."
+
+      - uses: actions/checkout@v7
+        if: env.SERVICE_ACCOUNT_KEY != ''
+
+      - uses: extenda/actions/translations@v0
+        if: env.SERVICE_ACCOUNT_KEY != ''
+        with:
+          service-account-key: ${{ env.SERVICE_ACCOUNT_KEY }}
+          module-id: ${{ matrix.module }}
+          path: translations/${{ matrix.module }}/
+          environment: staging
+          dry-run: 'true'
+
+  publish-staging:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJSON(needs.check.outputs.modules) }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: extenda/actions/translations@v0
+        with:
+          service-account-key: ${{ secrets.GCLOUD_AUTH_STAGING }}
+          module-id: ${{ matrix.module }}
+          path: translations/${{ matrix.module }}/
+          environment: staging
+
+  publish-prod:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs:
+      - check
+      - publish-staging
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJSON(needs.check.outputs.modules) }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: extenda/actions/translations@v0
+        with:
+          service-account-key: ${{ secrets.GCLOUD_AUTH_PROD }}
+          module-id: ${{ matrix.module }}
+          path: translations/${{ matrix.module }}/
+          environment: prod

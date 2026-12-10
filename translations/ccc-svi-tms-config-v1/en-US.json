@@ -1,0 +1,74 @@
+{
+  "#.label": {
+    "value": "TMS Connector Configuration"
+  },
+  "#/properties/provider.label": {
+    "value": "Transport provider"
+  },
+  "#/properties/provider.description": {
+    "value": "Who prices, books and prints shipments for this store. Only nShift is available today."
+  },
+  "#/properties/currency.label": {
+    "value": "Currency"
+  },
+  "#/properties/currency.description": {
+    "value": "Currency of the delivery prices shown to the customer. The list shows the currencies set up for the tenant; if it is empty, add the currency in Currencies first."
+  },
+  "#/properties/locale.label": {
+    "value": "Locale"
+  },
+  "#/properties/locale.description": {
+    "value": "Language and country of the delivery option names and texts, for example sv-SE (Swedish, Sweden). Its language part is also the language sent to nShift."
+  },
+  "#/properties/nshift.label": {
+    "value": "nShift account"
+  },
+  "#/properties/nshift/properties/clientId.label": {
+    "value": "Checkout client ID"
+  },
+  "#/properties/nshift/properties/clientId.description": {
+    "value": "From nShift Checkout. Used together with the client secret to connect to nShift Checkout."
+  },
+  "#/properties/nshift/properties/clientSecret.label": {
+    "value": "Checkout client secret"
+  },
+  "#/properties/nshift/properties/clientSecret.description": {
+    "value": "From nShift Checkout. Encrypted when saved and never shown again."
+  },
+  "#/properties/nshift/properties/checkoutConnectionId.label": {
+    "value": "Checkout connection ID"
+  },
+  "#/properties/nshift/properties/checkoutConnectionId.description": {
+    "value": "From nShift Checkout. Selects the checkout setup that decides which delivery options are offered. Often different per store."
+  },
+  "#/properties/nshift/properties/deliveryApiKey.label": {
+    "value": "Delivery API key"
+  },
+  "#/properties/nshift/properties/deliveryApiKey.description": {
+    "value": "From nShift Delivery. Used to book shipments and print labels."
+  },
+  "#/properties/nshift/properties/deliveryApiSecret.label": {
+    "value": "Delivery API secret"
+  },
+  "#/properties/nshift/properties/deliveryApiSecret.description": {
+    "value": "From nShift Delivery. Encrypted when saved and never shown again."
+  },
+  "label.store-settings": {
+    "value": "Store settings"
+  },
+  "label.used-for-the-delivery-options-prices-and-bookings-of-this-store-set-the-values-once-for-the-tenant-set-a-value-on-a-store-only-when-that-store-is-different": {
+    "value": "Used for the delivery options, prices and bookings of this store. Set the values once for the tenant; set a value on a store only when that store is different."
+  },
+  "label.nshift-account": {
+    "value": "nShift account"
+  },
+  "label.get-these-values-from-nshift-values-set-for-the-tenant-apply-to-every-store-set-them-on-a-store-only-if-it-uses-its-own-nshift-account-secret-fields-are-encrypted-when-saved-and-are-never-shown-again-to-replace-one-click-edit-and-type-the-new-value": {
+    "value": "Get these values from nShift. Values set for the tenant apply to every store; set them on a store only if it uses its own nShift account. Secret fields are encrypted when saved and are never shown again: to replace one, click Edit and type the new value."
+  },
+  "label.checkout-delivery-options": {
+    "value": "Checkout: delivery options"
+  },
+  "label.delivery-booking-and-labels": {
+    "value": "Delivery: booking and labels"
+  }
+}

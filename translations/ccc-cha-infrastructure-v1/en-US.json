@@ -1,0 +1,374 @@
+{
+  "#.label": {
+    "value": "Checkout App: Infrastructure"
+  },
+  "#.description": {
+    "value": "Connections to back-end services (Checkout Engine server, Edge, payment providers), software updates, log upload and the self-checkout mode (SCO, hybrid, attendant). With a section per touchpoint: POS, self-checkout and mobile POS."
+  },
+  "#/properties/pos.label": {
+    "value": "POS"
+  },
+  "#/properties/pos.description": {
+    "value": "Staffed till: the desktop Checkout App in POS mode."
+  },
+  "#/properties/pos/properties/server.label": {
+    "value": "Server"
+  },
+  "#/properties/pos/properties/server.description": {
+    "value": "Server settings."
+  },
+  "#/properties/pos/properties/server/properties/host.label": {
+    "value": "Checkout Engine API Host"
+  },
+  "#/properties/pos/properties/server/properties/host.description": {
+    "value": "Checkout Engine API URL."
+  },
+  "#/properties/pos/properties/server/properties/networkCallTimeout.label": {
+    "value": "Network Call Timeout (ms)"
+  },
+  "#/properties/pos/properties/server/properties/networkCallTimeout.description": {
+    "value": "The timeout for network calls. In milliseconds."
+  },
+  "#/properties/pos/properties/edge.label": {
+    "value": "Edge"
+  },
+  "#/properties/pos/properties/edge.description": {
+    "value": "Edge settings."
+  },
+  "#/properties/pos/properties/edge/properties/offline.label": {
+    "value": "Offline"
+  },
+  "#/properties/pos/properties/edge/properties/offline.description": {
+    "value": "This is a definition of the offline settings."
+  },
+  "#/properties/pos/properties/edge/properties/offline/properties/enabled.label": {
+    "value": "Offline enabled"
+  },
+  "#/properties/pos/properties/edge/properties/offline/properties/enabled.description": {
+    "value": "Enables offline integration. When enabled, losing connection to the Edge host will make the app switch to the offline local solution. Only works when the Edge host is configured. Not supported on mobile devices."
+  },
+  "#/properties/pos/properties/edge/properties/host.label": {
+    "value": "Edge Host URL"
+  },
+  "#/properties/pos/properties/edge/properties/host.description": {
+    "value": "Edge host URL. Allows the application to switch to the Edge solution offline."
+  },
+  "#/properties/pos/properties/connect.label": {
+    "value": "Payment"
+  },
+  "#/properties/pos/properties/connect.description": {
+    "value": "POS payment providers settings definitions."
+  },
+  "#/properties/pos/properties/connect/properties/mode.label": {
+    "value": "Connection mode"
+  },
+  "#/properties/pos/properties/connect/properties/mode.description": {
+    "value": "Sets the connection mode for reading payment messages."
+  },
+  "#/properties/pos/properties/autoUpdate.label": {
+    "value": "Auto update"
+  },
+  "#/properties/pos/properties/autoUpdate.description": {
+    "value": "Auto-update settings."
+  },
+  "#/properties/pos/properties/autoUpdate/properties/channel.label": {
+    "value": "Update Channel"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/channel.description": {
+    "value": "The channel for the update. Customers must use only the preview and stable channels - internal is reserved. All new updates will appear in the preview channel before being promoted to the stable channel. A preview channel will get preview and stable updates. A stable channel will get only stable updates. Customers are encouraged to setup a few tills on the preview channels to test drive new updates before being promoted to stable."
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion.label": {
+    "value": "Maintenance exclusion"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion.description": {
+    "value": "The maintenance exclusion window for the update. The exclusion maintenance period takes precedence over any scheduled maintenance window. Maximum of 30 days allowed. The exclusion window is applied only for stable channel and only for major and minor updates(semantic versioning)."
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start.label": {
+    "value": "Exclusion Start (UTC)"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/start.description": {
+    "value": "The start date and time of the maintenance exclusion. Specify in the UTC time zone."
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/duration.label": {
+    "value": "Exclusion Duration (days)"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceExclusion/properties/duration.description": {
+    "value": "The number of days from the start date for the maintenance exclusion to take precedence. Maximum 30 days."
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow.label": {
+    "value": "Maintenance window"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow.description": {
+    "value": "The maintenance window for the update. During this window the update will download and install automatically. To start update the app must be open else it will try to update on the next maintenance window. The maintenance window is applied to preview and stable channels for major, minor and patch updates(see semantic versioning)"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days.label": {
+    "value": "Maintenance Days"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days.description": {
+    "value": "Days of the week when maintenance updates can occur."
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/start.label": {
+    "value": "Window Start (UTC)"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/start.description": {
+    "value": "The start time of the maintenance window, e.g. 18:00:00. Specify in the UTC time zone."
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/end.label": {
+    "value": "Window End (UTC)"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/end.description": {
+    "value": "The end time of the maintenance window, e.g. 23:59:00. Specify in the UTC time zone."
+  },
+  "#/properties/pos/properties/logs.label": {
+    "value": "Logs"
+  },
+  "#/properties/pos/properties/logs.description": {
+    "value": "Logs settings."
+  },
+  "#/properties/pos/properties/logs/properties/uploadEnabled.label": {
+    "value": "Enable Log Upload"
+  },
+  "#/properties/pos/properties/logs/properties/uploadEnabled.description": {
+    "value": "Indicates if the logs should be uploaded to the server. This also enables the logs button in the settings drawer."
+  },
+  "#/properties/sco.label": {
+    "value": "Self-checkout"
+  },
+  "#/properties/sco.description": {
+    "value": "The desktop Checkout App in self-checkout (SCO) or hybrid mode."
+  },
+  "#/properties/sco/properties/sessionKeepAliveInterval.label": {
+    "value": "Session Keep-Alive Interval (ms)"
+  },
+  "#/properties/sco/properties/sessionKeepAliveInterval.description": {
+    "value": "Defines the session keep-alive interval in SCO mode, in milliseconds."
+  },
+  "#/properties/sco/properties/lock.label": {
+    "value": "Lock"
+  },
+  "#/properties/sco/properties/lock.description": {
+    "value": "Lock settings in SCO mode."
+  },
+  "#/properties/sco/properties/lock/properties/enabled.label": {
+    "value": "Enable SCO Lock Screen"
+  },
+  "#/properties/sco/properties/lock/properties/enabled.description": {
+    "value": "Enables the SCO lock screen feature."
+  },
+  "#/properties/sco/properties/lock/properties/timeout.label": {
+    "value": "Lock Screen Timeout (seconds)"
+  },
+  "#/properties/sco/properties/lock/properties/timeout.description": {
+    "value": "Timeout before the SCO lock screen appears, in seconds."
+  },
+  "#/properties/mpos.label": {
+    "value": "Mobile POS"
+  },
+  "#/properties/mpos.description": {
+    "value": "The Checkout App on a handheld or tablet."
+  },
+  "#/properties/mpos/properties/server.label": {
+    "value": "Checkout Engine Server"
+  },
+  "#/properties/mpos/properties/server.description": {
+    "value": "Server settings."
+  },
+  "#/properties/mpos/properties/server/properties/host.label": {
+    "value": "Checkout Engine API Host"
+  },
+  "#/properties/mpos/properties/server/properties/host.description": {
+    "value": "Checkout Engine API URL."
+  },
+  "#/properties/mpos/properties/server/properties/networkCallTimeout.label": {
+    "value": "Network Call Timeout (ms)"
+  },
+  "#/properties/mpos/properties/server/properties/networkCallTimeout.description": {
+    "value": "The timeout for network calls. In milliseconds."
+  },
+  "#/properties/mpos/properties/connect.label": {
+    "value": "Payment"
+  },
+  "#/properties/mpos/properties/connect.description": {
+    "value": "Soft payment terminal providers settings definitions."
+  },
+  "#/properties/mpos/properties/connect/properties/provider.label": {
+    "value": "Soft Payment Terminal Provider"
+  },
+  "#/properties/mpos/properties/connect/properties/provider.description": {
+    "value": "Sets the soft (mobile) payment terminal provider."
+  },
+  "#/properties/mpos/properties/autoUpdate.label": {
+    "value": "Auto Update"
+  },
+  "#/properties/mpos/properties/autoUpdate.description": {
+    "value": "Auto-update settings."
+  },
+  "#/properties/mpos/properties/autoUpdate/properties/channel.label": {
+    "value": "Update Channel"
+  },
+  "#/properties/mpos/properties/autoUpdate/properties/channel.description": {
+    "value": "The channel for the update. Customers must use only the preview and stable channels - internal is reserved. All new updates will appear in the preview channel before being promoted to the stable channel. A preview channel will get preview and stable updates. A stable channel will get only stable updates. Customers are encouraged to setup a few tills on the preview channels to test drive new updates before being promoted to stable."
+  },
+  "#/properties/mpos/properties/logs.label": {
+    "value": "Logs"
+  },
+  "#/properties/mpos/properties/logs.description": {
+    "value": "Logs settings."
+  },
+  "#/properties/mpos/properties/logs/properties/uploadEnabled.label": {
+    "value": "Enable Log Upload"
+  },
+  "#/properties/mpos/properties/logs/properties/uploadEnabled.description": {
+    "value": "Indicates if the logs should be uploaded to the server. This also enables the logs button in the settings drawer."
+  },
+  "POS": {
+    "value": "POS"
+  },
+  "Self-checkout": {
+    "value": "Self-checkout"
+  },
+  "label.mobile-pos": {
+    "value": "Mobile POS"
+  },
+  "label.auto-update": {
+    "value": "Auto Update"
+  },
+  "label.maintenance-exclusion": {
+    "value": "Maintenance Exclusion"
+  },
+  "label.session-lock": {
+    "value": "Session & Lock"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days/items/properties/id.label": {
+    "value": "Day"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/maintenanceWindow/properties/days/items/properties/id.description": {
+    "value": "One of the choices. Unticking it removes the entry."
+  },
+  "#/properties/sco/properties/enabled.label": {
+    "value": "Enable SCO Mode"
+  },
+  "#/properties/sco/properties/enabled.description": {
+    "value": "Enables the self-checkout (SCO) mode."
+  },
+  "#/properties/sco/properties/hybrid.label": {
+    "value": "Enable Hybrid Mode"
+  },
+  "#/properties/sco/properties/hybrid.description": {
+    "value": "Enables the hybrid mode. Automatically forced to off when SCO mode is disabled."
+  },
+  "#/properties/sco/properties/attendant.label": {
+    "value": "Attendant"
+  },
+  "#/properties/sco/properties/attendant.description": {
+    "value": "Attendant settings in SCO mode."
+  },
+  "#/properties/sco/properties/attendant/properties/enabled.label": {
+    "value": "Enable Attendant"
+  },
+  "#/properties/sco/properties/attendant/properties/enabled.description": {
+    "value": "Enables the attendant feature in SCO mode."
+  },
+  "Cloud": {
+    "value": "Cloud"
+  },
+  "label.edge-offline": {
+    "value": "Edge / Offline"
+  },
+  "label.maintenance-window": {
+    "value": "Maintenance Window"
+  },
+  "Payment": {
+    "value": "Payment"
+  },
+  "Logs": {
+    "value": "Logs"
+  },
+  "Mode": {
+    "value": "Mode"
+  },
+  "#/properties/mpos/properties/lock.label": {
+    "value": "Lock"
+  },
+  "#/properties/mpos/properties/lock.description": {
+    "value": "Lock settings."
+  },
+  "#/properties/mpos/properties/lock/properties/timeout.label": {
+    "value": "Auto-Lock Timeout (seconds)"
+  },
+  "#/properties/mpos/properties/lock/properties/timeout.description": {
+    "value": "The number of seconds the register is idle before it is auto-locked."
+  },
+  "#/properties/pos/properties/auth.label": {
+    "value": "Authentication"
+  },
+  "#/properties/pos/properties/auth.description": {
+    "value": "Auth settings"
+  },
+  "#/properties/pos/properties/auth/properties/operatorIdCard.label": {
+    "value": "Operator ID card"
+  },
+  "#/properties/pos/properties/auth/properties/operatorIdCard.description": {
+    "value": "Allows login by scanning a card Id. Set a configurable pattern to distinguish between standard product barcode."
+  },
+  "#/properties/pos/properties/auth/properties/operatorIdCard/properties/prefix.label": {
+    "value": "Operator Card ID Prefix"
+  },
+  "#/properties/pos/properties/auth/properties/operatorIdCard/properties/prefix.description": {
+    "value": "Unique starting pattern for the employee card ID. Can be a regex pattern or a fixed string."
+  },
+  "#/properties/pos/properties/auth/properties/operatorIdCard/properties/suffix.label": {
+    "value": "Operator Card ID Suffix"
+  },
+  "#/properties/pos/properties/auth/properties/operatorIdCard/properties/suffix.description": {
+    "value": "Unique ending pattern for the employee card ID. Can be a regex pattern or a fixed string."
+  },
+  "#/properties/pos/properties/lock.label": {
+    "value": "Lock"
+  },
+  "#/properties/pos/properties/lock.description": {
+    "value": "Lock settings."
+  },
+  "#/properties/pos/properties/lock/properties/timeout.label": {
+    "value": "Auto-Lock Timeout (seconds)"
+  },
+  "#/properties/pos/properties/lock/properties/timeout.description": {
+    "value": "The number of seconds the register is idle before it is auto-locked."
+  },
+  "Lock": {
+    "value": "Lock"
+  },
+  "label.login-lock": {
+    "value": "Login & Lock"
+  },
+  "#/properties/pos/properties/connect/properties/mode.local": {
+    "value": "Local"
+  },
+  "#/properties/pos/properties/connect/properties/mode.cloud": {
+    "value": "Cloud"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/channel.internal": {
+    "value": "Internal"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/channel.preview": {
+    "value": "Preview"
+  },
+  "#/properties/pos/properties/autoUpdate/properties/channel.stable": {
+    "value": "Stable"
+  },
+  "#/properties/mpos/properties/connect/properties/provider.viva": {
+    "value": "Viva"
+  },
+  "#/properties/mpos/properties/connect/properties/provider.softpay": {
+    "value": "Softpay"
+  },
+  "#/properties/mpos/properties/autoUpdate/properties/channel.internal": {
+    "value": "Internal"
+  },
+  "#/properties/mpos/properties/autoUpdate/properties/channel.preview": {
+    "value": "Preview"
+  },
+  "#/properties/mpos/properties/autoUpdate/properties/channel.stable": {
+    "value": "Stable"
+  }
+}

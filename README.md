@@ -52,6 +52,12 @@ A `kind` or `group` item can also have `allowedLevels` (currently only `["workst
 
 Contains internationalization (i18n) message files for different languages. Each file provides translated strings used throughout the portal, enabling multi-language support for end users.
 
+### `translations`
+
+English portal texts in Translation Service format, one module per kind: `translations/ccc-<kind with '.' replaced by '-'>/en-US.json`, a map of `{ "<key>": { "value": "..." } }`. A literal brace in a value is written twice (`{{`, `}}`); a single `{name}` is a placeholder and needs a `parameters` entry. Keys match `^[a-zA-Z0-9#][a-zA-Z0-9._/#-]{0,511}$`. `translations/renamed-keys.json` maps each `en.json` key that does not match (labels such as "Mobile POS") to its new id per module (`label.mobile-pos`, `-2`, `-3`… on a clash).
+
+`node tools/translations/convert.mjs` regenerates `translations/` from `i18n/<kind>/en.json`; `node tools/translations/check.mjs` checks it against the Translation Service rules. The `Translations` workflow runs the check on every PR that touches `translations/**`, dry-runs each module against staging, and on master publishes each module to staging and then to prod.
+
 ### `theme`
 
 Contains theme configuration files for different tenants. Each tenant can have its own theme definition (colors, typography, branding, etc.), allowing the portal to be white-labeled and customized per tenant.

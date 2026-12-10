@@ -1218,7 +1218,7 @@
             },
             {
               "type": "Label",
-              "text": "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API. A renderable shape is proposed in HRP-727."
+              "text": "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API.."
             }
           ]
         },

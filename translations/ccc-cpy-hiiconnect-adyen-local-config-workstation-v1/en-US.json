@@ -1,0 +1,17 @@
+{
+  "#.label": {
+    "value": "Adyen local terminals"
+  },
+  "#/properties/terminalId.label": {
+    "value": "Terminal ID"
+  },
+  "#/properties/terminalId.description": {
+    "value": "Adyen's ID for the terminal at this checkout, for example e285p-123456789. Each checkout has its own terminal, so set this on one checkout. A value set higher up applies to every checkout below it."
+  },
+  "#/properties/terminalIpAddress.label": {
+    "value": "IP address"
+  },
+  "#/properties/terminalIpAddress.description": {
+    "value": "The terminal's address on the store network, for example 192.168.1.100. Give it a fixed address so the checkout always finds it."
+  }
+}

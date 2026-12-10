@@ -1,0 +1,29 @@
+{
+  "root.label": {
+    "value": "Promotion Price Limits"
+  },
+  "#/properties/maxDiscountPercent.label": {
+    "value": "Max Discount Percent"
+  },
+  "#/properties/maxDiscountPercent.description": {
+    "value": "Maximum allowed discount as a percentage of the item's current price (0–100)."
+  },
+  "#/properties/maxDiscountPercentSeverity.label": {
+    "value": "Max Discount Percent Severity"
+  },
+  "#/properties/maxDiscountPercentSeverity.description": {
+    "value": "Whether exceeding the maximum discount blocks the promotion outright (error) or only warns the author (warn)."
+  },
+  "#/properties/minMarginPercent.label": {
+    "value": "Min Margin Percent"
+  },
+  "#/properties/minMarginPercent.description": {
+    "value": "Minimum required margin as a percentage above purchase price. For example, 10 means the promotion price must be at least purchase price × 1.10."
+  },
+  "#/properties/minMarginPercentSeverity.label": {
+    "value": "Min Margin Percent Severity"
+  },
+  "#/properties/minMarginPercentSeverity.description": {
+    "value": "Whether violating the minimum margin blocks the promotion outright (error) or only warns the author (warn)."
+  }
+}
