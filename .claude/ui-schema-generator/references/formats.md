@@ -11,6 +11,7 @@
 | `contentEncoding: base64` and/or `contentMediaType` (file upload; `x-fileExtensions` limits types) | `{ "showFilePreview": true }` for text, PEM and image files |
 | array of objects with more than ~3 item fields or conditionals | `{ "detail": { item layout } }`; smaller arrays: no options |
 | array of scalars | no options |
+| array of objects whose items have an `id` property (`arrayWithId`), and the kind has `enforceArrayItemUniquenessById: true` | `{ "uniqueBy": "id" }` on that array's Control (root `#` Control and nested array Controls, also inside `detail`), merged with its other options. Flag `false`: no option. Flag unknown: no option, ask in the report |
 | `format: password`, secrets | none; note in the report that masking is unsupported |
 | `Group` that holds rarely used settings the user asked to collapse | Group `options: { "defaultExpanded": false }` |
 | `format: email`, plain `uri` | none |

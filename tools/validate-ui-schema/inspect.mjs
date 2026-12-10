@@ -2,6 +2,8 @@
 // Compact view of a JSON Schema so an agent does not have to read the whole file.
 // Usage: node tools/validate-ui-schema/inspect.mjs <schema.json>            -> features + outline
 //        node tools/validate-ui-schema/inspect.mjs <schema.json> <pointer>  -> that subtree, $refs resolved (depth 3)
+// <schema.json> may also be the CCC kind definition (GET /api/v1/config/<kind>): its schemaValue is
+// inspected and its enforceArrayItemUniquenessById is printed.
 import { readFileSync } from 'node:fs';
 
 const [file, pointer] = process.argv.slice(2);
@@ -9,7 +11,12 @@ if (!file) {
   console.error('Usage: inspect.mjs <schema.json> [#/properties/a/properties/b]');
   process.exit(2);
 }
-const root = JSON.parse(readFileSync(file, 'utf8'));
+const input = JSON.parse(readFileSync(file, 'utf8'));
+const isKindDefinition = typeof input.schemaValue === 'object' && input.schemaValue !== null;
+const root = isKindDefinition ? input.schemaValue : input;
+const uniqueById = typeof input.enforceArrayItemUniquenessById === 'boolean'
+  ? input.enforceArrayItemUniquenessById
+  : undefined;
 const get = (ref) => ref.replace(/^#\/?/, '').split('/').filter(Boolean).reduce((n, k) => (n ? n[k] : undefined), root);
 const deref = (n) => {
   const seen = new Set();
@@ -37,7 +44,10 @@ const visit = (n, path, seen = new Set()) => {
   if (n.$ref) { if (seen.has(n.$ref)) return; seen.add(n.$ref); mark('$ref', path); return visit(get(n.$ref), path, seen); }
   for (const k of ['if', 'then', 'else', 'dependentRequired', 'oneOf', 'anyOf', 'allOf', 'enum', 'const', 'contentEncoding', 'contentMediaType']) if (k in n) mark(k, path);
   if (n.format) mark(`format:${n.format}`, path);
-  if (n.type === 'array') mark('array', path);
+  if (n.type === 'array') {
+    mark('array', path);
+    if (deref(n.items)?.properties?.id) mark('arrayWithId', path);
+  }
   if (n.maxLength > 200) mark('longText', path);
   for (const k of Object.keys(n)) if (k.startsWith('x-')) mark(k, path);
   if (/\b(api|endpoint|url|lookup|fetch(ed)? from|list of .* from|references? .* kind)\b/i.test(n.description ?? '')) mark('possibleEnumSource(check description)', path);
@@ -46,6 +56,7 @@ const visit = (n, path, seen = new Set()) => {
 visit(root, '#');
 
 console.log(`root type: ${root.type ?? 'object'}   title: ${root.title ?? '-'}   bytes: ${readFileSync(file).length}`);
+console.log(`input: ${isKindDefinition ? 'kind definition (schemaValue)' : 'JSON Schema'}   enforceArrayItemUniquenessById: ${uniqueById ?? 'unknown (ask the user)'}`);
 console.log('\nFEATURES (read the matching reference only if listed):');
 for (const [k, w] of Object.entries(found)) console.log(`  ${k}: ${w.join(', ')}`);
 const base = deref(root.type === 'array' ? root.items : root);
