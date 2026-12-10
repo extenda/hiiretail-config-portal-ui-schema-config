@@ -1,0 +1,24 @@
+{
+  "type": "VerticalLayout",
+  "elements": [
+    {
+      "type": "Control",
+      "scope": "#/properties/baseUrl"
+    },
+    {
+      "type": "Group",
+      "label": "Authentication",
+      "i18n": "authenticationConfig",
+      "elements": [
+        {
+          "type": "Control",
+          "scope": "#/properties/authenticationConfig/properties/key"
+        }
+      ]
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/enabledBalancePoints"
+    }
+  ]
+}

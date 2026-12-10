@@ -1,0 +1,8 @@
+{
+    "#.label": "Loyalty connector",
+    "#.description": "Select the Connector that should handle loyalty requests for this target.",
+    "#/oneOf/0.title": "Voyado connector",
+    "#/oneOf/1.title": "Loyalty SPI",
+    "#/oneOf/0.description": "Loyalty requests go to the Voyado connector. Its settings are in Hii Connect – Loyalty – Voyado.",
+    "#/oneOf/1.description": "Loyalty requests go to the Loyalty SPI. Its settings are in Hii Connect – Loyalty – SPI."
+}

@@ -1,0 +1,16 @@
+{
+  "#.label": "Voyado-koppling",
+  "#.description": "Hur Hii Retail ansluter till Voyado. Används när lojalitetsroutningen är inställd på Voyado-koppling.",
+  "#/properties/baseUrl.label": "Bas-URL",
+  "#/properties/baseUrl.description": "API:ets adress, till exempel https://api.example.com.",
+  "#/properties/baseUrl.error.format": "Ange en https://-adress utan snedstreck i slutet.",
+  "#/properties/baseUrl.error.pattern": "Ange en https://-adress utan snedstreck i slutet.",
+  "#/properties/authenticationConfig.label": "Autentisering",
+  "#/properties/authenticationConfig/properties/key.label": "API-nyckel",
+  "#/properties/authenticationConfig/properties/key.description": "API-nyckel som skapats för den här integrationen.",
+  "#/properties/authenticationConfig/properties/key.error.pattern": "Använd 16–512 tecken, utan mellanslag.",
+  "#/properties/authenticationConfig/properties/key.error.minLength": "Använd 16–512 tecken, utan mellanslag.",
+  "#/properties/authenticationConfig/properties/key.error.maxLength": "Använd 16–512 tecken, utan mellanslag.",
+  "#/properties/enabledBalancePoints.label": "Hämta poäng automatiskt",
+  "#/properties/enabledBalancePoints.description": "Hämta medlemmens poängsaldo från Voyado. Av som standard."
+}

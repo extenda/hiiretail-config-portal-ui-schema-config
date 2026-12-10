@@ -1,0 +1,16 @@
+{
+  "#.label": "Voyado connector",
+  "#.description": "How Hii Retail connects to Voyado. Used when loyalty routing is set to Voyado connector.",
+  "#/properties/baseUrl.label": "Base URL",
+  "#/properties/baseUrl.description": "Address of the API, for example https://api.example.com.",
+  "#/properties/baseUrl.error.format": "Enter an https:// address without a slash at the end.",
+  "#/properties/baseUrl.error.pattern": "Enter an https:// address without a slash at the end.",
+  "#/properties/authenticationConfig.label": "Authentication",
+  "#/properties/authenticationConfig/properties/key.label": "API key",
+  "#/properties/authenticationConfig/properties/key.description": "API key created for this integration.",
+  "#/properties/authenticationConfig/properties/key.error.pattern": "Use 16–512 characters, without spaces.",
+  "#/properties/authenticationConfig/properties/key.error.minLength": "Use 16–512 characters, without spaces.",
+  "#/properties/authenticationConfig/properties/key.error.maxLength": "Use 16–512 characters, without spaces.",
+  "#/properties/enabledBalancePoints.label": "Auto retrieve points",
+  "#/properties/enabledBalancePoints.description": "Fetch the member's points balance from Voyado. Off by default."
+}

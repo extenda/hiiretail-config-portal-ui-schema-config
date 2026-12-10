@@ -1,0 +1,19 @@
+{
+    "#.label": "BankID-anslutning",
+    "#.description": "Hur Hii Retail ansluter till BankID för att verifiera ålder och identifiera kunder. Ställs in per tenant. Ändringar gäller inom 5 minuter.",
+    "#/oneOf/0.title": "Testmiljö",
+    "#/oneOf/0.description": "Förfrågningar går till BankIDs testmiljö. Använd ert eget testcertifikat, eller lämna certifikatet tomt för att använda BankIDs publika testcertifikat.",
+    "#/oneOf/1.title": "Produktion",
+    "#/oneOf/1.description": "Förfrågningar går till BankIDs produktionsmiljö med det certifikat er bank har utfärdat till er.",
+    "#/properties/environment.label": "Miljö",
+    "#/properties/authenticationConfig.label": "Certifikat",
+    "#/properties/authenticationConfig.description": "BankID-certifikatet som er bank har utfärdat till er (valfritt i testmiljön).",
+    "#/properties/authenticationConfig/properties/certificate.label": "Certifikat",
+    "#/properties/authenticationConfig/properties/certificate.description": "Certifikat i PEM-format: ladda upp .pem-filen. Så hämtar ni det ur .p12-filen: openssl pkcs12 -in bankid.p12 -clcerts -nokeys -out certificate.pem (lägg till -legacy med OpenSSL 3 om filen inte går att öppna).",
+    "#/properties/authenticationConfig/properties/privateKey.label": "Privat nyckel",
+    "#/properties/authenticationConfig/properties/privateKey.description": "Privat nyckel i PEM-format: ladda upp .pem-filen. Så hämtar ni den ur .p12-filen: openssl pkcs12 -in bankid.p12 -nocerts -out private-key.pem (lägg till -legacy med OpenSSL 3 om filen inte går att öppna).",
+    "#/properties/authenticationConfig/properties/passphrase.label": "Lösenfras",
+    "#/properties/authenticationConfig/properties/passphrase.description": "Lösenfras för den privata nyckeln, den ni valde när ni hämtade ut den ur .p12-filen.",
+    "#/oneOf/2.title": "Inte konfigurerad",
+    "#/oneOf/2.description": "Ingen BankID-anslutning är angiven för det här målet."
+}

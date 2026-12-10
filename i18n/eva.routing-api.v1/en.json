@@ -1,0 +1,10 @@
+{
+  "#.label": "Deposit routing",
+  "#.description": "Which deposit connector handles deposits for this target. Changes apply within 5 minutes.",
+  "#/oneOf/0.title": "Tomra",
+  "#/oneOf/0.description": "Deposits go to Tomra. Extenda sets up the Tomra settings.",
+  "#/oneOf/1.title": "RVM deposit SPI",
+  "#/oneOf/1.description": "Deposits go to the RVM deposit SPI. Its settings are under Hii Connect – Deposit – SPI.",
+  "#/oneOf/2.title": "Not configured",
+  "#/oneOf/2.description": "Deposits are rejected: no deposit connector is set."
+}

@@ -3,8 +3,12 @@
   "elements": [
     {
       "type": "Control",
+      "scope": "#/properties/baseUrl"
+    },
+    {
+      "type": "Control",
       "scope": "#",
-      "label": "Loyalty Configuration Type"
+      "label": "Authentication"
     }
   ]
 }

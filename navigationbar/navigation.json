@@ -206,6 +206,82 @@
                     ]
                 },
                 {
+                    "id": "loy.routing-api.v1",
+                    "label": "Hii Connect – Loyalty – Routing",
+                    "type": "kind",
+                    "order": 1,
+                    "path": "/loy.routing-api.v1"
+                },
+                {
+                    "id": "loy.external-api.v1",
+                    "label": "Hii Connect – Loyalty – SPI",
+                    "type": "kind",
+                    "order": 2,
+                    "path": "/loy.external-api.v1"
+                },
+                {
+                    "id": "loy.voyado-api.v1",
+                    "label": "Hii Connect – Loyalty – Voyado",
+                    "type": "kind",
+                    "order": 3,
+                    "path": "/loy.voyado-api.v1",
+                    "rule": {
+                        "effect": "DISABLE",
+                        "condition": {
+                            "kind": "loy.routing-api.v1",
+                            "field": "connector",
+                            "in": [
+                                "VOYADO"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": "eva.routing-api.v1",
+                    "label": "Hii Connect – Deposit – Routing",
+                    "type": "kind",
+                    "order": 4,
+                    "path": "/eva.routing-api.v1"
+                },
+                {
+                    "id": "eva.rvm-deposit-api.v1",
+                    "label": "Hii Connect – Deposit – SPI",
+                    "type": "kind",
+                    "order": 5,
+                    "path": "/eva.rvm-deposit-api.v1",
+                    "rule": {
+                        "effect": "DISABLE",
+                        "condition": {
+                            "kind": "eva.routing-api.v1",
+                            "field": "depositConnector",
+                            "in": [
+                                "RVM_DEPOSIT_SPI"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "id": "eva.voucher-api.v1",
+                    "label": "Hii Connect – Voucher – SPI",
+                    "type": "kind",
+                    "order": 6,
+                    "path": "/eva.voucher-api.v1"
+                },
+                {
+                    "id": "eva.business-customer-api.v1",
+                    "label": "Hii Connect – B2B",
+                    "type": "kind",
+                    "order": 7,
+                    "path": "/eva.business-customer-api.v1"
+                },
+                {
+                    "id": "eva.bank-id-connector-config.v1",
+                    "label": "Hii Connect – BankID",
+                    "type": "kind",
+                    "order": 8,
+                    "path": "/eva.bank-id-connector-config.v1"
+                },
+                {
                     "id": "svi.omnium-oms-connector-config.v3",
                     "label": "OMS – Omnium",
                     "type": "kind",
