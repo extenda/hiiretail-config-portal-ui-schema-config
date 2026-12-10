@@ -32,7 +32,7 @@ Be economical: never read a whole schema or every reference. Use the scripts in 
 - Every scope exists in the schema; never write a `$ref` in a scope; one Control per scope per form.
 - Never invent permissions, `enumSource` URLs/keys, `x-autoFill` values, date formats or translations; list them as open questions.
 - Every `x-autoFill` target has a paired rule; rule conditions point at leaf properties.
-- Kind with `enforceArrayItemUniquenessById: true`: every array-of-objects Control whose items have an `id` property gets `options.uniqueBy: "id"`. Flag false or unknown: never add it (unknown goes in Open questions).
+- `uniqueBy` only when the kind has `enforceArrayItemUniquenessById: true`: every array-of-objects Control gets `options.uniqueBy: "<key>"`, where `<key>` is the array's `x-primary-key`, else `id` when the items have an `id` property (neither: no option, open question). Flag false or unknown: never add it (unknown goes in Open questions).
 - No demo content (test-data/error-state categories); no unsupported constructs.
 - Never modify the JSON Schema; suggest improvements in the report.
 - Every schema property is covered or listed as intentionally omitted with a reason.

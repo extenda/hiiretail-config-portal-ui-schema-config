@@ -46,7 +46,8 @@ const visit = (n, path, seen = new Set()) => {
   if (n.format) mark(`format:${n.format}`, path);
   if (n.type === 'array') {
     mark('array', path);
-    if (deref(n.items)?.properties?.id) mark('arrayWithId', path);
+    if (typeof n['x-primary-key'] === 'string') mark(`arrayKey(${n['x-primary-key']}, x-primary-key)`, path);
+    else if (deref(n.items)?.properties?.id) mark('arrayKey(id, fallback)', path);
   }
   if (n.maxLength > 200) mark('longText', path);
   for (const k of Object.keys(n)) if (k.startsWith('x-')) mark(k, path);

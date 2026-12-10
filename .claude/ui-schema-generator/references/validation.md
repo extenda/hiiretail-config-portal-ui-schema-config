@@ -17,7 +17,8 @@ Read only its summary lines. Exit 1 = errors; fix and re-run until 0 errors.
 | `WARNING not covered by any control` | schema property with no control | add the control, or list it as omitted with a reason (server-set, const discriminator, covered by a parent array/oneOf Control) |
 | `WARNING i18n: missing "<key>"` | label/title key missing in en.json | add it (rules below) |
 | `ERROR ... options.uniqueBy ...` | not `true`/a field name, not on an array, or the key is not an item property | fix the option |
-| `WARNING ... enforces array item uniqueness by id; add options.uniqueBy` | kind flag is true and an id-keyed array has no `uniqueBy` | add `"uniqueBy": "id"` |
+| `WARNING ... enforces array item uniqueness; add options.uniqueBy: "<key>"` | kind flag is true and a keyed array has no `uniqueBy` | add `"uniqueBy": "<key>"` (x-primary-key, else id) |
+| `WARNING ... uniqueBy "<a>" differs from the expected key "<b>"` | option does not match `x-primary-key` (else `id`) | use the expected key |
 | `WARNING ... uniqueBy is set but the kind has enforceArrayItemUniquenessById: false` | option without the kind flag | remove it, or confirm with the user |
 | `kind enforceArrayItemUniquenessById: unknown` | bare schema without the flag | ask the user, then re-run with `--unique-by-id=true\|false` |
 

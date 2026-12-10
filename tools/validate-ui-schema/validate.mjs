@@ -110,10 +110,13 @@ const checkScope = (ctx, scope, where) => {
   return node;
 };
 
-// Array of objects whose items have an `id` property: the arrays CCC keeps unique by id.
-const itemsWithId = (node) => {
-  const items = node?.type === 'array' ? deref(node.items) : undefined;
-  return items ? child(items, 'id') !== undefined : false;
+// Expected uniqueBy key for an array: its `x-primary-key`, else `id` when the items have an id.
+const expectedUniqueKey = (node) => {
+  if (node?.type !== 'array') return undefined;
+  const primaryKey = node['x-primary-key'];
+  if (typeof primaryKey === 'string' && primaryKey !== '') return primaryKey;
+  const items = deref(node.items);
+  return items && child(items, 'id') !== undefined ? 'id' : undefined;
 };
 
 // options.uniqueBy (HII-15085): true (x-primary-key, else id) or the key field of the array items.
@@ -130,11 +133,15 @@ const checkUniqueBy = (el, node, here) => {
         errors.push(`${here}: options.uniqueBy "${uniqueBy}" is not a property of the array items`);
       }
     }
+    const expected = expectedUniqueKey(node);
+    if (typeof uniqueBy === 'string' && expected && uniqueBy !== expected) {
+      warnings.push(`${here}: options.uniqueBy "${uniqueBy}" differs from the expected key "${expected}" (x-primary-key, else id)`);
+    }
     if (uniqueById === false) {
       warnings.push(`${here}: options.uniqueBy is set but the kind has enforceArrayItemUniquenessById: false`);
     }
-  } else if (uniqueById === true && itemsWithId(node)) {
-    warnings.push(`${here}: the kind enforces array item uniqueness by id; add options.uniqueBy: "id"`);
+  } else if (uniqueById === true && expectedUniqueKey(node)) {
+    warnings.push(`${here}: the kind enforces array item uniqueness; add options.uniqueBy: "${expectedUniqueKey(node)}" (x-primary-key, else id)`);
   }
 };
 
