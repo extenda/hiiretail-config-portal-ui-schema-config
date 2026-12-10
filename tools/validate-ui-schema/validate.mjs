@@ -1,12 +1,18 @@
 #!/usr/bin/env node
 // Validates a UI schema against the JSON schema of its kind.
-// Usage: node tools/validate-ui-schema/validate.mjs <schema.json> <ui-schema.json> [i18n/<kind>/en.json]
+// Usage: node tools/validate-ui-schema/validate.mjs <schema.json> <ui-schema.json> [i18n/<kind>/en.json] [--unique-by-id=true|false]
+// <schema.json> is the kind's JSON Schema, or the CCC kind definition (GET /api/v1/config/<kind>), whose
+// schemaValue is used as the schema and whose enforceArrayItemUniquenessById drives the uniqueBy checks.
+// --unique-by-id overrides that flag when only a bare schema is available.
 // Exit code 0 = no errors (coverage gaps and missing translations are listed as warnings), 1 = errors.
 import { readFileSync } from 'node:fs';
 
-const [schemaPath, uiPath, i18nPath] = process.argv.slice(2);
+const UNIQUE_FLAG_ARG = '--unique-by-id=';
+const args = process.argv.slice(2);
+const uniqueArg = args.find((a) => a.startsWith(UNIQUE_FLAG_ARG));
+const [schemaPath, uiPath, i18nPath] = args.filter((a) => !a.startsWith('--'));
 if (!schemaPath || !uiPath) {
-  console.error('Usage: validate.mjs <schema.json> <ui-schema.json> [en.json]');
+  console.error('Usage: validate.mjs <schema.json|kind.json> <ui-schema.json> [en.json] [--unique-by-id=true|false]');
   process.exit(2);
 }
 const load = (p) => JSON.parse(readFileSync(p, 'utf8'));
@@ -23,6 +29,18 @@ try {
   console.error(`ERROR invalid JSON: ${e.message}`);
   process.exit(1);
 }
+
+// enforceArrayItemUniquenessById: true | false | undefined (unknown). A CCC kind definition wraps the
+// schema in schemaValue; a bare schema may carry the flag at its top level.
+let uniqueById;
+if (root && typeof root.schemaValue === 'object' && root.schemaValue !== null) {
+  uniqueById = root.enforceArrayItemUniquenessById;
+  root = root.schemaValue;
+} else if (typeof root?.enforceArrayItemUniquenessById === 'boolean') {
+  uniqueById = root.enforceArrayItemUniquenessById;
+}
+if (uniqueArg) uniqueById = uniqueArg.slice(UNIQUE_FLAG_ARG.length) === 'true';
+if (typeof uniqueById !== 'boolean') uniqueById = undefined;
 
 const deref = (node, seen = new Set()) => {
   while (node && typeof node.$ref === 'string') {
@@ -92,6 +110,41 @@ const checkScope = (ctx, scope, where) => {
   return node;
 };
 
+// Expected uniqueBy key for an array: its `x-primary-key`, else `id` when the items have an id.
+const expectedUniqueKey = (node) => {
+  if (node?.type !== 'array') return undefined;
+  const primaryKey = node['x-primary-key'];
+  if (typeof primaryKey === 'string' && primaryKey !== '') return primaryKey;
+  const items = deref(node.items);
+  return items && child(items, 'id') !== undefined ? 'id' : undefined;
+};
+
+// options.uniqueBy (HII-15085): true (x-primary-key, else id) or the key field of the array items.
+const checkUniqueBy = (el, node, here) => {
+  const uniqueBy = el.options?.uniqueBy;
+  if (uniqueBy !== undefined) {
+    if (uniqueBy !== true && (typeof uniqueBy !== 'string' || uniqueBy.trim() === '')) {
+      errors.push(`${here}: options.uniqueBy must be true or the key field name`);
+    } else if (node && node.type !== 'array') {
+      errors.push(`${here}: options.uniqueBy is only valid on an array control`);
+    } else if (node && typeof uniqueBy === 'string') {
+      const keyPath = `#/properties/${uniqueBy.split('.').join('/properties/')}`;
+      if (!resolve(deref(node.items), keyPath)) {
+        errors.push(`${here}: options.uniqueBy "${uniqueBy}" is not a property of the array items`);
+      }
+    }
+    const expected = expectedUniqueKey(node);
+    if (typeof uniqueBy === 'string' && expected && uniqueBy !== expected) {
+      warnings.push(`${here}: options.uniqueBy "${uniqueBy}" differs from the expected key "${expected}" (x-primary-key, else id)`);
+    }
+    if (uniqueById === false) {
+      warnings.push(`${here}: options.uniqueBy is set but the kind has enforceArrayItemUniquenessById: false`);
+    }
+  } else if (uniqueById === true && expectedUniqueKey(node)) {
+    warnings.push(`${here}: the kind enforces array item uniqueness; add options.uniqueBy: "${expectedUniqueKey(node)}" (x-primary-key, else id)`);
+  }
+};
+
 const walk = (el, ctx, path, ctxId, seenControls) => {
   if (!el || typeof el !== 'object') return;
   const here = `${path}${el.type ? `<${el.type}>` : ''}`;
@@ -139,6 +192,7 @@ const walk = (el, ctx, path, ctxId, seenControls) => {
     if (seenControls.has(key)) errors.push(`${here}: duplicate control for scope "${el.scope}"`);
     seenControls.add(key);
     covered.add(key);
+    checkUniqueBy(el, node, here);
     const es = el.options?.enumSource;
     if (es?.type === 'formField' && typeof es.path === 'string') {
       const formPath = `#/properties/${es.path.split('.').join('/properties/')}`;
@@ -250,6 +304,8 @@ if (i18n) {
   }
 }
 
+const flagText = uniqueById === undefined ? 'unknown (pass the kind definition or --unique-by-id)' : uniqueById;
+console.log(`kind enforceArrayItemUniquenessById: ${flagText}`);
 for (const e of errors) console.log(`ERROR   ${e}`);
 for (const w of warnings) console.log(`WARNING ${w}`);
 console.log(`\n${errors.length} error(s), ${warnings.length} warning(s)`);

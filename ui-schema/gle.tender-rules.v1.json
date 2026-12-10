@@ -2,6 +2,7 @@
   "type": "Control",
   "scope": "#",
   "options": {
+    "uniqueBy": "id",
     "elementLabelProp": "id",
     "detail": {
       "type": "VerticalLayout",
