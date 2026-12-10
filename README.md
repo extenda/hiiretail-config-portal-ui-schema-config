@@ -70,6 +70,16 @@ Do not edit the two generated files by hand: the next run overwrites them.
 
 `tools/validate-ui-schema/validate.mjs` checks any UI schema against the JSON Schema of its kind (see [Review and validate](#4-review-and-validate-the-output)); `tools/validate-ui-schema/inspect.mjs` prints a compact outline of a JSON Schema (used by the agent to avoid reading large schemas whole). It has no dependencies, only Node 18+.
 
+## Sync to CCC
+
+This repository is the source of truth for the portal's UI schemas and navigation. The [`Sync UI resources`](.github/workflows/sync-ui-resources.yml) workflow full-replaces every top-level `ui-schema/*.json` and `navigationbar/*.json` file in CCC, where the portal reads them from `GET /api/v1/ui-resources/<path>` (`ui-schema/che.tender.v2.json` is served as `ui-schema/che.tender.v2`). A file deleted here disappears from CCC at the next sync; a change made in CCC directly is overwritten. `theme/` and `i18n/` are not synced.
+
+- **Pull request** touching `ui-schema/`, `navigationbar/`, the validator or the sync action: checks every file is valid JSON, runs `tools/validate-ui-schema/validate.mjs` on each UI schema whose kind schema exists in hiiretail-json-schema-registry, then dry-runs against staging. The dry-run report (created, updated, deleted per path) is in the job summary of the `dry-run-staging` job. Nothing is written to CCC. Pull requests without the CI credentials (forks, Dependabot) skip the dry run.
+- **Merge to master**: validates, syncs staging, then syncs prod. Prod runs only when staging succeeded. A sync job skips with a notice when `ui-schema/` or `navigationbar/` changed on master after its commit, so re-running an old run never writes older content. To roll back, revert the commit on master.
+- **Manual run** (`workflow_dispatch`) on master syncs the current files to staging and prod. On another branch it only validates and dry-runs.
+
+The sync calls `PUT /api/v1/internal/ui-resources` with a Google ID token of the Cloud Core CI service account (`GCLOUD_AUTH_STAGING` / `GCLOUD_AUTH_PROD` secrets), through the local action [`.github/actions/sync-ui-resources`](.github/actions/sync-ui-resources/action.yml).
+
 ## Getting a PR ready for a new schema (UI schema agent)
 
 **In short.** `ui-schema-generator` is a Claude Code agent that turns a kind's JSON Schema (a local file or a GitHub link) into `ui-schema/<kind>.json` and `i18n/<kind>/en.json`, validates them, and reports coverage and open questions. You review the draft, open a PR.
