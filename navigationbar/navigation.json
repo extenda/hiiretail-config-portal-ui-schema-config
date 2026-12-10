@@ -65,11 +65,11 @@
                     "path": "/cha.flow.v1"
                 },
                 {
-                    "id": "cha.pos-layout.preview",
-                    "label": "POS buttons and layout (preview)",
+                    "id": "cha.menu.v1",
+                    "label": "Menu",
                     "type": "kind",
                     "order": 5,
-                    "path": "/cha.pos-layout.preview"
+                    "path": "/cha.menu.v1"
                 }
             ]
         },
