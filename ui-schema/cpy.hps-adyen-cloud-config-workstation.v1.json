@@ -18,7 +18,7 @@
     },
     {
       "type": "Label",
-      "text": "label.local-app-needs-tap-to-pay-filled-in-on-adyen-cloud-settings",
+      "text": "LOCAL_APP needs Tap to Pay filled in on Adyen cloud settings.",
       "rule": {
         "effect": "SHOW",
         "condition": {

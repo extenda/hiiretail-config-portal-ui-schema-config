@@ -4,15 +4,15 @@
   "elements": [
     {
       "type": "Category",
-      "label": "label.orders-and-shipments",
+      "label": "Orders and shipments",
       "elements": [
         {
           "type": "Group",
-          "label": "label.order-status",
+          "label": "Order status",
           "elements": [
             {
               "type": "Label",
-              "text": "label.choose-which-hiiretail-order-status-each-omnium-order-status-becomes-if-several-omnium-order-statuses-map-to-the-same-hiiretail-order-status-the-first-one-listed-is-sent-back-to-omnium"
+              "text": "Choose which HiiRetail order status each Omnium order status becomes. If several Omnium order statuses map to the same HiiRetail order status, the first one listed is sent back to Omnium."
             },
             {
               "type": "Control",
@@ -40,11 +40,11 @@
         },
         {
           "type": "Group",
-          "label": "label.shipment-status",
+          "label": "Shipment status",
           "elements": [
             {
               "type": "Label",
-              "text": "label.choose-which-hiiretail-fulfillment-status-each-omnium-shipment-status-becomes-if-several-omnium-shipment-statuses-map-to-the-same-hiiretail-fulfillment-status-the-first-one-listed-is-sent-back-to-omnium"
+              "text": "Choose which HiiRetail fulfillment status each Omnium shipment status becomes. If several Omnium shipment statuses map to the same HiiRetail fulfillment status, the first one listed is sent back to Omnium."
             },
             {
               "type": "Control",
@@ -72,11 +72,11 @@
         },
         {
           "type": "Group",
-          "label": "label.shipment-method",
+          "label": "Shipment method",
           "elements": [
             {
               "type": "Label",
-              "text": "label.choose-how-each-omnium-shipment-method-is-fulfilled-in-hiiretail-pickup-in-store-home-delivery-from-a-store-or-home-delivery-from-a-warehouse-if-several-omnium-shipment-methods-map-to-the-same-hiiretail-fulfillment-method-the-first-one-listed-is-sent-back-to-omnium"
+              "text": "Choose how each Omnium shipment method is fulfilled in HiiRetail: pickup in store, home delivery from a store, or home delivery from a warehouse. If several Omnium shipment methods map to the same HiiRetail fulfillment method, the first one listed is sent back to Omnium."
             },
             {
               "type": "Control",
@@ -110,11 +110,11 @@
       "elements": [
         {
           "type": "Group",
-          "label": "label.tender-id",
+          "label": "Tender ID",
           "elements": [
             {
               "type": "Label",
-              "text": "label.enter-the-hiiretail-tender-id-for-each-omnium-payment-method-exactly-as-it-is-set-up-in-hiiretail-for-example-ca-or-voucher-if-several-omnium-payment-methods-map-to-the-same-hiiretail-tender-id-the-first-one-listed-is-sent-back-to-omnium"
+              "text": "Enter the HiiRetail tender ID for each Omnium payment method, exactly as it is set up in HiiRetail (for example CA or Voucher). If several Omnium payment methods map to the same HiiRetail tender ID, the first one listed is sent back to Omnium."
             },
             {
               "type": "Control",
@@ -142,11 +142,11 @@
         },
         {
           "type": "Group",
-          "label": "label.tenders-without-authorization",
+          "label": "Tenders without authorization",
           "elements": [
             {
               "type": "Label",
-              "text": "label.list-the-hiiretail-tender-ids-that-are-processed-without-authorization-data-from-omnium-for-example-ca-cash-or-voucher-use-the-same-ids-as-in-tender-id-above"
+              "text": "List the HiiRetail tender IDs that are processed without authorization data from Omnium, for example CA (cash) or Voucher. Use the same IDs as in Tender ID above."
             },
             {
               "type": "Control",
@@ -157,11 +157,11 @@
         },
         {
           "type": "Group",
-          "label": "label.authorization-status",
+          "label": "Authorization status",
           "elements": [
             {
               "type": "Label",
-              "text": "label.mark-which-omnium-payment-statuses-mean-the-payment-is-authorized-switch-on-for-authorized-off-for-all-others-when-a-payment-is-sent-back-to-omnium-the-first-status-listed-for-authorized-or-for-not-authorized-is-used"
+              "text": "Mark which Omnium payment statuses mean the payment is authorized: switch on for authorized, off for all others. When a payment is sent back to Omnium, the first status listed for authorized, or for not authorized, is used."
             },
             {
               "type": "Control",
@@ -189,11 +189,11 @@
         },
         {
           "type": "Group",
-          "label": "label.transaction-type",
+          "label": "Transaction type",
           "elements": [
             {
               "type": "Label",
-              "text": "label.choose-which-hiiretail-transaction-type-each-omnium-payment-transaction-type-becomes-if-several-omnium-transaction-types-map-to-the-same-hiiretail-transaction-type-the-first-one-listed-is-sent-back-to-omnium"
+              "text": "Choose which HiiRetail transaction type each Omnium payment transaction type becomes. If several Omnium transaction types map to the same HiiRetail transaction type, the first one listed is sent back to Omnium."
             },
             {
               "type": "Control",
@@ -227,11 +227,11 @@
       "elements": [
         {
           "type": "Group",
-          "label": "label.reward-type",
+          "label": "Reward type",
           "elements": [
             {
               "type": "Label",
-              "text": "label.choose-which-hiiretail-reward-type-each-omnium-promotion-reward-type-becomes-if-several-omnium-reward-types-map-to-the-same-hiiretail-reward-type-the-first-one-listed-is-sent-back-to-omnium"
+              "text": "Choose which HiiRetail reward type each Omnium promotion reward type becomes. If several Omnium reward types map to the same HiiRetail reward type, the first one listed is sent back to Omnium."
             },
             {
               "type": "Control",

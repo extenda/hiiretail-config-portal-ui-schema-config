@@ -28,7 +28,7 @@
         },
         {
           "type": "Group",
-          "label": "label.edge-offline",
+          "label": "Edge / Offline",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -49,7 +49,7 @@
         },
         {
           "type": "Group",
-          "label": "label.auto-update",
+          "label": "Auto Update",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -71,7 +71,7 @@
             },
             {
               "type": "Label",
-              "text": "label.maintenance-window"
+              "text": "Maintenance Window"
             },
             {
               "type": "HorizontalLayout",
@@ -113,7 +113,7 @@
             },
             {
               "type": "Label",
-              "text": "label.maintenance-exclusion"
+              "text": "Maintenance Exclusion"
             },
             {
               "type": "HorizontalLayout",
@@ -137,7 +137,7 @@
         },
         {
           "type": "Group",
-          "label": "label.login-lock",
+          "label": "Login & Lock",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -204,7 +204,7 @@
       "elements": [
         {
           "type": "Group",
-          "label": "label.session-lock",
+          "label": "Session & Lock",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -258,7 +258,7 @@
     },
     {
       "type": "Category",
-      "label": "label.mobile-pos",
+      "label": "Mobile POS",
       "elements": [
         {
           "type": "Group",
@@ -283,7 +283,7 @@
         },
         {
           "type": "Group",
-          "label": "label.auto-update",
+          "label": "Auto Update",
           "elements": [
             {
               "type": "HorizontalLayout",

@@ -54,7 +54,7 @@ Contains internationalization (i18n) message files for different languages, read
 
 ### `translations`
 
-English portal texts in Translation Service format, one module per kind: `translations/ccc-<kind with '.' replaced by '-'>/en-US.json`, a map of `{ "<key>": { "value": "..." } }`. A literal brace in a value is written twice (`{{`, `}}`); a single `{name}` is a placeholder and needs a `parameters` entry. Keys match `^[a-zA-Z0-9#][a-zA-Z0-9._/#-]{0,511}$`. A text the portal translates by its own value (a `Group`/`Category` label, a `Label` text, an `Action` label or dialog text) uses an id as its ui-schema value, e.g. `"label": "label.mobile-pos"`, with the English text in `translations/` and, while the portal still reads `i18n/`, in `i18n/<kind>/en.json` and `sv.json` too.
+English portal texts in Translation Service format, one module per kind: `translations/ccc-<kind with '.' replaced by '-'>/en-US.json`, a map of `{ "<key>": { "value": "..." } }`. A literal brace in a value is written twice (`{{`, `}}`); a single `{name}` is a placeholder and needs a `parameters` entry. Keys match `^[a-zA-Z0-9#][a-zA-Z0-9._/#-]{0,511}$`. `translations/renamed-keys.json` maps each `en.json` key that does not match (labels such as "Mobile POS") to its new id per module (`label.mobile-pos`, `-2`, `-3`… on a clash).
 
 `translations/` is the source of the English texts: edit these files directly. Other languages are maintained in the Translations app. The `Translations` workflow dry-runs each module against staging on every PR that touches `translations/**`, and on master publishes each module to staging and then to prod. The Translation Service validates keys, braces and placeholders on publish: a file it rejects fails the staging job, and prod is not touched.
 

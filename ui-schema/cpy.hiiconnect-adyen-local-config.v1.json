@@ -24,7 +24,7 @@
     },
     {
       "type": "Label",
-      "text": "label.live-real-cards-are-charged",
+      "text": "Live: real cards are charged.",
       "rule": {
         "effect": "SHOW",
         "condition": {

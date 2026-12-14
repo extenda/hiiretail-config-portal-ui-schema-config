@@ -118,7 +118,7 @@
     },
     {
       "type": "Category",
-      "label": "label.mobile-pos",
+      "label": "Mobile POS",
       "elements": [
         {
           "type": "Group",

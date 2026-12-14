@@ -7,7 +7,7 @@
       "elements": [
         {
           "type": "Group",
-          "label": "label.feature-toggles",
+          "label": "Feature Toggles",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -33,7 +33,7 @@
         },
         {
           "type": "Group",
-          "label": "label.customer-orders",
+          "label": "Customer Orders",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -60,7 +60,7 @@
         },
         {
           "type": "Group",
-          "label": "label.b2b-customer",
+          "label": "B2B Customer",
           "elements": [
             {
               "type": "Control",
@@ -146,7 +146,7 @@
         },
         {
           "type": "Group",
-          "label": "label.variant-search",
+          "label": "Variant Search",
           "elements": [
             {
               "type": "Control",
@@ -155,7 +155,7 @@
             },
             {
               "type": "Group",
-              "label": "label.inventory-settings",
+              "label": "Inventory Settings",
               "scope": "#/properties/pos/properties/variantSearch/properties/inventory",
               "options": {
                 "defaultExpanded": false,
@@ -170,14 +170,14 @@
             },
             {
               "type": "Label",
-              "text": "label.facet-search-filters"
+              "text": "Facet Search Filters"
             },
             {
               "type": "HorizontalLayout",
               "elements": [
                 {
                   "type": "Group",
-                  "label": "label.assortment-policy-type",
+                  "label": "Assortment Policy Type",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType",
                   "options": {
                     "defaultExpanded": false,
@@ -196,7 +196,7 @@
                 },
                 {
                   "type": "Group",
-                  "label": "label.assortment-tags",
+                  "label": "Assortment Tags",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags",
                   "options": {
                     "defaultExpanded": false,
@@ -239,7 +239,7 @@
               "elements": [
                 {
                   "type": "Group",
-                  "label": "label.business-unit-ids",
+                  "label": "Business Unit IDs",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds",
                   "options": {
                     "defaultExpanded": false,
@@ -258,7 +258,7 @@
                 },
                 {
                   "type": "Group",
-                  "label": "label.deposit-fee-rule-ids",
+                  "label": "Deposit & Fee Rule IDs",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds",
                   "options": {
                     "defaultExpanded": false,
@@ -330,7 +330,7 @@
         },
         {
           "type": "Group",
-          "label": "label.quick-search",
+          "label": "Quick Search",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -354,7 +354,7 @@
         },
         {
           "type": "Group",
-          "label": "label.prompt-input",
+          "label": "Prompt Input",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -401,7 +401,7 @@
         },
         {
           "type": "Group",
-          "label": "label.keyboard-shortcuts",
+          "label": "Keyboard Shortcuts",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -449,7 +449,7 @@
                 },
                 {
                   "type": "Group",
-                  "label": "label.open-item-search",
+                  "label": "Open Item Search",
                   "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch",
                   "options": {
                     "defaultExpanded": false,
@@ -550,7 +550,7 @@
         },
         {
           "type": "Group",
-          "label": "label.on-screen-keyboard",
+          "label": "On-Screen Keyboard",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -642,7 +642,7 @@
         },
         {
           "type": "Group",
-          "label": "label.bags-plu",
+          "label": "Bags & PLU",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -898,7 +898,7 @@
         },
         {
           "type": "Group",
-          "label": "label.sslp-rescan-rules",
+          "label": "SSLP Rescan Rules",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -921,11 +921,11 @@
     },
     {
       "type": "Category",
-      "label": "label.mobile-pos",
+      "label": "Mobile POS",
       "elements": [
         {
           "type": "Group",
-          "label": "label.customer-orders",
+          "label": "Customer Orders",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -952,7 +952,7 @@
         },
         {
           "type": "Group",
-          "label": "label.b2b-customer",
+          "label": "B2B Customer",
           "elements": [
             {
               "type": "Control",
@@ -1083,7 +1083,7 @@
     },
     {
       "type": "Category",
-      "label": "label.customer-display",
+      "label": "Customer display",
       "elements": [
         {
           "type": "Group",

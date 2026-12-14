@@ -18,15 +18,9 @@
   "#/properties/nshift/properties/deliveryApiSecret.label": "Delivery API secret",
   "#/properties/nshift/properties/deliveryApiSecret.description": "From nShift Delivery. Encrypted when saved and never shown again.",
   "Store settings": "Store settings",
-  "label.store-settings": "Store settings",
   "Used for the delivery options, prices and bookings of this store. Set the values once for the tenant; set a value on a store only when that store is different.": "Used for the delivery options, prices and bookings of this store. Set the values once for the tenant; set a value on a store only when that store is different.",
-  "label.used-for-the-delivery-options-prices-and-bookings-of-this-store-set-the-values-once-for-the-tenant-set-a-value-on-a-store-only-when-that-store-is-different": "Used for the delivery options, prices and bookings of this store. Set the values once for the tenant; set a value on a store only when that store is different.",
   "nShift account": "nShift account",
-  "label.nshift-account": "nShift account",
   "Get these values from nShift. Values set for the tenant apply to every store; set them on a store only if it uses its own nShift account. Secret fields are encrypted when saved and are never shown again: to replace one, click Edit and type the new value.": "Get these values from nShift. Values set for the tenant apply to every store; set them on a store only if it uses its own nShift account. Secret fields are encrypted when saved and are never shown again: to replace one, click Edit and type the new value.",
-  "label.get-these-values-from-nshift-values-set-for-the-tenant-apply-to-every-store-set-them-on-a-store-only-if-it-uses-its-own-nshift-account-secret-fields-are-encrypted-when-saved-and-are-never-shown-again-to-replace-one-click-edit-and-type-the-new-value": "Get these values from nShift. Values set for the tenant apply to every store; set them on a store only if it uses its own nShift account. Secret fields are encrypted when saved and are never shown again: to replace one, click Edit and type the new value.",
   "Checkout: delivery options": "Checkout: delivery options",
-  "label.checkout-delivery-options": "Checkout: delivery options",
-  "Delivery: booking and labels": "Delivery: booking and labels",
-  "label.delivery-booking-and-labels": "Delivery: booking and labels"
+  "Delivery: booking and labels": "Delivery: booking and labels"
 }

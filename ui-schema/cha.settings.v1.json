@@ -27,7 +27,7 @@
           "elements": [
             {
               "type": "Group",
-              "label": "label.checkout-engine-server-pos",
+              "label": "Checkout Engine Server — POS",
               "elements": [
                 {
                   "type": "Control",
@@ -48,7 +48,7 @@
             },
             {
               "type": "Group",
-              "label": "label.checkout-engine-server-mpos",
+              "label": "Checkout Engine Server — MPOS",
               "elements": [
                 {
                   "type": "Control",
@@ -66,7 +66,7 @@
         },
         {
           "type": "Group",
-          "label": "label.auto-update-pos",
+          "label": "Auto Update — POS",
           "elements": [
             {
               "type": "Control",
@@ -75,7 +75,7 @@
             },
             {
               "type": "Label",
-              "text": "label.maintenance-window"
+              "text": "Maintenance Window"
             },
             {
               "type": "HorizontalLayout",
@@ -99,7 +99,7 @@
             },
             {
               "type": "Label",
-              "text": "label.maintenance-exclusion"
+              "text": "Maintenance Exclusion"
             },
             {
               "type": "HorizontalLayout",
@@ -120,7 +120,7 @@
         },
         {
           "type": "Group",
-          "label": "label.auto-update-mpos",
+          "label": "Auto Update — MPOS",
           "elements": [
             {
               "type": "Control",
@@ -134,7 +134,7 @@
           "elements": [
             {
               "type": "Group",
-              "label": "label.payment-connect-pos",
+              "label": "Payment Connect — POS",
               "elements": [
                 {
                   "type": "Control",
@@ -145,7 +145,7 @@
             },
             {
               "type": "Group",
-              "label": "label.payment-connect-mpos",
+              "label": "Payment Connect — MPOS",
               "elements": [
                 {
                   "type": "Control",
@@ -161,7 +161,7 @@
           "elements": [
             {
               "type": "Group",
-              "label": "label.log-upload-pos",
+              "label": "Log Upload — POS",
               "elements": [
                 {
                   "type": "Control",
@@ -172,7 +172,7 @@
             },
             {
               "type": "Group",
-              "label": "label.log-upload-mpos",
+              "label": "Log Upload — MPOS",
               "elements": [
                 {
                   "type": "Control",
@@ -185,7 +185,7 @@
         },
         {
           "type": "Group",
-          "label": "label.session-lock-sco",
+          "label": "Session & Lock — SCO",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -222,11 +222,11 @@
     },
     {
       "type": "Category",
-      "label": "label.hardware-main-application",
+      "label": "Hardware & Main Application",
       "elements": [
         {
           "type": "Group",
-          "label": "label.app-window-pos",
+          "label": "App Window — POS",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -252,7 +252,7 @@
         },
         {
           "type": "Group",
-          "label": "label.mode-sco",
+          "label": "Mode — SCO",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -292,7 +292,7 @@
         },
         {
           "type": "Group",
-          "label": "label.language-sco",
+          "label": "Language — SCO",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -316,7 +316,7 @@
           "elements": [
             {
               "type": "Group",
-              "label": "label.training-links-pos",
+              "label": "Training & Links — POS",
               "elements": [
                 {
                   "type": "Control",
@@ -332,7 +332,7 @@
             },
             {
               "type": "Group",
-              "label": "label.training-links-mpos",
+              "label": "Training & Links — MPOS",
               "elements": [
                 {
                   "type": "Control",
@@ -350,7 +350,7 @@
         },
         {
           "type": "Group",
-          "label": "label.peripherals-pos",
+          "label": "Peripherals — POS",
           "elements": [
             {
               "type": "Control",
@@ -383,7 +383,7 @@
             },
             {
               "type": "Label",
-              "text": "label.scanner-1"
+              "text": "Scanner 1"
             },
             {
               "type": "HorizontalLayout",
@@ -402,7 +402,7 @@
             },
             {
               "type": "Label",
-              "text": "label.scanner-2"
+              "text": "Scanner 2"
             },
             {
               "type": "HorizontalLayout",
@@ -421,7 +421,7 @@
             },
             {
               "type": "Label",
-              "text": "label.scan-audio-feedback"
+              "text": "Scan Audio Feedback"
             },
             {
               "type": "HorizontalLayout",
@@ -445,7 +445,7 @@
             },
             {
               "type": "Label",
-              "text": "label.printer-cash"
+              "text": "Printer & Cash"
             },
             {
               "type": "HorizontalLayout",
@@ -491,7 +491,7 @@
         },
         {
           "type": "Group",
-          "label": "label.peripherals-mpos",
+          "label": "Peripherals — MPOS",
           "elements": [
             {
               "type": "Control",
@@ -500,7 +500,7 @@
             },
             {
               "type": "Label",
-              "text": "label.scan-audio-feedback"
+              "text": "Scan Audio Feedback"
             },
             {
               "type": "HorizontalLayout",
@@ -526,7 +526,7 @@
         },
         {
           "type": "Group",
-          "label": "label.display-cfd",
+          "label": "Display — CFD",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -554,14 +554,14 @@
     },
     {
       "type": "Category",
-      "label": "label.icd-integration",
+      "label": "ICD Integration",
       "elements": [
         {
           "type": "HorizontalLayout",
           "elements": [
             {
               "type": "Group",
-              "label": "label.icd-pos",
+              "label": "ICD — POS",
               "elements": [
                 {
                   "type": "Control",
@@ -572,7 +572,7 @@
             },
             {
               "type": "Group",
-              "label": "label.icd-mpos-tablet-only",
+              "label": "ICD — MPOS (Tablet only)",
               "elements": [
                 {
                   "type": "Control",
@@ -587,14 +587,14 @@
     },
     {
       "type": "Category",
-      "label": "label.brand-experience",
+      "label": "Brand Experience",
       "elements": [
         {
           "type": "HorizontalLayout",
           "elements": [
             {
               "type": "Group",
-              "label": "label.wallpaper-pos",
+              "label": "Wallpaper — POS",
               "elements": [
                 {
                   "type": "Control",
@@ -605,7 +605,7 @@
             },
             {
               "type": "Group",
-              "label": "label.wallpaper-mpos",
+              "label": "Wallpaper — MPOS",
               "elements": [
                 {
                   "type": "Control",
@@ -616,7 +616,7 @@
             },
             {
               "type": "Group",
-              "label": "label.logo-sco",
+              "label": "Logo — SCO",
               "elements": [
                 {
                   "type": "Control",
@@ -629,7 +629,7 @@
         },
         {
           "type": "Group",
-          "label": "label.welcome-message-cfd",
+          "label": "Welcome Message — CFD",
           "elements": [
             {
               "type": "Control",
@@ -640,7 +640,7 @@
         },
         {
           "type": "Group",
-          "label": "label.item-pictures-pos",
+          "label": "Item Pictures — POS",
           "elements": [
             {
               "type": "Control",
@@ -654,7 +654,7 @@
           "elements": [
             {
               "type": "Group",
-              "label": "label.external-links-pos",
+              "label": "External Links — POS",
               "elements": [
                 {
                   "type": "Control",
@@ -679,7 +679,7 @@
             },
             {
               "type": "Group",
-              "label": "label.external-links-mpos",
+              "label": "External Links — MPOS",
               "elements": [
                 {
                   "type": "Control",
@@ -710,7 +710,7 @@
           "elements": [
             {
               "type": "Label",
-              "text": "label.app-colors-typography-and-component-roundness-are-managed-as-the-tenant-theme-configuration-object-and-applied-across-pos-sco-and-cfd"
+              "text": "App colors, typography, and component roundness are managed as the tenant theme configuration object and applied across POS, SCO, and CFD."
             }
           ]
         }
@@ -718,7 +718,7 @@
     },
     {
       "type": "Category",
-      "label": "label.business-flow-pos",
+      "label": "Business Flow — POS",
       "elements": [
         {
           "type": "Group",
@@ -768,7 +768,7 @@
         },
         {
           "type": "Group",
-          "label": "label.customer-orders",
+          "label": "Customer Orders",
           "elements": [
             {
               "type": "Control",
@@ -779,7 +779,7 @@
         },
         {
           "type": "Group",
-          "label": "label.b2b-customer",
+          "label": "B2B Customer",
           "elements": [
             {
               "type": "Control",
@@ -814,7 +814,7 @@
         },
         {
           "type": "Group",
-          "label": "label.operator-login-lock",
+          "label": "Operator Login & Lock",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -895,7 +895,7 @@
         },
         {
           "type": "Group",
-          "label": "label.variant-search",
+          "label": "Variant Search",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -914,7 +914,7 @@
             },
             {
               "type": "Label",
-              "text": "label.facet-search-filters"
+              "text": "Facet Search Filters"
             },
             {
               "type": "HorizontalLayout",
@@ -960,7 +960,7 @@
         },
         {
           "type": "Group",
-          "label": "label.quick-search",
+          "label": "Quick Search",
           "elements": [
             {
               "type": "Control",
@@ -971,7 +971,7 @@
         },
         {
           "type": "Group",
-          "label": "label.prompt-input",
+          "label": "Prompt Input",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -992,7 +992,7 @@
         },
         {
           "type": "Group",
-          "label": "label.keyboard-shortcuts",
+          "label": "Keyboard Shortcuts",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -1078,7 +1078,7 @@
         },
         {
           "type": "Group",
-          "label": "label.on-screen-keyboard",
+          "label": "On-Screen Keyboard",
           "elements": [
             {
               "type": "Control",
@@ -1099,7 +1099,7 @@
         },
         {
           "type": "Group",
-          "label": "label.feature-toggles",
+          "label": "Feature Toggles",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -1127,7 +1127,7 @@
     },
     {
       "type": "Category",
-      "label": "label.business-flow-sco",
+      "label": "Business Flow — SCO",
       "elements": [
         {
           "type": "Group",
@@ -1147,7 +1147,7 @@
         },
         {
           "type": "Group",
-          "label": "label.bags-plu",
+          "label": "Bags & PLU",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -1218,7 +1218,7 @@
             },
             {
               "type": "Label",
-              "text": "label.per-day-opening-hours-mo-tu-workdays-weekend-are-pattern-keyed-in-the-data-schema-and-cannot-be-rendered-by-json-forms-set-them-via-the-api"
+              "text": "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API."
             }
           ]
         },
@@ -1333,7 +1333,7 @@
         },
         {
           "type": "Group",
-          "label": "label.sslp-rescan-rules",
+          "label": "SSLP Rescan Rules",
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -1356,7 +1356,7 @@
     },
     {
       "type": "Category",
-      "label": "label.business-flow-mpos",
+      "label": "Business Flow — MPOS",
       "elements": [
         {
           "type": "Group",
@@ -1406,7 +1406,7 @@
         },
         {
           "type": "Group",
-          "label": "label.customer-orders",
+          "label": "Customer Orders",
           "elements": [
             {
               "type": "Control",
@@ -1417,7 +1417,7 @@
         },
         {
           "type": "Group",
-          "label": "label.b2b-customer",
+          "label": "B2B Customer",
           "elements": [
             {
               "type": "Control",
@@ -1452,7 +1452,7 @@
         },
         {
           "type": "Group",
-          "label": "label.lock-plu",
+          "label": "Lock & PLU",
           "elements": [
             {
               "type": "HorizontalLayout",

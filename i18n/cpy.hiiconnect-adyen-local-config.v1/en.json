@@ -5,7 +5,6 @@
   "#/properties/apiKey.label": "API key",
   "#/properties/apiKey.description": "Used at start-up to point the terminal's status messages at the checkout. Needs the Adyen roles “Terminal settings read and write” and “Terminal advanced settings read and write”; Adyen Support must enable the second. Restart the terminal afterwards. Treat it like a password.",
   "Live: real cards are charged.": "Live: real cards are charged.",
-  "label.live-real-cards-are-charged": "Live: real cards are charged.",
   "#/properties/encryptionKeyIdentifier.label": "Key name",
   "#/properties/encryptionKeyIdentifier.description": "Name of the encryption key shared with Adyen. It must match the key set for the terminals.",
   "#/properties/encryptionKeyPassphrase.label": "Key passphrase",
