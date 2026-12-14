@@ -11,7 +11,7 @@ Read only its summary lines. Exit 1 = errors; fix and re-run until 0 errors.
 | `ERROR invalid JSON` | file does not parse | fix syntax |
 | `ERROR ... scope "..." does not resolve` | scope not in the schema (typo, renamed property) | use the real path; never keep a scope "because it is probably there" |
 | `ERROR ... duplicate control for scope` | same property rendered twice in one form | remove one |
-| `ERROR ... must point to a leaf property` | rule condition on an object/array | pick the deciding leaf |
+| `ERROR ... must point to a leaf property` | rule condition on an object/array without a `schema` | pick the deciding leaf, or test the object with a `schema` condition (`required`, `properties`) |
 | `ERROR ... rule.effect` | not SHOW/HIDE/ENABLE/DISABLE | fix |
 | `ERROR ... enumSource.path` | formField path not in the schema | fix or drop and ask |
 | `WARNING not covered by any control` | schema property with no control | add the control, or list it as omitted with a reason (server-set, const discriminator, covered by a parent array/oneOf Control) |

@@ -10,4 +10,4 @@
 | `oneOf` / `anyOf` on a property or items | ONE Control on the property (variant selector). Do not flatten the branches. A `const` discriminator is never a separate control |
 | `then` that sets `const`/`default` on another field | candidate `x-autoFill` plus a paired `DISABLE`/`HIDE` rule (see `vocabulary.md`); if unsure, plain rule and an open question |
 
-The `if` property must be a leaf in the same object as the rule target (or reachable by an absolute scope). A condition on an object or array is an error; pick the leaf that decides it or raise an open question.
+The `if` property must be a leaf in the same object as the rule target (or reachable by an absolute scope). A condition on an object or array is an error unless it tests the object with a `schema` (e.g. `{ "scope": "#", "schema": { "required": ["action"] } }`); otherwise pick the leaf that decides it or raise an open question.
