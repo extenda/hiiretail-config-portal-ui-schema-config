@@ -95,7 +95,7 @@
         },
         {
           "type": "Group",
-          "label": "Item Pictures",
+          "label": "label.item-pictures",
           "elements": [
             {
               "type": "Control",
@@ -141,7 +141,7 @@
             },
             {
               "type": "Group",
-              "label": "Font families",
+              "label": "label.font-families",
               "elements": [
                 {
                   "type": "HorizontalLayout",
@@ -219,7 +219,7 @@
     },
     {
       "type": "Category",
-      "label": "Mobile POS",
+      "label": "label.mobile-pos",
       "elements": [
         {
           "type": "Group",
@@ -372,11 +372,11 @@
     },
     {
       "type": "Category",
-      "label": "Customer display",
+      "label": "label.customer-display",
       "elements": [
         {
           "type": "Group",
-          "label": "Welcome Message",
+          "label": "label.welcome-message",
           "elements": [
             {
               "type": "HorizontalLayout",

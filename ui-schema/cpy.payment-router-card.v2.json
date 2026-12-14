@@ -8,7 +8,7 @@
     },
     {
       "type": "Label",
-      "text": "Next: set up Adyen cloud, then its terminals.",
+      "text": "label.next-set-up-adyen-cloud-then-its-terminals",
       "rule": {
         "effect": "SHOW",
         "condition": {
@@ -21,7 +21,7 @@
     },
     {
       "type": "Label",
-      "text": "Set up in the Worldline connector app.",
+      "text": "label.set-up-in-the-worldline-connector-app",
       "rule": {
         "effect": "SHOW",
         "condition": {
@@ -34,7 +34,7 @@
     },
     {
       "type": "Label",
-      "text": "Not on this portal yet. Use the older Hii Connect payment app.",
+      "text": "label.not-on-this-portal-yet-use-the-older-hii-connect-payment-app",
       "rule": {
         "effect": "SHOW",
         "condition": {
@@ -52,7 +52,7 @@
     },
     {
       "type": "Label",
-      "text": "No card payments through Hii Connect from here.",
+      "text": "label.no-card-payments-through-hii-connect-from-here",
       "rule": {
         "effect": "SHOW",
         "condition": {

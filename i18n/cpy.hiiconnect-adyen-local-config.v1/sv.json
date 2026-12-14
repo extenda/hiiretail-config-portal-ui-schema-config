@@ -5,6 +5,7 @@
   "#/properties/apiKey.label": "API-nyckel",
   "#/properties/apiKey.description": "Används vid start för att peka terminalens statusmeddelanden mot kassan. Kräver Adyen-rollerna ”Terminal settings read and write” och ”Terminal advanced settings read and write”; Adyen Support måste aktivera den andra. Starta om terminalen efteråt. Behandla den som ett lösenord.",
   "Live: real cards are charged.": "Live: riktiga kort debiteras.",
+  "label.live-real-cards-are-charged": "Live: riktiga kort debiteras.",
   "#/properties/encryptionKeyIdentifier.label": "Nyckelnamn",
   "#/properties/encryptionKeyIdentifier.description": "Namnet på krypteringsnyckeln som delas med Adyen. Det måste stämma med nyckeln för terminalerna.",
   "#/properties/encryptionKeyPassphrase.label": "Nyckelns lösenfras",

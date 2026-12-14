@@ -3,11 +3,11 @@
   "elements": [
     {
       "type": "Group",
-      "label": "Store settings",
+      "label": "label.store-settings",
       "elements": [
         {
           "type": "Label",
-          "text": "Used for the delivery options, prices and bookings of this store. Set the values once for the tenant; set a value on a store only when that store is different."
+          "text": "label.used-for-the-delivery-options-prices-and-bookings-of-this-store-set-the-values-once-for-the-tenant-set-a-value-on-a-store-only-when-that-store-is-different"
         },
         {
           "type": "Control",
@@ -53,15 +53,15 @@
     },
     {
       "type": "Group",
-      "label": "nShift account",
+      "label": "label.nshift-account",
       "elements": [
         {
           "type": "Label",
-          "text": "Get these values from nShift. Values set for the tenant apply to every store; set them on a store only if it uses its own nShift account. Secret fields are encrypted when saved and are never shown again: to replace one, click Edit and type the new value."
+          "text": "label.get-these-values-from-nshift-values-set-for-the-tenant-apply-to-every-store-set-them-on-a-store-only-if-it-uses-its-own-nshift-account-secret-fields-are-encrypted-when-saved-and-are-never-shown-again-to-replace-one-click-edit-and-type-the-new-value"
         },
         {
           "type": "Group",
-          "label": "Checkout: delivery options",
+          "label": "label.checkout-delivery-options",
           "elements": [
             {
               "type": "Control",
@@ -92,7 +92,7 @@
         },
         {
           "type": "Group",
-          "label": "Delivery: booking and labels",
+          "label": "label.delivery-booking-and-labels",
           "elements": [
             {
               "type": "Control",

@@ -24,7 +24,7 @@
     },
     {
       "type": "Label",
-      "text": "Live: real cards are charged.",
+      "text": "label.live-real-cards-are-charged",
       "rule": {
         "effect": "SHOW",
         "condition": {
@@ -42,18 +42,18 @@
         {
           "type": "Action",
           "action": "generateValues",
-          "label": "Generate webhook credentials",
+          "label": "label.generate-webhook-credentials",
           "options": {
             "placement": "header"
           },
           "params": {
-            "title": "Webhook credentials",
-            "note": "To receive payment response from Adyen, create a standard Webhook in Adyen's Customer Area with Basic Authentication and paste these three values there. After you close this view you won't be able to see or copy the password in clear text again.",
-            "overwriteWarning": "If you have already created your webhook in Adyen's Customer Area, accepting these values and submitting the change in the config portal will break the integration with Adyen unless you create a new webhook in Adyen's Customer Area with the new values.",
+            "title": "label.webhook-credentials",
+            "note": "label.to-receive-payment-response-from-adyen-create-a-standard-webhook-in-adyen-s-customer-area-with-basic-authentication-and-paste-these-three-values-there-after-you-close-this-view-you-won-t-be-able-to-see-or-copy-the-password-in-clear-text-again",
+            "overwriteWarning": "label.if-you-have-already-created-your-webhook-in-adyen-s-customer-area-accepting-these-values-and-submitting-the-change-in-the-config-portal-will-break-the-integration-with-adyen-unless-you-create-a-new-webhook-in-adyen-s-customer-area-with-the-new-values",
             "fields": [
               {
                 "scope": "#/properties/webhook/properties/url",
-                "label": "Webhook URL",
+                "label": "label.webhook-url",
                 "generator": "uuid",
                 "displayPrefix": "https://adyen-connector.retailsvc.com/api/v1/webhook/"
               },
@@ -104,7 +104,7 @@
     },
     {
       "type": "Group",
-      "label": "Tap to Pay (optional)",
+      "label": "label.tap-to-pay-optional",
       "scope": "#/properties/softpos",
       "options": {
         "defaultExpanded": false,
@@ -136,11 +136,11 @@
         },
         {
           "type": "Group",
-          "label": "Encryption key",
+          "label": "label.encryption-key",
           "elements": [
             {
               "type": "Label",
-              "text": "This key encrypts every message sent to Adyen's Tap to Pay app and decrypts the responses from Adyen. The three values must match the ones stored in Adyen's Customer Area."
+              "text": "label.this-key-encrypts-every-message-sent-to-adyen-s-tap-to-pay-app-and-decrypts-the-responses-from-adyen-the-three-values-must-match-the-ones-stored-in-adyen-s-customer-area"
             },
             {
               "type": "HorizontalLayout",

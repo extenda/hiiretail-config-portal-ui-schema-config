@@ -50,6 +50,7 @@
   "POS": "POS",
   "Self-checkout": "Självutcheckning",
   "Mobile POS": "Mobil POS",
+  "label.mobile-pos": "Mobil POS",
   "Receipt": "Kvitto",
   "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.label": "Attribut",
   "#/properties/pos/properties/receipt/properties/layout/properties/visibleAttributes/items/properties/id.description": "Värdet. En butik eller arbetsstation tar bort posten med det här värdet.",

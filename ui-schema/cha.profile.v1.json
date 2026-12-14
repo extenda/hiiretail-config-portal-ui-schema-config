@@ -31,7 +31,7 @@
             },
             {
               "type": "Label",
-              "text": "Scan Audio Feedback"
+              "text": "label.scan-audio-feedback"
             },
             {
               "type": "HorizontalLayout",
@@ -57,7 +57,7 @@
         },
         {
           "type": "Group",
-          "label": "Training mode",
+          "label": "label.training-mode",
           "elements": [
             {
               "type": "Control",
@@ -149,7 +149,7 @@
             },
             {
               "type": "Group",
-              "label": "Cash drawer",
+              "label": "label.cash-drawer",
               "elements": [
                 {
                   "type": "HorizontalLayout",
@@ -174,7 +174,7 @@
             },
             {
               "type": "Group",
-              "label": "Cash changer",
+              "label": "label.cash-changer",
               "elements": [
                 {
                   "type": "HorizontalLayout",
@@ -198,7 +198,7 @@
             },
             {
               "type": "Group",
-              "label": "System printer",
+              "label": "label.system-printer",
               "elements": [
                 {
                   "type": "HorizontalLayout",
@@ -338,7 +338,7 @@
             },
             {
               "type": "Group",
-              "label": "Line display",
+              "label": "label.line-display",
               "elements": [
                 {
                   "type": "HorizontalLayout",
@@ -493,7 +493,7 @@
     },
     {
       "type": "Category",
-      "label": "Mobile POS",
+      "label": "label.mobile-pos",
       "elements": [
         {
           "type": "Group",
@@ -519,7 +519,7 @@
             },
             {
               "type": "Label",
-              "text": "Scan Audio Feedback"
+              "text": "label.scan-audio-feedback"
             },
             {
               "type": "HorizontalLayout",
@@ -573,7 +573,7 @@
             },
             {
               "type": "Group",
-              "label": "Camera scanner",
+              "label": "label.camera-scanner",
               "elements": [
                 {
                   "type": "HorizontalLayout",
@@ -616,7 +616,7 @@
         },
         {
           "type": "Group",
-          "label": "ICD — MPOS (Tablet only)",
+          "label": "label.icd-mpos-tablet-only",
           "elements": [
             {
               "type": "Control",
@@ -629,7 +629,7 @@
     },
     {
       "type": "Category",
-      "label": "Customer display",
+      "label": "label.customer-display",
       "elements": [
         {
           "type": "Group",
