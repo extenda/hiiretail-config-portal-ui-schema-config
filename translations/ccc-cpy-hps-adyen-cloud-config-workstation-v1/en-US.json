@@ -1,0 +1,20 @@
+{
+  "#.label": {
+    "value": "Adyen cloud terminals"
+  },
+  "#/properties/terminalId.label": {
+    "value": "Unique terminal ID / Installation ID"
+  },
+  "#/properties/terminalId.description": {
+    "value": "Adyen's ID for the terminal at this checkout, for example e285p-123456789. Each checkout has its own terminal, so set this on one checkout. A value set higher up applies to every checkout below it."
+  },
+  "#/properties/transactionRouting.label": {
+    "value": "Payment route"
+  },
+  "#/properties/transactionRouting.description": {
+    "value": "CLOUD: through Adyen's cloud, needs internet. LOCAL_APP: through the Adyen Payments app on the checkout's Android device."
+  },
+  "label.local-app-needs-tap-to-pay-filled-in-on-adyen-cloud-settings": {
+    "value": "LOCAL_APP needs Tap to Pay filled in on Adyen cloud settings."
+  }
+}

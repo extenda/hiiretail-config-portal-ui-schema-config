@@ -1,0 +1,1142 @@
+{
+  "#.label": {
+    "value": "Checkout App: Sales flow"
+  },
+  "#.description": {
+    "value": "Sales flow: login and lock, transactions, prompts, PLU, customer orders, searches, keyboard shortcuts, bags, schedule and loyalty. With a section per touchpoint: POS, self-checkout, mobile POS and customer display."
+  },
+  "#/properties/pos.label": {
+    "value": "POS"
+  },
+  "#/properties/pos.description": {
+    "value": "Staffed till: the desktop Checkout App in POS mode."
+  },
+  "#/properties/pos/properties/transactions.label": {
+    "value": "Transactions"
+  },
+  "#/properties/pos/properties/transactions.description": {
+    "value": "The configuration point to determine whether a customer's specific order numbers are handled by an external or internal repository."
+  },
+  "#/properties/pos/properties/transactions/properties/auth.label": {
+    "value": "Authorization Provider"
+  },
+  "#/properties/pos/properties/transactions/properties/auth.description": {
+    "value": "The authorization provider used for transaction lookups. Default: iam."
+  },
+  "#/properties/pos/properties/transactions/properties/shortcutsEnabled.label": {
+    "value": "Enable Transaction Search Shortcut"
+  },
+  "#/properties/pos/properties/transactions/properties/shortcutsEnabled.description": {
+    "value": "Enables the Transaction search shortcut."
+  },
+  "#/properties/pos/properties/transactions/properties/internal.label": {
+    "value": "Internal"
+  },
+  "#/properties/pos/properties/transactions/properties/internal.description": {
+    "value": "Defines how internal transaction numbers (RegularOrder) should be detected."
+  },
+  "#/properties/pos/properties/transactions/properties/internal/properties/pattern.label": {
+    "value": "Internal Order Number Pattern"
+  },
+  "#/properties/pos/properties/transactions/properties/internal/properties/pattern.description": {
+    "value": "Regular expression used to detect internal transaction numbers (RegularOrder)."
+  },
+  "#/properties/pos/properties/transactions/properties/external.label": {
+    "value": "External"
+  },
+  "#/properties/pos/properties/transactions/properties/external.description": {
+    "value": "Defines how external customer order numbers (ExternalCustomerOrder) should be detected."
+  },
+  "#/properties/pos/properties/transactions/properties/external/properties/enabled.label": {
+    "value": "Detect External Order Numbers"
+  },
+  "#/properties/pos/properties/transactions/properties/external/properties/enabled.description": {
+    "value": "When enabled, transaction numbers matching the external pattern will be treated as external."
+  },
+  "#/properties/pos/properties/transactions/properties/external/properties/pattern.label": {
+    "value": "External Order Number Pattern"
+  },
+  "#/properties/pos/properties/transactions/properties/external/properties/pattern.description": {
+    "value": "Regular expression for external transaction numbers. Write it as a JSON string with escaped backslashes (e.g. \\d{{6}}), without leading/trailing slashes."
+  },
+  "#/properties/pos/properties/prompt.label": {
+    "value": "Prompt Input"
+  },
+  "#/properties/pos/properties/prompt.description": {
+    "value": "Prompt settings."
+  },
+  "#/properties/pos/properties/prompt/properties/decimalMonetary.label": {
+    "value": "Decimal Monetary Input"
+  },
+  "#/properties/pos/properties/prompt/properties/decimalMonetary.description": {
+    "value": "Enables the decimal monetary input mode, allowing interactive character-by-character editing of monetary values with a fixed decimal point. Defaults to false."
+  },
+  "#/properties/pos/properties/prompt/properties/integerMonetary.label": {
+    "value": "Integer-Only Monetary Input"
+  },
+  "#/properties/pos/properties/prompt/properties/integerMonetary.description": {
+    "value": "Indicates if the monetary input should accept decimals or not."
+  },
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides.label": {
+    "value": "Keyboard overrides"
+  },
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides.description": {
+    "value": "Defines specific prompt codes that override the default keyboard type."
+  },
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides/items/properties/id.label": {
+    "value": "Prompt code"
+  },
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.label": {
+    "value": "Keyboard type"
+  },
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.description": {
+    "value": "Specifies the keyboard type override for the corresponding prompt code."
+  },
+  "#/properties/pos/properties/plu.label": {
+    "value": "PLU"
+  },
+  "#/properties/pos/properties/plu.description": {
+    "value": "Plu settings in POS mode."
+  },
+  "#/properties/pos/properties/plu/properties/enabled.label": {
+    "value": "Enable PLU"
+  },
+  "#/properties/pos/properties/plu/properties/enabled.description": {
+    "value": "Enables the PLU (price look-up) feature."
+  },
+  "#/properties/pos/properties/b2bCustomer.label": {
+    "value": "B2B customer"
+  },
+  "#/properties/pos/properties/b2bCustomer.description": {
+    "value": "B2B customer settings in POS mode."
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/enabled.label": {
+    "value": "Enable B2B Customer"
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/enabled.description": {
+    "value": "Enables the B2B customer feature."
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/search.label": {
+    "value": "Search"
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/search.description": {
+    "value": "B2B customer search settings."
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/search/properties/autoAdvance.label": {
+    "value": "Auto advance"
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/search/properties/autoAdvance.description": {
+    "value": "Automatically advances through the Customer, Project, Agent sequence and auto-submits once nothing else is required."
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/search/properties/includeInactiveCustomers.label": {
+    "value": "Include inactive customers"
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/search/properties/includeInactiveCustomers.description": {
+    "value": "Includes inactive customers in B2B customer searches."
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/invoiceSettlement.label": {
+    "value": "Invoice settlement"
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/invoiceSettlement.description": {
+    "value": "Invoice settlement settings in MPOS mode."
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/invoiceSettlement/properties/enabled.label": {
+    "value": "Enable Invoice Settlement"
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/invoiceSettlement/properties/enabled.description": {
+    "value": "Enables the invoice settlement."
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/invoiceSettlement/properties/itemId.label": {
+    "value": "Invoice Virtual Item ID"
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/invoiceSettlement/properties/itemId.description": {
+    "value": "The ID of the virtual item to be registered with the invoice."
+  },
+  "#/properties/pos/properties/customerOrder.label": {
+    "value": "Customer Order Settings"
+  },
+  "#/properties/pos/properties/customerOrder.description": {
+    "value": "Customer order settings. Choose \"None\" to disable, or configure search/cancel/create behavior."
+  },
+  "#/properties/pos/properties/customerOrder/properties/searchEnabled.label": {
+    "value": "Search enabled"
+  },
+  "#/properties/pos/properties/customerOrder/properties/searchEnabled.description": {
+    "value": "Enables the customer order search functionality in the POS."
+  },
+  "#/properties/pos/properties/customerOrder/properties/cancelAllowed.label": {
+    "value": "Cancel allowed"
+  },
+  "#/properties/pos/properties/customerOrder/properties/cancelAllowed.description": {
+    "value": "Allows canceling customer orders from the POS."
+  },
+  "#/properties/pos/properties/customerOrder/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/pos/properties/customerOrder/properties/enabled.description": {
+    "value": "Allows creating customer orders from the POS."
+  },
+  "#/properties/pos/properties/variantSearch.label": {
+    "value": "Variant search"
+  },
+  "#/properties/pos/properties/variantSearch.description": {
+    "value": "Variant search settings. This property is also used for android tablet application variant search feature configuration."
+  },
+  "#/properties/pos/properties/variantSearch/properties/enabled.label": {
+    "value": "Enable Variant Search"
+  },
+  "#/properties/pos/properties/variantSearch/properties/enabled.description": {
+    "value": "Enables the variant search. Also used for the Android tablet application's variant search feature."
+  },
+  "#/properties/pos/properties/variantSearch/properties/inventory.label": {
+    "value": "Inventory Settings"
+  },
+  "#/properties/pos/properties/variantSearch/properties/inventory.description": {
+    "value": "Inventory-related settings for variant search, e.g. showing incoming deliveries."
+  },
+  "#/properties/pos/properties/variantSearch/properties/inventory/properties/showIncomingDeliveries.label": {
+    "value": "Show incoming deliveries"
+  },
+  "#/properties/pos/properties/variantSearch/properties/inventory/properties/showIncomingDeliveries.description": {
+    "value": "Shows the incoming deliveries in the item search. Uses the Order Response API to fetch the deliveries. See more details in the documentation: https://developer.hiiretail.com/api/order-response-api"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters.label": {
+    "value": "Facet search parameters"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters.description": {
+    "value": "Map of item properties to be used as filters in the search. Each key represents the name of the item property, and the value is an object containing the filter configuration."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType.label": {
+    "value": "Assortment Policy Type"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType.description": {
+    "value": "Filter configuration for the assortment policy type facet in variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType/properties/enabled.description": {
+    "value": "Enables the filter for the variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType/properties/displayName.label": {
+    "value": "Display name"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType/properties/displayName.description": {
+    "value": "The display name for the filter in the search UI. Translation key could be passed instead for dynamic localization. If not provided, filter property key will be used as display name."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags.label": {
+    "value": "Assortment Tags"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags.description": {
+    "value": "Filter configuration for the assortment tags facet in variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags/properties/enabled.description": {
+    "value": "Enables the filter for the variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags/properties/displayName.label": {
+    "value": "Display name"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags/properties/displayName.description": {
+    "value": "The display name for the filter in the search UI. Translation key could be passed instead for dynamic localization. If not provided, filter property key will be used as display name."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/brand.label": {
+    "value": "Brand"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/brand.description": {
+    "value": "Filter configuration for the brand facet in variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/brand/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/brand/properties/enabled.description": {
+    "value": "Enables the filter for the variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/brand/properties/displayName.label": {
+    "value": "Display name"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/brand/properties/displayName.description": {
+    "value": "The display name for the filter in the search UI. Translation key could be passed instead for dynamic localization. If not provided, filter property key will be used as display name."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds.label": {
+    "value": "Business Unit IDs"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds.description": {
+    "value": "Filter configuration for the business unit IDs facet in variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds/properties/enabled.description": {
+    "value": "Enables the filter for the variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds/properties/displayName.label": {
+    "value": "Display name"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds/properties/displayName.description": {
+    "value": "The display name for the filter in the search UI. Translation key could be passed instead for dynamic localization. If not provided, filter property key will be used as display name."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds.label": {
+    "value": "Deposit & Fee Rule IDs"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds.description": {
+    "value": "Filter configuration for the deposit and fee rule IDs facet in variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds/properties/enabled.description": {
+    "value": "Enables the filter for the variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds/properties/displayName.label": {
+    "value": "Display name"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds/properties/displayName.description": {
+    "value": "The display name for the filter in the search UI. Translation key could be passed instead for dynamic localization. If not provided, filter property key will be used as display name."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags.label": {
+    "value": "Tags"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags.description": {
+    "value": "Filter configuration for the tags facet in variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags/properties/enabled.description": {
+    "value": "Enables the filter for the variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags/properties/displayName.label": {
+    "value": "Display name"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags/properties/displayName.description": {
+    "value": "The display name for the filter in the search UI. Translation key could be passed instead for dynamic localization. If not provided, filter property key will be used as display name."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/additionalItemProperties.label": {
+    "value": "Facet Search Additional properties"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/additionalItemProperties.description": {
+    "value": "Map of additional properties to be used as filters in the search. Each key represents the ID of the additional property, and the value is an object containing the filter configuration."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/additionalItemProperties/items/properties/id.label": {
+    "value": "Item property ID"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/additionalItemProperties/items/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/additionalItemProperties/items/properties/enabled.description": {
+    "value": "Enables the filter for the variant search."
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/additionalItemProperties/items/properties/displayName.label": {
+    "value": "Display name"
+  },
+  "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/additionalItemProperties/items/properties/displayName.description": {
+    "value": "The display name for the filter in the search UI. Translation key could be passed instead for dynamic localization. If not provided, filter property key will be used as display name."
+  },
+  "#/properties/pos/properties/quickSearch.label": {
+    "value": "Quick Search"
+  },
+  "#/properties/pos/properties/quickSearch.description": {
+    "value": "Quick search settings."
+  },
+  "#/properties/pos/properties/quickSearch/properties/additionalFilterExpression.label": {
+    "value": "Additional filter expression"
+  },
+  "#/properties/pos/properties/quickSearch/properties/additionalFilterExpression.description": {
+    "value": "Extra Kibana Query Language (KQL) clause that is always AND-ed with every quick search. Use it to pre-narrow the catalog (assortment, brand, tags, additional properties, and similar) so typical searches run against a smaller set of items. This is not a default search term and is not shown or editable in the POS. Cashiers still type a query as usual. Leave unset, null, or empty for no extra filtering. Platform constraints still apply (sellable STOCK/SERVICE items, current sales prices, active identifiers, and item status). Invalid KQL makes quick search fail for all users — test the expression in the Complete Item query playground before rollout. KQL syntax: https://www.elastic.co/docs/explore-analyze/query-filter/languages/kql Complete Item fields and nested additional-property syntax: https://developer.hiiretail.com/docs/product-price-and-promotion/concepts/capabilities/querying-for-data/#how-it-works"
+  },
+  "#/properties/pos/properties/quickSearch/properties/showItemIdentifier.label": {
+    "value": "Item Identifier in Quick Search"
+  },
+  "#/properties/pos/properties/quickSearch/properties/showItemIdentifier.description": {
+    "value": "Controls whether and how an item identifier is shown in quick search results: none, the standard identifier, or a custom additional-property ID."
+  },
+  "#/properties/pos/properties/quickSearch/properties/showItemIdentifier/properties/enabled.label": {
+    "value": "Show item identifier"
+  },
+  "#/properties/pos/properties/quickSearch/properties/showItemIdentifier/properties/enabled.description": {
+    "value": "Show an item identifier in quick search results. Uses the primary identifier (isPrimary), falling back to any other active identifier."
+  },
+  "#/properties/pos/properties/quickSearch/properties/showItemIdentifier/properties/additionalPropertyId.label": {
+    "value": "Additional item property ID"
+  },
+  "#/properties/pos/properties/quickSearch/properties/showItemIdentifier/properties/additionalPropertyId.description": {
+    "value": "Show the value of this additional item property instead of the standard identifier. If an item has no such property, no identifier is shown."
+  },
+  "#/properties/pos/properties/keyboardShortcuts.label": {
+    "value": "Keyboard shortcuts"
+  },
+  "#/properties/pos/properties/keyboardShortcuts.description": {
+    "value": "Settings for POS keybindings and fast commands."
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings.label": {
+    "value": "Key bindings"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings.description": {
+    "value": "Settings for POS keybindings."
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock.label": {
+    "value": "Lock"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock.description": {
+    "value": "Used to set the lock keybinding. Triggers the opening of the lock confirmation dialog."
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/keyCode.label": {
+    "value": "Key code"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/keyCode.description": {
+    "value": "Key or code property value of the KeyboardEvent that will be used to trigger the action. \n\nNote: this is the Chromium code value for the KeyboardEvent or the key property. Available codes can be found here: https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_code_values \nUtilize the key property for non-standard keyboard layouts."
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/altKey.label": {
+    "value": "Alt key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/altKey.description": {
+    "value": "Defines whether the Alt key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/ctrlKey.label": {
+    "value": "Ctrl key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/ctrlKey.description": {
+    "value": "Defines whether the Control key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/shiftKey.label": {
+    "value": "Shift key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/shiftKey.description": {
+    "value": "Defines whether the Shift key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/metaKey.label": {
+    "value": "Meta key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock/properties/metaKey.description": {
+    "value": "Defines whether the Meta/Command key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch.label": {
+    "value": "Open Item Search"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch.description": {
+    "value": "Used to set the open item search keybinding."
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/keyCode.label": {
+    "value": "Key code"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/keyCode.description": {
+    "value": "Key or code property value of the KeyboardEvent that will be used to trigger the action. \n\nNote: this is the Chromium code value for the KeyboardEvent or the key property. Available codes can be found here: https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_code_values \nUtilize the key property for non-standard keyboard layouts."
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/altKey.label": {
+    "value": "Alt key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/altKey.description": {
+    "value": "Defines whether the Alt key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/ctrlKey.label": {
+    "value": "Ctrl key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/ctrlKey.description": {
+    "value": "Defines whether the Control key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/shiftKey.label": {
+    "value": "Shift key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/shiftKey.description": {
+    "value": "Defines whether the Shift key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/metaKey.label": {
+    "value": "Meta key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch/properties/metaKey.description": {
+    "value": "Defines whether the Meta/Command key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem.label": {
+    "value": "Add item"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem.description": {
+    "value": "Used to set the add item keybinding. It will trigger the addition of the item with selected barcode to the receipt"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/id.label": {
+    "value": "Barcode"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/keyCode.label": {
+    "value": "Key code"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/keyCode.description": {
+    "value": "Key or code property value of the KeyboardEvent that will be used to trigger the action. \n\nNote: this is the Chromium code value for the KeyboardEvent or the key property. Available codes can be found here: https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_code_values \nUtilize the key property for non-standard keyboard layouts."
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/altKey.label": {
+    "value": "Alt key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/altKey.description": {
+    "value": "Defines whether the Alt key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/ctrlKey.label": {
+    "value": "Ctrl key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/ctrlKey.description": {
+    "value": "Defines whether the Control key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/shiftKey.label": {
+    "value": "Shift key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/shiftKey.description": {
+    "value": "Defines whether the Shift key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/metaKey.label": {
+    "value": "Meta key"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/addItem/items/properties/metaKey.description": {
+    "value": "Defines whether the Meta/Command key should be pressed"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/fastCommands.label": {
+    "value": "Fast commands"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/fastCommands.description": {
+    "value": "Enables fast commands for the POS."
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/fastCommands/properties/registerWithQuantity.label": {
+    "value": "Register with quantity"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/fastCommands/properties/registerWithQuantity.description": {
+    "value": "Settings for register with quantity fast command."
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/fastCommands/properties/registerWithQuantity/properties/enabled.label": {
+    "value": "Enable Register-With-Quantity Fast Command"
+  },
+  "#/properties/pos/properties/keyboardShortcuts/properties/fastCommands/properties/registerWithQuantity/properties/enabled.description": {
+    "value": "Enables the register-with-quantity fast command for the POS."
+  },
+  "#/properties/pos/properties/osk.label": {
+    "value": "On-screen keyboard"
+  },
+  "#/properties/pos/properties/osk.description": {
+    "value": "This is a definition of the on-screen keyboard settings."
+  },
+  "#/properties/pos/properties/osk/properties/visibility.label": {
+    "value": "Keyboard Visibility"
+  },
+  "#/properties/pos/properties/osk/properties/visibility.description": {
+    "value": "Whether to show the on-screen keyboard automatically on input focus, or manually on demand."
+  },
+  "#/properties/pos/properties/osk/properties/suggestions.label": {
+    "value": "Suggestions"
+  },
+  "#/properties/pos/properties/osk/properties/suggestions/properties/enabled.label": {
+    "value": "Enable Word Suggestions"
+  },
+  "#/properties/pos/properties/osk/properties/suggestions/properties/enabled.description": {
+    "value": "Enables word suggestions on the on-screen keyboard."
+  },
+  "#/properties/pos/properties/osk/properties/suggestions/properties/items.label": {
+    "value": "Suggestions"
+  },
+  "#/properties/pos/properties/osk/properties/suggestions/properties/items.description": {
+    "value": "List of suggestions to show on the on-screen keyboard, e.g. email domains."
+  },
+  "#/properties/pos/properties/osk/properties/suggestions/properties/items/items/properties/id.label": {
+    "value": "Text"
+  },
+  "#/properties/pos/properties/osk/properties/suggestions/properties/items/items/properties/id.description": {
+    "value": "The label value to be shown in the suggestions."
+  },
+  "#/properties/pos/properties/eva.label": {
+    "value": "Age verification service (EVA)"
+  },
+  "#/properties/pos/properties/eva.description": {
+    "value": "EVA integration settings"
+  },
+  "#/properties/pos/properties/eva/properties/ageVerification.label": {
+    "value": "Age verification"
+  },
+  "#/properties/pos/properties/eva/properties/ageVerification.description": {
+    "value": "Settings for age verification feature."
+  },
+  "#/properties/pos/properties/eva/properties/ageVerification/properties/enabled.label": {
+    "value": "Enable Age Verification"
+  },
+  "#/properties/pos/properties/eva/properties/ageVerification/properties/enabled.description": {
+    "value": "Enables or disables the age verification feature (EVA integration)."
+  },
+  "#/properties/pos/properties/priceVerificationEnabled.label": {
+    "value": "Enable Price Verification"
+  },
+  "#/properties/pos/properties/priceVerificationEnabled.description": {
+    "value": "Displays a price verification button in PLU and item search, only for countries that do not require a control transaction for that."
+  },
+  "#/properties/sco.label": {
+    "value": "Self-checkout"
+  },
+  "#/properties/sco.description": {
+    "value": "The desktop Checkout App in self-checkout (SCO) or hybrid mode."
+  },
+  "#/properties/sco/properties/sslp.label": {
+    "value": "SSLP"
+  },
+  "#/properties/sco/properties/sslp.description": {
+    "value": "SSLP settings in SCO mode."
+  },
+  "#/properties/sco/properties/sslp/properties/rescan.label": {
+    "value": "SSLP Rescan Rules"
+  },
+  "#/properties/sco/properties/sslp/properties/rescan.description": {
+    "value": "Settings for the rescan functionality in attendable SCO mode."
+  },
+  "#/properties/sco/properties/sslp/properties/rescan/properties/indicateScanStatus.label": {
+    "value": "Indicate Scan Status"
+  },
+  "#/properties/sco/properties/sslp/properties/rescan/properties/indicateScanStatus.description": {
+    "value": "Toggles the indication of the item scan status, e.g. quantity mismatch."
+  },
+  "#/properties/sco/properties/sslp/properties/rescan/properties/clearBasketOnSwitch.label": {
+    "value": "Clear Basket on Switch to Full Rescan"
+  },
+  "#/properties/sco/properties/sslp/properties/rescan/properties/clearBasketOnSwitch.description": {
+    "value": "Resets the scanning basket when a partial rescan switches to full rescan mode, manually or automatically."
+  },
+  "#/properties/sco/properties/schedule.label": {
+    "value": "Schedule"
+  },
+  "#/properties/sco/properties/schedule.description": {
+    "value": "This is a definition of the SCO schedule settings."
+  },
+  "#/properties/sco/properties/schedule/properties/logoutTimeout.label": {
+    "value": "Logout Timeout (minutes)"
+  },
+  "#/properties/sco/properties/schedule/properties/logoutTimeout.description": {
+    "value": "The number of minutes after which the SCO will log out even if it has an ongoing transaction."
+  },
+  "#/properties/sco/properties/schedule/properties/days.label": {
+    "value": "Opening hours per day"
+  },
+  "#/properties/sco/properties/schedule/properties/days/items/properties/id.label": {
+    "value": "Day"
+  },
+  "#/properties/sco/properties/schedule/properties/days/items/properties/start.label": {
+    "value": "Start"
+  },
+  "#/properties/sco/properties/schedule/properties/days/items/properties/start.description": {
+    "value": "Opening time in HH:MM:SS format (24-hour)"
+  },
+  "#/properties/sco/properties/schedule/properties/days/items/properties/end.label": {
+    "value": "End"
+  },
+  "#/properties/sco/properties/schedule/properties/days/items/properties/end.description": {
+    "value": "Closing time in HH:MM:SS format (24-hour)"
+  },
+  "#/properties/sco/properties/bags.label": {
+    "value": "Bags"
+  },
+  "#/properties/sco/properties/bags.description": {
+    "value": "Bags settings in SCO mode."
+  },
+  "#/properties/sco/properties/bags/properties/enabled.label": {
+    "value": "Enable Bag Selection Screen"
+  },
+  "#/properties/sco/properties/bags/properties/enabled.description": {
+    "value": "Enables the bags screen in SCO mode."
+  },
+  "#/properties/sco/properties/bags/properties/items.label": {
+    "value": "Bags"
+  },
+  "#/properties/sco/properties/bags/properties/items/items/properties/id.label": {
+    "value": "Bag ID"
+  },
+  "#/properties/sco/properties/bags/properties/items/items/properties/ean.label": {
+    "value": "EAN"
+  },
+  "#/properties/sco/properties/bags/properties/items/items/properties/ean.description": {
+    "value": "Defines the EAN of the bag."
+  },
+  "#/properties/sco/properties/bags/properties/items/items/properties/title.label": {
+    "value": "Title"
+  },
+  "#/properties/sco/properties/bags/properties/items/items/properties/title.description": {
+    "value": "Defines the name of the bag."
+  },
+  "#/properties/sco/properties/bags/properties/items/items/properties/imageUrl.label": {
+    "value": "Image URL"
+  },
+  "#/properties/sco/properties/bags/properties/items/items/properties/imageUrl.description": {
+    "value": "Defines the image URL of the bag."
+  },
+  "#/properties/sco/properties/itemDetails.label": {
+    "value": "Item details"
+  },
+  "#/properties/sco/properties/itemDetails.description": {
+    "value": "Settings for the item details view in SCO mode."
+  },
+  "#/properties/sco/properties/itemDetails/properties/voidItemEnabled.label": {
+    "value": "Void item enabled"
+  },
+  "#/properties/sco/properties/itemDetails/properties/voidItemEnabled.description": {
+    "value": "Shows the 'Remove from receipt' button in the item details panel."
+  },
+  "#/properties/sco/properties/prompt.label": {
+    "value": "Prompts"
+  },
+  "#/properties/sco/properties/prompt.description": {
+    "value": "Prompt settings in SCO mode."
+  },
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides.label": {
+    "value": "Keyboard overrides"
+  },
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides.description": {
+    "value": "Defines specific prompt codes that override the default keyboard type."
+  },
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides/items/properties/id.label": {
+    "value": "Prompt code"
+  },
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.label": {
+    "value": "Keyboard type"
+  },
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.description": {
+    "value": "Specifies the keyboard type override for the corresponding prompt code."
+  },
+  "#/properties/sco/properties/prompt/properties/whitelistedPrompts.label": {
+    "value": "Whitelisted Prompts"
+  },
+  "#/properties/sco/properties/prompt/properties/whitelistedPrompts.description": {
+    "value": "List of prompt codes and whether each one is whitelisted in SCO mode."
+  },
+  "#/properties/sco/properties/prompt/properties/whitelistedPrompts/items/properties/id.label": {
+    "value": "ID"
+  },
+  "#/properties/sco/properties/prompt/properties/whitelistedPrompts/items/properties/id.description": {
+    "value": "The prompt code to whitelist, will act as an identifier."
+  },
+  "#/properties/sco/properties/prompt/properties/whitelistedPrompts/items/properties/whitelisted.label": {
+    "value": "Whitelisted"
+  },
+  "#/properties/sco/properties/prompt/properties/whitelistedPrompts/items/properties/whitelisted.description": {
+    "value": "Indicates if the prompt is whitelisted or not."
+  },
+  "#/properties/sco/properties/plu.label": {
+    "value": "PLU"
+  },
+  "#/properties/sco/properties/plu.description": {
+    "value": "Plu settings in SCO mode."
+  },
+  "#/properties/sco/properties/plu/properties/shortcutsEnabled.label": {
+    "value": "Enable PLU Shortcuts"
+  },
+  "#/properties/sco/properties/plu/properties/shortcutsEnabled.description": {
+    "value": "Allows PLU shortcut items to be set in the main view of SCO mode."
+  },
+  "#/properties/sco/properties/loyalty.label": {
+    "value": "Loyalty"
+  },
+  "#/properties/sco/properties/loyalty.description": {
+    "value": "Loyalty settings in SCO mode."
+  },
+  "#/properties/sco/properties/loyalty/properties/enabled.label": {
+    "value": "Enable Loyalty Card"
+  },
+  "#/properties/sco/properties/loyalty/properties/enabled.description": {
+    "value": "Enables the loyalty card feature in SCO mode."
+  },
+  "#/properties/sco/properties/loyalty/properties/countryCodePrefix.label": {
+    "value": "Loyalty Card Country Code Prefix"
+  },
+  "#/properties/sco/properties/loyalty/properties/countryCodePrefix.description": {
+    "value": "Defines the loyalty card prefix in SCO mode."
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderEnabled.label": {
+    "value": "Enable Card Reminder Dialog"
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderEnabled.description": {
+    "value": "Enables the loyalty card reminder dialog in SCO mode."
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderTriggers.label": {
+    "value": "Card reminder triggers"
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderTriggers.description": {
+    "value": "Defines when to show the loyalty card reminder dialog in SCO mode."
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderTriggers/properties/startTrip.label": {
+    "value": "Trigger at Trip Start"
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderTriggers/properties/startTrip.description": {
+    "value": "Triggers the loyalty card reminder straight after the trip starts in SCO mode."
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderTriggers/properties/startPayment.label": {
+    "value": "Trigger at Payment Start"
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderTriggers/properties/startPayment.description": {
+    "value": "Triggers the loyalty card reminder when the 'Pay' button is clicked in SCO mode."
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent.label": {
+    "value": "Card reminder media content"
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent.description": {
+    "value": "Defines the media content of the loyalty card reminder dialog in SCO mode."
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/type.label": {
+    "value": "Reminder Media Type"
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/type.description": {
+    "value": "The type of the media content shown in the loyalty card reminder dialog."
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/sourceUrl.label": {
+    "value": "Reminder Media Source URL"
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/sourceUrl.description": {
+    "value": "The direct source URL of the media file (.jpg/.png for images, .mp4 for video)."
+  },
+  "#/properties/sco/properties/loyalty/properties/qrCode.label": {
+    "value": "QR code"
+  },
+  "#/properties/sco/properties/loyalty/properties/qrCode.description": {
+    "value": "QR code settings"
+  },
+  "#/properties/sco/properties/loyalty/properties/qrCode/properties/enabled.label": {
+    "value": "Enable Loyalty QR Info"
+  },
+  "#/properties/sco/properties/loyalty/properties/qrCode/properties/enabled.description": {
+    "value": "Enables the SCO loyalty QR info feature."
+  },
+  "#/properties/sco/properties/loyalty/properties/qrCode/properties/data.label": {
+    "value": "Loyalty QR Code Data URL"
+  },
+  "#/properties/sco/properties/loyalty/properties/qrCode/properties/data.description": {
+    "value": "Loyalty info data (URL) to be encoded in the QR code."
+  },
+  "#/properties/sco/properties/callAssistantEnabled.label": {
+    "value": "Enable Call Assistant"
+  },
+  "#/properties/sco/properties/callAssistantEnabled.description": {
+    "value": "Enables the call assistant button in SCO mode."
+  },
+  "#/properties/sco/properties/decreaseEnabled.label": {
+    "value": "Allow Quantity Decrease"
+  },
+  "#/properties/sco/properties/decreaseEnabled.description": {
+    "value": "Allows an item's quantity to be decreased in SCO mode."
+  },
+  "#/properties/sco/properties/spotCheckEnabled.label": {
+    "value": "Show Spot Check Message"
+  },
+  "#/properties/sco/properties/spotCheckEnabled.description": {
+    "value": "Enables the spot check message on the SCO welcome screen."
+  },
+  "#/properties/mpos.label": {
+    "value": "Mobile POS"
+  },
+  "#/properties/mpos.description": {
+    "value": "The Checkout App on a handheld or tablet."
+  },
+  "#/properties/mpos/properties/transactions.label": {
+    "value": "Transactions"
+  },
+  "#/properties/mpos/properties/transactions.description": {
+    "value": "The configuration point to determine whether a customer's specific order numbers are handled by an external or internal repository."
+  },
+  "#/properties/mpos/properties/transactions/properties/auth.label": {
+    "value": "Authorization Provider"
+  },
+  "#/properties/mpos/properties/transactions/properties/auth.description": {
+    "value": "The authorization provider used for transaction lookups. Default: iam."
+  },
+  "#/properties/mpos/properties/transactions/properties/shortcutsEnabled.label": {
+    "value": "Enable Transaction Search Shortcut"
+  },
+  "#/properties/mpos/properties/transactions/properties/shortcutsEnabled.description": {
+    "value": "Enables the Transaction search shortcut."
+  },
+  "#/properties/mpos/properties/transactions/properties/internal.label": {
+    "value": "Internal"
+  },
+  "#/properties/mpos/properties/transactions/properties/internal.description": {
+    "value": "Defines how internal transaction numbers (RegularOrder) should be detected."
+  },
+  "#/properties/mpos/properties/transactions/properties/internal/properties/pattern.label": {
+    "value": "Internal Order Number Pattern"
+  },
+  "#/properties/mpos/properties/transactions/properties/internal/properties/pattern.description": {
+    "value": "Regular expression used to detect internal transaction numbers (RegularOrder)."
+  },
+  "#/properties/mpos/properties/transactions/properties/external.label": {
+    "value": "External"
+  },
+  "#/properties/mpos/properties/transactions/properties/external.description": {
+    "value": "Defines how external customer order numbers (ExternalCustomerOrder) should be detected."
+  },
+  "#/properties/mpos/properties/transactions/properties/external/properties/enabled.label": {
+    "value": "Detect External Order Numbers"
+  },
+  "#/properties/mpos/properties/transactions/properties/external/properties/enabled.description": {
+    "value": "When enabled, transaction numbers matching the external pattern will be treated as external."
+  },
+  "#/properties/mpos/properties/transactions/properties/external/properties/pattern.label": {
+    "value": "External Order Number Pattern"
+  },
+  "#/properties/mpos/properties/transactions/properties/external/properties/pattern.description": {
+    "value": "Regular expression for external transaction numbers. Write it as a JSON string with escaped backslashes (e.g. \\d{{6}}), without leading/trailing slashes."
+  },
+  "#/properties/mpos/properties/prompt.label": {
+    "value": "Prompt"
+  },
+  "#/properties/mpos/properties/prompt.description": {
+    "value": "This is a definition of the prompt settings mobile pos."
+  },
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides.label": {
+    "value": "Keyboard overrides"
+  },
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides.description": {
+    "value": "Defines specific prompt codes that override the default keyboard type."
+  },
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items/properties/id.label": {
+    "value": "Prompt code"
+  },
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.label": {
+    "value": "Keyboard type"
+  },
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.description": {
+    "value": "Specifies the keyboard type override for the corresponding prompt code."
+  },
+  "#/properties/mpos/properties/plu.label": {
+    "value": "PLU"
+  },
+  "#/properties/mpos/properties/plu.description": {
+    "value": "Plu settings in MPOS mode."
+  },
+  "#/properties/mpos/properties/plu/properties/enabled.label": {
+    "value": "Enable PLU"
+  },
+  "#/properties/mpos/properties/plu/properties/enabled.description": {
+    "value": "Enables the PLU (price look-up) feature."
+  },
+  "#/properties/mpos/properties/b2bCustomer.label": {
+    "value": "B2B customer"
+  },
+  "#/properties/mpos/properties/b2bCustomer.description": {
+    "value": "B2B customer settings in MPOS mode."
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/enabled.label": {
+    "value": "Enable B2B Customer"
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/enabled.description": {
+    "value": "Enables the B2B customer feature."
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/search.label": {
+    "value": "Search"
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/search.description": {
+    "value": "B2B customer search settings."
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/search/properties/autoAdvance.label": {
+    "value": "Auto advance"
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/search/properties/autoAdvance.description": {
+    "value": "Automatically advances through the Customer, Project, Agent sequence and auto-submits once nothing else is required."
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/search/properties/includeInactiveCustomers.label": {
+    "value": "Include inactive customers"
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/search/properties/includeInactiveCustomers.description": {
+    "value": "Includes inactive customers in B2B customer searches."
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/invoiceSettlement.label": {
+    "value": "Invoice settlement"
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/invoiceSettlement.description": {
+    "value": "Invoice settlement settings in MPOS mode."
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/invoiceSettlement/properties/enabled.label": {
+    "value": "Enable Invoice Settlement"
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/invoiceSettlement/properties/enabled.description": {
+    "value": "Enables the invoice settlement."
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/invoiceSettlement/properties/itemId.label": {
+    "value": "Invoice Virtual Item ID"
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/invoiceSettlement/properties/itemId.description": {
+    "value": "The ID of the virtual item to be registered with the invoice."
+  },
+  "#/properties/mpos/properties/customerOrder.label": {
+    "value": "Customer Order Settings"
+  },
+  "#/properties/mpos/properties/customerOrder.description": {
+    "value": "Customer order settings. Choose \"None\" to disable, or configure search/cancel/create behavior."
+  },
+  "#/properties/mpos/properties/customerOrder/properties/searchEnabled.label": {
+    "value": "Search enabled"
+  },
+  "#/properties/mpos/properties/customerOrder/properties/searchEnabled.description": {
+    "value": "Enables the customer order search functionality in the POS."
+  },
+  "#/properties/mpos/properties/customerOrder/properties/cancelAllowed.label": {
+    "value": "Cancel allowed"
+  },
+  "#/properties/mpos/properties/customerOrder/properties/cancelAllowed.description": {
+    "value": "Allows canceling customer orders from the POS."
+  },
+  "#/properties/mpos/properties/customerOrder/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/mpos/properties/customerOrder/properties/enabled.description": {
+    "value": "Allows creating customer orders from the POS."
+  },
+  "#/properties/cfd.label": {
+    "value": "Customer display"
+  },
+  "#/properties/cfd.description": {
+    "value": "Customer-facing display attached to a POS workstation."
+  },
+  "#/properties/cfd/properties/loyalty.label": {
+    "value": "Loyalty"
+  },
+  "#/properties/cfd/properties/loyalty.description": {
+    "value": "Loyalty settings for CFD."
+  },
+  "#/properties/cfd/properties/loyalty/properties/showLoyaltyCard.label": {
+    "value": "CFD: Show Loyalty Card"
+  },
+  "#/properties/cfd/properties/loyalty/properties/showLoyaltyCard.description": {
+    "value": "Defines whether to show the loyalty card on the CFD."
+  },
+  "POS": {
+    "value": "POS"
+  },
+  "Self-checkout": {
+    "value": "Self-checkout"
+  },
+  "label.mobile-pos": {
+    "value": "Mobile POS"
+  },
+  "label.customer-display": {
+    "value": "Customer display"
+  },
+  "label.customer-orders": {
+    "value": "Customer Orders"
+  },
+  "label.b2b-customer": {
+    "value": "B2B Customer"
+  },
+  "Transactions": {
+    "value": "Transactions"
+  },
+  "label.variant-search": {
+    "value": "Variant Search"
+  },
+  "label.facet-search-filters": {
+    "value": "Facet Search Filters"
+  },
+  "label.quick-search": {
+    "value": "Quick Search"
+  },
+  "label.prompt-input": {
+    "value": "Prompt Input"
+  },
+  "label.keyboard-shortcuts": {
+    "value": "Keyboard Shortcuts"
+  },
+  "label.on-screen-keyboard": {
+    "value": "On-Screen Keyboard"
+  },
+  "label.feature-toggles": {
+    "value": "Feature Toggles"
+  },
+  "General": {
+    "value": "General"
+  },
+  "Schedule": {
+    "value": "Schedule"
+  },
+  "Prompts": {
+    "value": "Prompts"
+  },
+  "Loyalty": {
+    "value": "Loyalty"
+  },
+  "label.sslp-rescan-rules": {
+    "value": "SSLP Rescan Rules"
+  },
+  "Prompt": {
+    "value": "Prompt"
+  },
+  "Display": {
+    "value": "Display"
+  },
+  "#/properties/sco/properties/bags/properties/decreaseEnabled.label": {
+    "value": "Decrease enabled"
+  },
+  "#/properties/sco/properties/bags/properties/decreaseEnabled.description": {
+    "value": "Enables the decrease button for bag quantity in SCO mode."
+  },
+  "label.inventory-settings": {
+    "value": "Inventory Settings"
+  },
+  "label.assortment-policy-type": {
+    "value": "Assortment Policy Type"
+  },
+  "label.assortment-tags": {
+    "value": "Assortment Tags"
+  },
+  "Brand": {
+    "value": "Brand"
+  },
+  "label.business-unit-ids": {
+    "value": "Business Unit IDs"
+  },
+  "label.deposit-fee-rule-ids": {
+    "value": "Deposit & Fee Rule IDs"
+  },
+  "Tags": {
+    "value": "Tags"
+  },
+  "Lock": {
+    "value": "Lock"
+  },
+  "label.open-item-search": {
+    "value": "Open Item Search"
+  },
+  "PLU": {
+    "value": "PLU"
+  },
+  "label.bags-plu": {
+    "value": "Bags & PLU"
+  },
+  "#/properties/pos/properties/transactions/properties/auth.iam": {
+    "value": "IAM"
+  },
+  "#/properties/pos/properties/transactions/properties/auth.ocms": {
+    "value": "OCMS"
+  },
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.ALPHA_NUMERIC": {
+    "value": "Alphanumeric"
+  },
+  "#/properties/pos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.NUMERIC": {
+    "value": "Numeric"
+  },
+  "#/properties/pos/properties/osk/properties/visibility.auto": {
+    "value": "Automatic"
+  },
+  "#/properties/pos/properties/osk/properties/visibility.manual": {
+    "value": "Manual"
+  },
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.ALPHA_NUMERIC": {
+    "value": "Alphanumeric"
+  },
+  "#/properties/sco/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.NUMERIC": {
+    "value": "Numeric"
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/type.image": {
+    "value": "Image"
+  },
+  "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/type.video": {
+    "value": "Video"
+  },
+  "#/properties/mpos/properties/transactions/properties/auth.iam": {
+    "value": "IAM"
+  },
+  "#/properties/mpos/properties/transactions/properties/auth.ocms": {
+    "value": "OCMS"
+  },
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.ALPHA_NUMERIC": {
+    "value": "Alphanumeric"
+  },
+  "#/properties/mpos/properties/prompt/properties/keyboardOverrides/items/properties/keyboardType.NUMERIC": {
+    "value": "Numeric"
+  }
+}

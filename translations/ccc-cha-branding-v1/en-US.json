@@ -1,0 +1,314 @@
+{
+  "#.label": {
+    "value": "Checkout App: Branding"
+  },
+  "#.description": {
+    "value": "Look and feel: theme colors and fonts, wallpaper and logo, item pictures, links and the customer display welcome message. With a section per touchpoint: POS, self-checkout, mobile POS and customer display."
+  },
+  "#/properties/pos.label": {
+    "value": "POS"
+  },
+  "#/properties/pos.description": {
+    "value": "Staffed till: the desktop Checkout App in POS mode."
+  },
+  "#/properties/pos/properties/theme.label": {
+    "value": "Theme"
+  },
+  "#/properties/pos/properties/theme.description": {
+    "value": "Theme object for customisation of the app."
+  },
+  "#/properties/pos/properties/theme/properties/colors.label": {
+    "value": "Colors"
+  },
+  "#/properties/pos/properties/theme/properties/colors.description": {
+    "value": "Theme settings"
+  },
+  "#/properties/pos/properties/theme/properties/colors/properties/primary.label": {
+    "value": "Primary"
+  },
+  "#/properties/pos/properties/theme/properties/colors/properties/primary.description": {
+    "value": "HEX color code. With optional alpha channel, e.g. #RRGGBB or #AARRGGBB."
+  },
+  "#/properties/pos/properties/theme/properties/colors/properties/primaryDark.label": {
+    "value": "Primary dark"
+  },
+  "#/properties/pos/properties/theme/properties/colors/properties/primaryDark.description": {
+    "value": "HEX color code. With optional alpha channel, e.g. #RRGGBB or #AARRGGBB."
+  },
+  "#/properties/pos/properties/theme/properties/colors/properties/primaryLight.label": {
+    "value": "Primary light"
+  },
+  "#/properties/pos/properties/theme/properties/colors/properties/primaryLight.description": {
+    "value": "HEX color code. With optional alpha channel, e.g. #RRGGBB or #AARRGGBB."
+  },
+  "#/properties/pos/properties/theme/properties/colors/properties/secondary.label": {
+    "value": "Secondary"
+  },
+  "#/properties/pos/properties/theme/properties/colors/properties/secondary.description": {
+    "value": "HEX color code. With optional alpha channel, e.g. #RRGGBB or #AARRGGBB."
+  },
+  "#/properties/pos/properties/theme/properties/fontFamilies.label": {
+    "value": "Font families"
+  },
+  "#/properties/pos/properties/theme/properties/fontFamilies.description": {
+    "value": "Font settings. Applied in POS and SCO only. Fonts that are not set keep the default font."
+  },
+  "#/properties/pos/properties/theme/properties/fontFamilies/properties/heading.label": {
+    "value": "Heading"
+  },
+  "#/properties/pos/properties/theme/properties/fontFamilies/properties/heading.description": {
+    "value": "Font family for header titles. Replaces Dystopian."
+  },
+  "#/properties/pos/properties/theme/properties/fontFamilies/properties/default.label": {
+    "value": "Default"
+  },
+  "#/properties/pos/properties/theme/properties/fontFamilies/properties/default.description": {
+    "value": "Font family for all other text. Replaces Inter."
+  },
+  "#/properties/pos/properties/theme/properties/fontFamilies/properties/monospace.label": {
+    "value": "Monospace"
+  },
+  "#/properties/pos/properties/theme/properties/fontFamilies/properties/monospace.description": {
+    "value": "Font family for monospaced text. Replaces JetBrainsMono."
+  },
+  "#/properties/pos/properties/theme/properties/roundness.label": {
+    "value": "Roundness"
+  },
+  "#/properties/pos/properties/theme/properties/roundness.description": {
+    "value": "The roundness of the UI elements in the app theme."
+  },
+  "#/properties/pos/properties/wallpaperUri.label": {
+    "value": "Wallpaper Image URI"
+  },
+  "#/properties/pos/properties/wallpaperUri.description": {
+    "value": "URI for the wallpaper image. Accepts an https image URL (.jpg/.jpeg/.png) or a base64 data URI."
+  },
+  "#/properties/pos/properties/externalLinks.label": {
+    "value": "External Links"
+  },
+  "#/properties/pos/properties/externalLinks.description": {
+    "value": "Checkout App External Websites settings."
+  },
+  "#/properties/pos/properties/externalLinks/properties/enabled.label": {
+    "value": "Enable External Links"
+  },
+  "#/properties/pos/properties/externalLinks/properties/enabled.description": {
+    "value": "Enables the external links feature."
+  },
+  "#/properties/pos/properties/externalLinks/properties/links.label": {
+    "value": "External Links"
+  },
+  "#/properties/pos/properties/externalLinks/properties/links.description": {
+    "value": "External links list shown as a choice list in the app. Each entry needs a URL and a display name."
+  },
+  "#/properties/pos/properties/externalLinks/properties/links/items/properties/url.label": {
+    "value": "URL"
+  },
+  "#/properties/pos/properties/externalLinks/properties/links/items/properties/url.description": {
+    "value": "External web page urls."
+  },
+  "#/properties/pos/properties/externalLinks/properties/links/items/properties/name.label": {
+    "value": "Name"
+  },
+  "#/properties/pos/properties/externalLinks/properties/links/items/properties/name.description": {
+    "value": "Name of the web site to display in the choice list in app."
+  },
+  "#/properties/pos/properties/externalLinks/properties/links/items/properties/shareAuthorizationToken.label": {
+    "value": "Share authorization token"
+  },
+  "#/properties/pos/properties/externalLinks/properties/links/items/properties/shareAuthorizationToken.description": {
+    "value": "Set true to share authorization token with this website."
+  },
+  "#/properties/pos/properties/externalLinks/properties/links/items/properties/shareRetailInformation.label": {
+    "value": "Share retail information"
+  },
+  "#/properties/pos/properties/externalLinks/properties/links/items/properties/shareRetailInformation.description": {
+    "value": "Set true to share retail info like: countryCode, businessunitId, workstationId, operatorId, tenantId."
+  },
+  "#/properties/pos/properties/inAppLinksEnabled.label": {
+    "value": "Enable In-App Link Handling"
+  },
+  "#/properties/pos/properties/inAppLinksEnabled.description": {
+    "value": "Set true to allow in-app link handling."
+  },
+  "#/properties/pos/properties/itemPicturesEnabled.label": {
+    "value": "Show Item Pictures"
+  },
+  "#/properties/pos/properties/itemPicturesEnabled.description": {
+    "value": "Enables showing of item images in receipt and search."
+  },
+  "#/properties/sco.label": {
+    "value": "Self-checkout"
+  },
+  "#/properties/sco.description": {
+    "value": "The desktop Checkout App in self-checkout (SCO) or hybrid mode."
+  },
+  "#/properties/sco/properties/logoUri.label": {
+    "value": "Logo Image URI"
+  },
+  "#/properties/sco/properties/logoUri.description": {
+    "value": "URI for the logo shown in SCO mode."
+  },
+  "#/properties/mpos.label": {
+    "value": "Mobile POS"
+  },
+  "#/properties/mpos.description": {
+    "value": "The Checkout App on a handheld or tablet."
+  },
+  "#/properties/mpos/properties/theme.label": {
+    "value": "Theme"
+  },
+  "#/properties/mpos/properties/theme.description": {
+    "value": "Theme object for customization of the app."
+  },
+  "#/properties/mpos/properties/theme/properties/colors.label": {
+    "value": "Colors"
+  },
+  "#/properties/mpos/properties/theme/properties/colors.description": {
+    "value": "Theme settings"
+  },
+  "#/properties/mpos/properties/theme/properties/colors/properties/primary.label": {
+    "value": "Primary"
+  },
+  "#/properties/mpos/properties/theme/properties/colors/properties/primary.description": {
+    "value": "HEX color code. With optional alpha channel, e.g. #RRGGBB or #AARRGGBB."
+  },
+  "#/properties/mpos/properties/theme/properties/colors/properties/primaryDark.label": {
+    "value": "Primary dark"
+  },
+  "#/properties/mpos/properties/theme/properties/colors/properties/primaryDark.description": {
+    "value": "HEX color code. With optional alpha channel, e.g. #RRGGBB or #AARRGGBB."
+  },
+  "#/properties/mpos/properties/theme/properties/colors/properties/primaryLight.label": {
+    "value": "Primary light"
+  },
+  "#/properties/mpos/properties/theme/properties/colors/properties/primaryLight.description": {
+    "value": "HEX color code. With optional alpha channel, e.g. #RRGGBB or #AARRGGBB."
+  },
+  "#/properties/mpos/properties/theme/properties/colors/properties/secondary.label": {
+    "value": "Secondary"
+  },
+  "#/properties/mpos/properties/theme/properties/colors/properties/secondary.description": {
+    "value": "HEX color code. With optional alpha channel, e.g. #RRGGBB or #AARRGGBB."
+  },
+  "#/properties/mpos/properties/theme/properties/roundness.label": {
+    "value": "Roundness"
+  },
+  "#/properties/mpos/properties/theme/properties/roundness.description": {
+    "value": "The roundness of the UI elements in the app theme."
+  },
+  "#/properties/mpos/properties/wallpaperUri.label": {
+    "value": "Wallpaper Image URI"
+  },
+  "#/properties/mpos/properties/wallpaperUri.description": {
+    "value": "URI for the wallpaper image. Accepts an https image URL (.jpg/.jpeg/.png) or a base64 data URI."
+  },
+  "#/properties/mpos/properties/externalLinks.label": {
+    "value": "External Links"
+  },
+  "#/properties/mpos/properties/externalLinks.description": {
+    "value": "Checkout App External Websites settings."
+  },
+  "#/properties/mpos/properties/externalLinks/properties/enabled.label": {
+    "value": "Enable External Links"
+  },
+  "#/properties/mpos/properties/externalLinks/properties/enabled.description": {
+    "value": "Enables the external links feature."
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links.label": {
+    "value": "External Links"
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links.description": {
+    "value": "External links list shown as a choice list in the app. Each entry needs a URL and a display name."
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/url.label": {
+    "value": "URL"
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/url.description": {
+    "value": "External web page urls."
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/name.label": {
+    "value": "Name"
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/name.description": {
+    "value": "Name of the web site to display in the choice list in app."
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/shareAuthorizationToken.label": {
+    "value": "Share authorization token"
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/shareAuthorizationToken.description": {
+    "value": "Set true to share authorization token with this website."
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/shareRetailInformation.label": {
+    "value": "Share retail information"
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/shareRetailInformation.description": {
+    "value": "Set true to share retail info like: countryCode, businessunitId, workstationId, operatorId, tenantId."
+  },
+  "#/properties/mpos/properties/inAppLinksEnabled.label": {
+    "value": "Enable In-App Link Handling"
+  },
+  "#/properties/mpos/properties/inAppLinksEnabled.description": {
+    "value": "Set true to allow in-app link handling."
+  },
+  "#/properties/cfd.label": {
+    "value": "Customer display"
+  },
+  "#/properties/cfd.description": {
+    "value": "Customer-facing display attached to a POS workstation."
+  },
+  "#/properties/cfd/properties/welcomeMessage.label": {
+    "value": "Welcome Message"
+  },
+  "#/properties/cfd/properties/welcomeMessage.description": {
+    "value": "Welcome message to display on the customer facing display."
+  },
+  "POS": {
+    "value": "POS"
+  },
+  "Self-checkout": {
+    "value": "Self-checkout"
+  },
+  "label.mobile-pos": {
+    "value": "Mobile POS"
+  },
+  "label.customer-display": {
+    "value": "Customer display"
+  },
+  "Wallpaper": {
+    "value": "Wallpaper"
+  },
+  "label.item-pictures": {
+    "value": "Item Pictures"
+  },
+  "Theming": {
+    "value": "Theming"
+  },
+  "Colors": {
+    "value": "Colors"
+  },
+  "Logo": {
+    "value": "Logo"
+  },
+  "label.welcome-message": {
+    "value": "Welcome Message"
+  },
+  "label.font-families": {
+    "value": "Font families"
+  },
+  "#/properties/pos/properties/externalLinks/properties/links/items/properties/id.label": {
+    "value": "ID"
+  },
+  "#/properties/pos/properties/externalLinks/properties/links/items/properties/id.description": {
+    "value": "Unique id of this entry. A store or workstation changes or removes the entry by its id."
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/id.label": {
+    "value": "ID"
+  },
+  "#/properties/mpos/properties/externalLinks/properties/links/items/properties/id.description": {
+    "value": "Unique id of this entry. A store or workstation changes or removes the entry by its id."
+  },
+  "Links": {
+    "value": "Links"
+  }
+}

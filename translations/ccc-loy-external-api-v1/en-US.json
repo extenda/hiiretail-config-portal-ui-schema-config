@@ -1,0 +1,92 @@
+{
+  "#.label": {
+    "value": "Loyalty Configuration Type"
+  },
+  "#/properties/baseUrl.label": {
+    "value": "Base URL"
+  },
+  "#/properties/baseUrl.description": {
+    "value": "API endpoint base URL for the loyalty integration"
+  },
+  "#/properties/timeout.label": {
+    "value": "Timeout"
+  },
+  "#/properties/timeout.description": {
+    "value": "Request timeout in milliseconds"
+  },
+  "#/properties/authenticationType.label": {
+    "value": "Authentication Type"
+  },
+  "#/properties/authenticationType.description": {
+    "value": "Method used to authenticate with the external API"
+  },
+  "#/properties/authenticationConfig.label": {
+    "value": "Authentication Configuration"
+  },
+  "#/properties/authenticationConfig/properties/username.label": {
+    "value": "Username"
+  },
+  "#/properties/authenticationConfig/properties/username.description": {
+    "value": "Basic auth username"
+  },
+  "#/properties/authenticationConfig/properties/password.label": {
+    "value": "Password"
+  },
+  "#/properties/authenticationConfig/properties/password.description": {
+    "value": "Basic auth password"
+  },
+  "#/properties/authenticationConfig/properties/tokenUrl.label": {
+    "value": "Token URL"
+  },
+  "#/properties/authenticationConfig/properties/tokenUrl.description": {
+    "value": "OAuth2 token endpoint URL"
+  },
+  "#/properties/authenticationConfig/properties/clientId.label": {
+    "value": "Client ID"
+  },
+  "#/properties/authenticationConfig/properties/clientId.description": {
+    "value": "OAuth2 client identifier"
+  },
+  "#/properties/authenticationConfig/properties/clientSecret.label": {
+    "value": "Client Secret"
+  },
+  "#/properties/authenticationConfig/properties/clientSecret.description": {
+    "value": "OAuth2 client secret"
+  },
+  "#/properties/authenticationConfig/properties/grantType.label": {
+    "value": "Grant Type"
+  },
+  "#/properties/authenticationConfig/properties/grantType.description": {
+    "value": "OAuth2 grant type"
+  },
+  "#/properties/authenticationConfig/properties/scope.label": {
+    "value": "Scope"
+  },
+  "#/properties/authenticationConfig/properties/scope.description": {
+    "value": "OAuth2 scope (space-separated)"
+  },
+  "#/properties/authenticationConfig/properties/authTimeout.label": {
+    "value": "Auth Timeout"
+  },
+  "#/properties/authenticationConfig/properties/authTimeout.description": {
+    "value": "Authentication request timeout in milliseconds"
+  },
+  "#/properties/authenticationConfig/properties/accessToken.label": {
+    "value": "Access Token"
+  },
+  "#/properties/authenticationConfig/properties/accessToken.description": {
+    "value": "OAuth2 access token for implicit flow"
+  },
+  "#/properties/authenticationConfig/properties/tokenType.label": {
+    "value": "Token Type"
+  },
+  "#/properties/authenticationConfig/properties/tokenType.description": {
+    "value": "OAuth2 token type (e.g. Bearer)"
+  },
+  "#/properties/authenticationConfig/properties/userName.label": {
+    "value": "Username"
+  },
+  "#/properties/authenticationConfig/properties/userName.description": {
+    "value": "OAuth2 resource owner username"
+  }
+}

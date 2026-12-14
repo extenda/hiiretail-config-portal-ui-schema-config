@@ -1,0 +1,641 @@
+{
+  "#.label": {
+    "value": "Checkout App: Hardware & profile"
+  },
+  "#.description": {
+    "value": "Hardware and workstation profile: peripherals, app window and zoom, language and training mode. With a section per touchpoint: POS, self-checkout, mobile POS and customer display."
+  },
+  "#/properties/pos.label": {
+    "value": "POS"
+  },
+  "#/properties/pos.description": {
+    "value": "Staffed till: the desktop Checkout App in POS mode."
+  },
+  "#/properties/pos/properties/peripherals.label": {
+    "value": "Peripherals"
+  },
+  "#/properties/pos/properties/peripherals.description": {
+    "value": "Peripherals settings."
+  },
+  "#/properties/pos/properties/peripherals/properties/legacy.label": {
+    "value": "Use Legacy MQTT Peripherals"
+  },
+  "#/properties/pos/properties/peripherals/properties/legacy.description": {
+    "value": "Enables legacy MQTT peripherals instead of gRPC."
+  },
+  "#/properties/pos/properties/peripherals/properties/scale.label": {
+    "value": "Scale"
+  },
+  "#/properties/pos/properties/peripherals/properties/scale.description": {
+    "value": "This is a definition of the scale settings."
+  },
+  "#/properties/pos/properties/peripherals/properties/scale/properties/enabled.label": {
+    "value": "Enable Scale"
+  },
+  "#/properties/pos/properties/peripherals/properties/scale/properties/enabled.description": {
+    "value": "Enables the scale."
+  },
+  "#/properties/pos/properties/peripherals/properties/scale/properties/autoConnect.label": {
+    "value": "Auto Connect"
+  },
+  "#/properties/pos/properties/peripherals/properties/scale/properties/autoConnect.description": {
+    "value": "Enables the auto connect."
+  },
+  "#/properties/pos/properties/peripherals/properties/scale/properties/logicalName.label": {
+    "value": "Scale Logical Name"
+  },
+  "#/properties/pos/properties/peripherals/properties/scale/properties/logicalName.description": {
+    "value": "Scale's logical name."
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner1.label": {
+    "value": "Scanner 1"
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner1.description": {
+    "value": "This is a definition of the scanner settings."
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner1/properties/autoConnect.label": {
+    "value": "Auto Connect"
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner1/properties/autoConnect.description": {
+    "value": "Enables the auto connect."
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner1/properties/logicalName.label": {
+    "value": "Scanner Logical Name"
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner1/properties/logicalName.description": {
+    "value": "Scanner's logical name."
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner2.label": {
+    "value": "Scanner 2"
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner2.description": {
+    "value": "This is a definition of the scanner settings."
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner2/properties/autoConnect.label": {
+    "value": "Auto Connect"
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner2/properties/autoConnect.description": {
+    "value": "Enables the auto connect."
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner2/properties/logicalName.label": {
+    "value": "Scanner 2 Logical Name"
+  },
+  "#/properties/pos/properties/peripherals/properties/scanner2/properties/logicalName.description": {
+    "value": "Scanner's logical name."
+  },
+  "#/properties/pos/properties/peripherals/properties/scan.label": {
+    "value": "Scan"
+  },
+  "#/properties/pos/properties/peripherals/properties/scan.description": {
+    "value": "Configuration for item scan feedback events."
+  },
+  "#/properties/pos/properties/peripherals/properties/scan/properties/audio.label": {
+    "value": "Audio"
+  },
+  "#/properties/pos/properties/peripherals/properties/scan/properties/audio.description": {
+    "value": "Audio feedback configuration for scan events."
+  },
+  "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/enabled.label": {
+    "value": "Audio Alerts Enabled"
+  },
+  "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/enabled.description": {
+    "value": "Enables audio alerts for barcode scanning."
+  },
+  "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/success.label": {
+    "value": "Success"
+  },
+  "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/success/properties/enabled.label": {
+    "value": "Success Sound"
+  },
+  "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/success/properties/enabled.description": {
+    "value": "Enables audio alert for barcode scan success."
+  },
+  "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/error.label": {
+    "value": "Error"
+  },
+  "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/error/properties/enabled.label": {
+    "value": "Error Sound"
+  },
+  "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/error/properties/enabled.description": {
+    "value": "Enables audio alert for barcode scan failure."
+  },
+  "#/properties/pos/properties/peripherals/properties/printer.label": {
+    "value": "Printer"
+  },
+  "#/properties/pos/properties/peripherals/properties/printer.description": {
+    "value": "This is a definition of the printer settings."
+  },
+  "#/properties/pos/properties/peripherals/properties/printer/properties/enabled.label": {
+    "value": "Enable Printer"
+  },
+  "#/properties/pos/properties/peripherals/properties/printer/properties/enabled.description": {
+    "value": "Enables the printer device."
+  },
+  "#/properties/pos/properties/peripherals/properties/printer/properties/autoConnect.label": {
+    "value": "Auto Connect"
+  },
+  "#/properties/pos/properties/peripherals/properties/printer/properties/autoConnect.description": {
+    "value": "Enables the auto connect."
+  },
+  "#/properties/pos/properties/peripherals/properties/printer/properties/logicalName.label": {
+    "value": "Printer Logical Name"
+  },
+  "#/properties/pos/properties/peripherals/properties/printer/properties/logicalName.description": {
+    "value": "Printer's logical name."
+  },
+  "#/properties/pos/properties/peripherals/properties/printer/properties/cashdrawerEnabled.label": {
+    "value": "Enable Cash Drawer"
+  },
+  "#/properties/pos/properties/peripherals/properties/printer/properties/cashdrawerEnabled.description": {
+    "value": "Enables the cash drawer device."
+  },
+  "#/properties/pos/properties/peripherals/properties/printer/properties/cashdrawerLogicalName.label": {
+    "value": "Cash Drawer Logical Name"
+  },
+  "#/properties/pos/properties/peripherals/properties/printer/properties/cashdrawerLogicalName.description": {
+    "value": "Cash drawer's logical name."
+  },
+  "#/properties/pos/properties/peripherals/properties/systemPrinter.label": {
+    "value": "System printer"
+  },
+  "#/properties/pos/properties/peripherals/properties/systemPrinter.description": {
+    "value": "This is a definition of the system printer settings."
+  },
+  "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/enabled.label": {
+    "value": "System printer enabled"
+  },
+  "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/enabled.description": {
+    "value": "Enables the device."
+  },
+  "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/logicalName.label": {
+    "value": "System printer logical name"
+  },
+  "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/logicalName.description": {
+    "value": "Printer's device name."
+  },
+  "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/timeout.label": {
+    "value": "System printer timeout"
+  },
+  "#/properties/pos/properties/peripherals/properties/systemPrinter/properties/timeout.description": {
+    "value": "Printer's timeout in ms for loading operations."
+  },
+  "#/properties/pos/properties/peripherals/properties/cashchanger.label": {
+    "value": "Cash changer"
+  },
+  "#/properties/pos/properties/peripherals/properties/cashchanger.description": {
+    "value": "This is a definition of the CashChanger settings."
+  },
+  "#/properties/pos/properties/peripherals/properties/cashchanger/properties/enabled.label": {
+    "value": "Enable Cash Changer"
+  },
+  "#/properties/pos/properties/peripherals/properties/cashchanger/properties/enabled.description": {
+    "value": "Enables the cash changer."
+  },
+  "#/properties/pos/properties/peripherals/properties/icd.label": {
+    "value": "ICD"
+  },
+  "#/properties/pos/properties/peripherals/properties/icd.description": {
+    "value": "Settings for integration with ICD."
+  },
+  "#/properties/pos/properties/peripherals/properties/icd/properties/enabled.label": {
+    "value": "POS: Enable ICD Integration"
+  },
+  "#/properties/pos/properties/peripherals/properties/icd/properties/enabled.description": {
+    "value": "Enables the integration with ICD."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab.label": {
+    "value": "ITAB"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab.description": {
+    "value": "Settings for integration with ITAB."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/enabled.description": {
+    "value": "Enables the integration with ITAB."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.label": {
+    "value": "Model"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.description": {
+    "value": "The ITAB hardware system."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/host.label": {
+    "value": "Host"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/host.description": {
+    "value": "ITAB SCO API server address"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/port.label": {
+    "value": "Port"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/port.description": {
+    "value": "ITAB SCO API server address's port"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/messageTimeoutMilliseconds.label": {
+    "value": "Message timeout milliseconds"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/messageTimeoutMilliseconds.description": {
+    "value": "Timeout in milliseconds for messages."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/responseTimeoutMilliseconds.label": {
+    "value": "Response timeout milliseconds"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/responseTimeoutMilliseconds.description": {
+    "value": "Timeout in milliseconds for responses."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/connectionTimeout.label": {
+    "value": "Connection timeout"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/connectionTimeout.description": {
+    "value": "Connection timeout in milliseconds."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/connectionReconnectTime.label": {
+    "value": "Connection reconnect time"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/connectionReconnectTime.description": {
+    "value": "Reconnect delay in milliseconds."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/highestApiVersion.label": {
+    "value": "Highest API version"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/highestApiVersion.description": {
+    "value": "Highest supported ITAB API version."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/lossPrevention.label": {
+    "value": "Loss prevention"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/lossPrevention.description": {
+    "value": "Settings for ITAB loss prevention."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/lossPrevention/properties/enabled.label": {
+    "value": "Loss prevention enabled"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/lossPrevention/properties/enabled.description": {
+    "value": "Enables the integration with ITAB loss prevention."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate.label": {
+    "value": "Exit gate"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate.description": {
+    "value": "Settings for ITAB exit gate."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate/properties/enabled.label": {
+    "value": "Exit gate enabled"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate/properties/enabled.description": {
+    "value": "Enables the integration with ITAB exit gate."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate/properties/host.label": {
+    "value": "Exit gate host"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate/properties/host.description": {
+    "value": "IP address of exit gate."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate/properties/port.label": {
+    "value": "Exit gate port"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/exitGate/properties/port.description": {
+    "value": "Port which commands will be sent to."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/lightTower.label": {
+    "value": "Light tower"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/lightTower.description": {
+    "value": "Settings for ITAB light tower."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/lightTower/properties/enabled.label": {
+    "value": "Light tower enabled"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/lightTower/properties/enabled.description": {
+    "value": "Enables the integration with ITAB light tower."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/lightTower/properties/serialPort.label": {
+    "value": "Light tower serial port"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/lightTower/properties/serialPort.description": {
+    "value": "Serial port for the light tower."
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay.label": {
+    "value": "Line display"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay.description": {
+    "value": "Settings for integration with JPOS line display."
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/enabled.label": {
+    "value": "Enabled"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/enabled.description": {
+    "value": "Enables the line display."
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/columns.label": {
+    "value": "Columns"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/columns.description": {
+    "value": "Number of chars fitting on the line."
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/rows.label": {
+    "value": "Rows"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/rows.description": {
+    "value": "Number of lines available."
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/thankYou.label": {
+    "value": "Farewell message"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/thankYou.description": {
+    "value": "Override thank you message to show after finalization."
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome.label": {
+    "value": "Welcome"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome.description": {
+    "value": "Override welcome message to show when idle or after thank you."
+  },
+  "#/properties/pos/properties/zoomFactor.label": {
+    "value": "Zoom Factor"
+  },
+  "#/properties/pos/properties/zoomFactor.description": {
+    "value": "The zoom factor for the POS and SCO application. Intended range is 0.6-2.0 in 0.1 steps (not currently enforced by the data schema)."
+  },
+  "#/properties/pos/properties/fullscreen.label": {
+    "value": "Open in Fullscreen"
+  },
+  "#/properties/pos/properties/fullscreen.description": {
+    "value": "Sets whether the application should open in full screen by default."
+  },
+  "#/properties/pos/properties/kiosk.label": {
+    "value": "Kiosk Mode"
+  },
+  "#/properties/pos/properties/kiosk.description": {
+    "value": "Hides the settings button from the drawer."
+  },
+  "#/properties/pos/properties/trainingModeAvailable.label": {
+    "value": "Training Mode Available"
+  },
+  "#/properties/pos/properties/trainingModeAvailable.description": {
+    "value": "Controls the availability of training mode."
+  },
+  "#/properties/sco.label": {
+    "value": "Self-checkout"
+  },
+  "#/properties/sco.description": {
+    "value": "The desktop Checkout App in self-checkout (SCO) or hybrid mode."
+  },
+  "#/properties/sco/properties/language.label": {
+    "value": "Language"
+  },
+  "#/properties/sco/properties/language.description": {
+    "value": "Language settings in SCO mode."
+  },
+  "#/properties/sco/properties/language/properties/availableLanguages.label": {
+    "value": "Available Languages"
+  },
+  "#/properties/sco/properties/language/properties/availableLanguages.description": {
+    "value": "Languages the customer can choose from in self-checkout mode."
+  },
+  "#/properties/sco/properties/language/properties/defaultLanguage.label": {
+    "value": "Default Language"
+  },
+  "#/properties/sco/properties/language/properties/defaultLanguage.description": {
+    "value": "Defines the default language in SCO mode."
+  },
+  "#/properties/sco/properties/sslp.label": {
+    "value": "SSLP"
+  },
+  "#/properties/sco/properties/sslp.description": {
+    "value": "SSLP settings in SCO mode."
+  },
+  "#/properties/sco/properties/sslp/properties/enabled.label": {
+    "value": "Enable SSLP"
+  },
+  "#/properties/sco/properties/sslp/properties/enabled.description": {
+    "value": "Enables SSLP (self-scanning, self-checkout) in SCO mode."
+  },
+  "#/properties/mpos.label": {
+    "value": "Mobile POS"
+  },
+  "#/properties/mpos.description": {
+    "value": "The Checkout App on a handheld or tablet."
+  },
+  "#/properties/mpos/properties/peripherals.label": {
+    "value": "Peripherals"
+  },
+  "#/properties/mpos/properties/peripherals.description": {
+    "value": "Peripherals settings."
+  },
+  "#/properties/mpos/properties/peripherals/properties/printer.label": {
+    "value": "Printer"
+  },
+  "#/properties/mpos/properties/peripherals/properties/printer.description": {
+    "value": "Printer configurations"
+  },
+  "#/properties/mpos/properties/peripherals/properties/printer/properties/enabled.label": {
+    "value": "Enable Printing"
+  },
+  "#/properties/mpos/properties/peripherals/properties/printer/properties/enabled.description": {
+    "value": "Enables the printing."
+  },
+  "#/properties/mpos/properties/peripherals/properties/cameraScanner.label": {
+    "value": "Camera scanner"
+  },
+  "#/properties/mpos/properties/peripherals/properties/cameraScanner.description": {
+    "value": "Defines whether camera scanning is enabled"
+  },
+  "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/enabled.label": {
+    "value": "Camera scanner enabled"
+  },
+  "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/enabled.description": {
+    "value": "Enable camera scanning buttons in main view and prompts"
+  },
+  "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts.label": {
+    "value": "Whitelisted prompts"
+  },
+  "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts.description": {
+    "value": "By default camera scan button will be visible in main view and all prompts. One can whitelist specific prompt codes where camera should be enabled only."
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan.label": {
+    "value": "Scan"
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan.description": {
+    "value": "Configuration for item scan feedback events."
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan/properties/audio.label": {
+    "value": "Audio"
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan/properties/audio.description": {
+    "value": "Audio feedback configuration for scan events."
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan/properties/audio/properties/enabled.label": {
+    "value": "Audio Alerts Enabled"
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan/properties/audio/properties/enabled.description": {
+    "value": "Enables audio alerts for barcode scanning."
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan/properties/audio/properties/success.label": {
+    "value": "Success"
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan/properties/audio/properties/success/properties/enabled.label": {
+    "value": "Success Sound"
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan/properties/audio/properties/success/properties/enabled.description": {
+    "value": "Enables audio alert for barcode scan success."
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan/properties/audio/properties/error.label": {
+    "value": "Error"
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan/properties/audio/properties/error/properties/enabled.label": {
+    "value": "Error Sound"
+  },
+  "#/properties/mpos/properties/peripherals/properties/scan/properties/audio/properties/error/properties/enabled.description": {
+    "value": "Enables audio alert for barcode scan failure."
+  },
+  "#/properties/mpos/properties/peripherals/properties/icd.label": {
+    "value": "ICD — MPOS (Tablet only)"
+  },
+  "#/properties/mpos/properties/peripherals/properties/icd.description": {
+    "value": "Settings for integration with ICD, only for Tablet devices."
+  },
+  "#/properties/mpos/properties/peripherals/properties/icd/properties/enabled.label": {
+    "value": "MPOS: Enable ICD Integration (Tablet only)"
+  },
+  "#/properties/mpos/properties/peripherals/properties/icd/properties/enabled.description": {
+    "value": "Enables the integration with ICD. Only applies to Tablet devices."
+  },
+  "#/properties/mpos/properties/trainingModeAvailable.label": {
+    "value": "Training Mode Available"
+  },
+  "#/properties/mpos/properties/trainingModeAvailable.description": {
+    "value": "Controls the availability of training mode."
+  },
+  "#/properties/cfd.label": {
+    "value": "Customer display"
+  },
+  "#/properties/cfd.description": {
+    "value": "Customer-facing display attached to a POS workstation."
+  },
+  "#/properties/cfd/properties/zoomFactor.label": {
+    "value": "Zoom Factor"
+  },
+  "#/properties/cfd/properties/zoomFactor.description": {
+    "value": "The zoom factor for the CFD application. Intended range is 0.6-2.0 in 0.1 steps (not currently enforced by the data schema)."
+  },
+  "#/properties/cfd/properties/autoStart.label": {
+    "value": "CFD: Auto-Start Display"
+  },
+  "#/properties/cfd/properties/autoStart.description": {
+    "value": "Enables auto-start of the customer facing display."
+  },
+  "POS": {
+    "value": "POS"
+  },
+  "Self-checkout": {
+    "value": "Self-checkout"
+  },
+  "label.mobile-pos": {
+    "value": "Mobile POS"
+  },
+  "label.customer-display": {
+    "value": "Customer display"
+  },
+  "Peripherals": {
+    "value": "Peripherals"
+  },
+  "Scale": {
+    "value": "Scale"
+  },
+  "label.scan-audio-feedback": {
+    "value": "Scan Audio Feedback"
+  },
+  "ITAB": {
+    "value": "ITAB"
+  },
+  "label.line-display": {
+    "value": "Line display"
+  },
+  "ICD": {
+    "value": "ICD"
+  },
+  "Mode": {
+    "value": "Mode"
+  },
+  "Language": {
+    "value": "Language"
+  },
+  "label.icd-mpos-tablet-only": {
+    "value": "ICD — MPOS (Tablet only)"
+  },
+  "Display": {
+    "value": "Display"
+  },
+  "label.training-mode": {
+    "value": "Training mode"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/thankYou/items/properties/id.label": {
+    "value": "Line number"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/thankYou/items/properties/id.description": {
+    "value": "Position of the line on the display, e.g. 1 or 2."
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/thankYou/items/properties/text.label": {
+    "value": "Text"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/thankYou/items/properties/text.description": {
+    "value": "Text shown on this line."
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome/items/properties/id.label": {
+    "value": "Line number"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome/items/properties/id.description": {
+    "value": "Position of the line on the display, e.g. 1 or 2."
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome/items/properties/text.label": {
+    "value": "Text"
+  },
+  "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome/items/properties/text.description": {
+    "value": "Text shown on this line."
+  },
+  "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts/items/properties/id.label": {
+    "value": "Prompt code"
+  },
+  "#/properties/mpos/properties/peripherals/properties/cameraScanner/properties/whitelistedPrompts/items/properties/id.description": {
+    "value": "The value. A store or workstation removes it by this value."
+  },
+  "App": {
+    "value": "App"
+  },
+  "Scanner": {
+    "value": "Scanner"
+  },
+  "Printer": {
+    "value": "Printer"
+  },
+  "label.cash-drawer": {
+    "value": "Cash drawer"
+  },
+  "label.cash-changer": {
+    "value": "Cash changer"
+  },
+  "label.system-printer": {
+    "value": "System printer"
+  },
+  "label.camera-scanner": {
+    "value": "Camera scanner"
+  },
+  "#/properties/sco/properties/language/properties/availableLanguages/items/properties/id.label": {
+    "value": "Language"
+  },
+  "#/properties/sco/properties/language/properties/availableLanguages/items/properties/id.description": {
+    "value": "One of the choices. Unticking it removes the entry."
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.TWINFLOW": {
+    "value": "TwinFlow"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.MOVEFLOW": {
+    "value": "MoveFlow"
+  },
+  "#/properties/pos/properties/peripherals/properties/itab/properties/model.EASYFLOW": {
+    "value": "EasyFlow"
+  }
+}

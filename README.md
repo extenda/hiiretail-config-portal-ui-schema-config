@@ -50,7 +50,13 @@ A `kind` or `group` item can also have `allowedLevels` (currently only `["workst
 
 ### `i18n`
 
-Contains internationalization (i18n) message files for different languages. Each file provides translated strings used throughout the portal, enabling multi-language support for end users.
+Contains internationalization (i18n) message files for different languages, read by the portal until it switches to the Translation Service. Not published to the Translation Service. New English texts go to `translations/`; while the portal still reads `i18n/`, add them to `i18n/<kind>/en.json` too.
+
+### `translations`
+
+English portal texts in Translation Service format, one module per kind: `translations/ccc-<kind with '.' replaced by '-'>/en-US.json`, a map of `{ "<key>": { "value": "..." } }`. A literal brace in a value is written twice (`{{`, `}}`); a single `{name}` is a placeholder and needs a `parameters` entry. Keys match `^[a-zA-Z0-9#][a-zA-Z0-9._/#-]{0,511}$`. `translations/renamed-keys.json` maps each `en.json` key that does not match (labels such as "Mobile POS") to its new id per module (`label.mobile-pos`, `-2`, `-3`… on a clash).
+
+`translations/` is the source of the English texts: edit these files directly. Other languages are maintained in the Translations app. The `Translations` workflow dry-runs each module against staging on every PR that touches `translations/**`, and on master publishes each module to staging and then to prod. The Translation Service validates keys, braces and placeholders on publish: a file it rejects fails the staging job, and prod is not touched.
 
 ### `theme`
 

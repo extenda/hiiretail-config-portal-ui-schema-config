@@ -1,0 +1,107 @@
+{
+  "#.label": {
+    "value": "Adyen cloud settings"
+  },
+  "#/properties/environment.label": {
+    "value": "Environment"
+  },
+  "#/properties/environment.description": {
+    "value": "Production is live. Sandbox is Adyen's test system. Mock is the Extenda Retail simulator, so nothing reaches Adyen."
+  },
+  "#/properties/apiKey.label": {
+    "value": "API key"
+  },
+  "#/properties/apiKey.description": {
+    "value": "API key used to authenticate all outgoing requests to Adyen, it should be treated as a password. Generate it in your Adyen customer area (API credentials), copy and paste it here."
+  },
+  "label.live-real-cards-are-charged": {
+    "value": "Live: real cards are charged."
+  },
+  "#/properties/webhook/properties/url.label": {
+    "value": "Webhook ID"
+  },
+  "#/properties/webhook/properties/url.description": {
+    "value": "The unique ID at the end of your webhook address in Adyen."
+  },
+  "#/properties/webhook/properties/username.label": {
+    "value": "Username"
+  },
+  "#/properties/webhook/properties/username.description": {
+    "value": "Basic authentication username. Must match the webhook in Adyen."
+  },
+  "#/properties/webhook/properties/password.label": {
+    "value": "Password"
+  },
+  "#/properties/webhook/properties/password.description": {
+    "value": "Basic authentication password. Must match the webhook in Adyen. Treat it like a password."
+  },
+  "Webhook": {
+    "value": "Webhook"
+  },
+  "#/properties/softpos/properties/merchantId.label": {
+    "value": "Merchant account"
+  },
+  "#/properties/softpos/properties/merchantId.description": {
+    "value": "Your Adyen merchant account ID."
+  },
+  "#/properties/softpos/properties/storeId.label": {
+    "value": "Store ID"
+  },
+  "#/properties/softpos/properties/storeId.description": {
+    "value": "Adyen store ID for these devices. Optional."
+  },
+  "#/properties/softpos/properties/softposApiKey.label": {
+    "value": "Tap to Pay API key"
+  },
+  "#/properties/softpos/properties/softposApiKey.description": {
+    "value": "Separate API key from Adyen for Tap to Pay. Treat it like a password."
+  },
+  "#/properties/softpos/properties/encryption/properties/keyIdentifier.label": {
+    "value": "Key identifier"
+  },
+  "#/properties/softpos/properties/encryption/properties/keyIdentifier.description": {
+    "value": "Name of the encryption key shared with Adyen."
+  },
+  "#/properties/softpos/properties/encryption/properties/keyPassphrase.label": {
+    "value": "Key passphrase"
+  },
+  "#/properties/softpos/properties/encryption/properties/keyPassphrase.description": {
+    "value": "At least 12 characters. Treat it like a password."
+  },
+  "#/properties/softpos/properties/encryption/properties/keyVersion.label": {
+    "value": "Key version"
+  },
+  "#/properties/softpos/properties/encryption/properties/keyVersion.description": {
+    "value": "Leave at 1 unless Adyen says otherwise."
+  },
+  "label.tap-to-pay-optional": {
+    "value": "Tap to Pay (optional)"
+  },
+  "label.encryption-key": {
+    "value": "Encryption key"
+  },
+  "label.this-key-encrypts-every-message-sent-to-adyen-s-tap-to-pay-app-and-decrypts-the-responses-from-adyen-the-three-values-must-match-the-ones-stored-in-adyen-s-customer-area": {
+    "value": "This key encrypts every message sent to Adyen's Tap to Pay app and decrypts the responses from Adyen. The three values must match the ones stored in Adyen's Customer Area."
+  },
+  "label.generate-webhook-credentials": {
+    "value": "Generate webhook credentials"
+  },
+  "label.webhook-credentials": {
+    "value": "Webhook credentials"
+  },
+  "label.to-receive-payment-response-from-adyen-create-a-standard-webhook-in-adyen-s-customer-area-with-basic-authentication-and-paste-these-three-values-there-after-you-close-this-view-you-won-t-be-able-to-see-or-copy-the-password-in-clear-text-again": {
+    "value": "To receive payment response from Adyen, create a standard Webhook in Adyen's Customer Area with Basic Authentication and paste these three values there. After you close this view you won't be able to see or copy the password in clear text again."
+  },
+  "label.if-you-have-already-created-your-webhook-in-adyen-s-customer-area-accepting-these-values-and-submitting-the-change-in-the-config-portal-will-break-the-integration-with-adyen-unless-you-create-a-new-webhook-in-adyen-s-customer-area-with-the-new-values": {
+    "value": "If you have already created your webhook in Adyen's Customer Area, accepting these values and submitting the change in the config portal will break the integration with Adyen unless you create a new webhook in Adyen's Customer Area with the new values."
+  },
+  "label.webhook-url": {
+    "value": "Webhook URL"
+  },
+  "Username": {
+    "value": "Username"
+  },
+  "Password": {
+    "value": "Password"
+  }
+}
