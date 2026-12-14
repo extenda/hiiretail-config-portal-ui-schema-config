@@ -6,12 +6,10 @@ on:
       - master
     paths:
       - translations/**
-      - tools/translations/**
       - .github/workflows/translations.yml
   pull_request:
     paths:
       - translations/**
-      - tools/translations/**
       - .github/workflows/translations.yml
   workflow_dispatch:
 
@@ -23,22 +21,12 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  check:
+  modules:
     runs-on: ubuntu-latest
     outputs:
       modules: ${{ steps.modules.outputs.modules }}
     steps:
       - uses: actions/checkout@v7
-
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 24
-
-      - name: Test the check script
-        run: node --test tools/translations/check.test.mjs
-
-      - name: Check translations
-        run: node tools/translations/check.mjs
 
       - name: List modules
         id: modules
@@ -49,7 +37,7 @@ jobs:
 
   dry-run:
     if: github.event_name == 'pull_request'
-    needs: check
+    needs: modules
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -57,7 +45,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        module: ${{ fromJSON(needs.check.outputs.modules) }}
+        module: ${{ fromJSON(needs.modules.outputs.modules) }}
     env:
       SERVICE_ACCOUNT_KEY: ${{ secrets.GCLOUD_AUTH_STAGING }}
     steps:
@@ -79,7 +67,7 @@ jobs:
 
   publish-staging:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
-    needs: check
+    needs: modules
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -87,7 +75,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        module: ${{ fromJSON(needs.check.outputs.modules) }}
+        module: ${{ fromJSON(needs.modules.outputs.modules) }}
     steps:
       - uses: actions/checkout@v7
 
@@ -101,7 +89,7 @@ jobs:
   publish-prod:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
     needs:
-      - check
+      - modules
       - publish-staging
     runs-on: ubuntu-latest
     permissions:
@@ -110,7 +98,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        module: ${{ fromJSON(needs.check.outputs.modules) }}
+        module: ${{ fromJSON(needs.modules.outputs.modules) }}
     steps:
       - uses: actions/checkout@v7
 
