@@ -176,7 +176,7 @@ Open questions: 1. Which permission should guard "maxAmount"?
 node tools/validate-ui-schema/validate.mjs <schema.json> ui-schema/<kind>.json i18n/<kind>/en.json
 ```
 
-Errors (exit code 1) must be fixed: invalid JSON, a scope that does not exist in the schema, two controls for one scope, a rule condition on an object or array, an unresolved `enumSource.path`. Warnings (properties no control covers, missing i18n keys) must be fixed or justified in the PR. The full table of messages is in [`validation.md`](.claude/ui-schema-generator/references/validation.md).
+Errors (exit code 1) must be fixed: invalid JSON, a scope that does not exist in the schema, two controls for one scope, a rule condition on an object or array without a `schema`, an unresolved `enumSource.path`. Warnings (properties no control covers, missing i18n keys) must be fixed or justified in the PR. The full table of messages is in [`validation.md`](.claude/ui-schema-generator/references/validation.md).
 
 **Look at the form.** Paste the schema and UI schema into the portal's JSON Forms preview (Configuration Portal, in `hiiretail-frontend`) and click through: every field is there, conditional fields show and hide as the schema says, required fields validate, arrays add and remove rows.
 

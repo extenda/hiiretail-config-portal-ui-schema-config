@@ -151,7 +151,7 @@ const walk = (el, ctx, path, ctxId, seenControls) => {
   if (el.rule) {
     const cs = el.rule.condition?.scope;
     const target = checkScope(ctx, cs, `${here} rule.condition`);
-    if (target && (target.type === 'object' || target.type === 'array')) {
+    if (target && (target.type === 'object' || target.type === 'array') && !el.rule.condition?.schema) {
       errors.push(`${here}: rule.condition.scope "${cs}" must point to a leaf property`);
     }
     if (!['SHOW', 'HIDE', 'ENABLE', 'DISABLE'].includes(el.rule.effect)) {
