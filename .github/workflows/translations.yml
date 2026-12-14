@@ -27,16 +27,30 @@ jobs:
       modules: ${{ steps.modules.outputs.modules }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
-      - name: List modules
+      - name: List changed modules
         id: modules
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
-          modules=$(find translations -mindepth 2 -maxdepth 2 -name en-US.json -printf '%h\n' \
-            | xargs -n1 basename | sort | jq -Rnc '[inputs]')
+          all=$(find translations -mindepth 2 -maxdepth 2 -name en-US.json -printf '%h\n' | xargs -n1 basename | sort)
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+            selected=$all
+          else
+            changed=$(git diff --name-only "$BASE" HEAD)
+            if grep -qx '.github/workflows/translations.yml' <<< "$changed"; then
+              selected=$all
+            else
+              selected=$(grep -oP '^translations/\K[^/]+(?=/)' <<< "$changed" | sort -u | comm -12 - <(echo "$all") || true)
+            fi
+          fi
+          modules=$(printf '%s' "$selected" | jq -Rnc '[inputs | select(length > 0)]')
           echo "modules=$modules" >> "$GITHUB_OUTPUT"
 
   dry-run:
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' && needs.modules.outputs.modules != '[]'
     needs: modules
     runs-on: ubuntu-latest
     permissions:
@@ -66,7 +80,7 @@ jobs:
           dry-run: 'true'
 
   publish-staging:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && needs.modules.outputs.modules != '[]'
     needs: modules
     runs-on: ubuntu-latest
     permissions:
