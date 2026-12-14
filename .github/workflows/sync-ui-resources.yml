@@ -1,0 +1,139 @@
+name: Sync UI resources
+
+on:
+  pull_request:
+    paths:
+      - 'ui-schema/**'
+      - 'navigationbar/**'
+      - '.github/actions/sync-ui-resources/**'
+      - '.github/workflows/sync-ui-resources.yml'
+      - 'tools/validate-ui-schema/**'
+  push:
+    branches:
+      - master
+    paths:
+      - 'ui-schema/**'
+      - 'navigationbar/**'
+      - '.github/actions/sync-ui-resources/**'
+      - '.github/workflows/sync-ui-resources.yml'
+      - 'tools/validate-ui-schema/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: extenda/hiiretail-json-schema-registry
+          path: .schema-registry
+
+      - name: Validate JSON
+        run: |
+          status=0
+          while IFS= read -r -d '' file; do
+            jq -e . "$file" > /dev/null || { echo "::error file=$file::Invalid JSON"; status=1; }
+          done < <(find ui-schema navigationbar -name '*.json' -print0)
+          exit $status
+
+      - name: Validate UI schemas against their kind schemas
+        run: |
+          status=0
+          while IFS= read -r -d '' file; do
+            kind=$(basename "$file" .json)
+            schema=$(find .schema-registry/customer-config -name "$kind.json" -print -quit)
+            if [ -z "$schema" ]; then
+              echo "::notice file=$file::No kind schema $kind.json in hiiretail-json-schema-registry, skipped"
+              continue
+            fi
+            i18n=()
+            [ -f "i18n/$kind/en.json" ] && i18n=("i18n/$kind/en.json")
+            echo "::group::$file"
+            node tools/validate-ui-schema/validate.mjs "$schema" "$file" "${i18n[@]}" || status=1
+            echo "::endgroup::"
+          done < <(find ui-schema -name '*.json' -print0)
+          exit $status
+
+  dry-run-staging:
+    needs: validate
+    if: github.ref != 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HAS_CREDENTIALS: ${{ secrets.GCLOUD_AUTH_STAGING != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Skip without credentials
+        if: env.HAS_CREDENTIALS != 'true'
+        run: echo "::notice::No staging credentials for this run (fork or Dependabot PR), dry run skipped"
+
+      - uses: ./.github/actions/sync-ui-resources
+        if: env.HAS_CREDENTIALS == 'true'
+        with:
+          ccc-api-url: https://ccc-api.retailsvc.dev
+          dry-run: 'true'
+          service-account-key: ${{ secrets.GCLOUD_AUTH_STAGING }}
+
+  sync-staging:
+    needs: validate
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check synced folders match master
+        id: tip
+        run: |
+          git fetch --depth=1 origin master
+          synced() { git rev-parse "$1:ui-schema" "$1:navigationbar"; }
+          if [ "$(synced HEAD)" = "$(synced FETCH_HEAD)" ]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::ui-schema/ or navigationbar/ changed on master since $GITHUB_SHA, sync skipped; the run for that change syncs"
+          fi
+
+      - uses: ./.github/actions/sync-ui-resources
+        if: steps.tip.outputs.current == 'true'
+        with:
+          ccc-api-url: https://ccc-api.retailsvc.dev
+          dry-run: 'false'
+          service-account-key: ${{ secrets.GCLOUD_AUTH_STAGING }}
+
+  sync-prod:
+    needs: sync-staging
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check synced folders match master
+        id: tip
+        run: |
+          git fetch --depth=1 origin master
+          synced() { git rev-parse "$1:ui-schema" "$1:navigationbar"; }
+          if [ "$(synced HEAD)" = "$(synced FETCH_HEAD)" ]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::ui-schema/ or navigationbar/ changed on master since $GITHUB_SHA, sync skipped; the run for that change syncs"
+          fi
+
+      - uses: ./.github/actions/sync-ui-resources
+        if: steps.tip.outputs.current == 'true'
+        with:
+          ccc-api-url: https://ccc-api.retailsvc.com
+          dry-run: 'false'
+          service-account-key: ${{ secrets.GCLOUD_AUTH_PROD }}

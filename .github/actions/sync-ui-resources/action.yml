@@ -1,0 +1,35 @@
+name: Sync UI resources
+description: Full-replaces the ui-schema and navigationbar files in CCC
+author: Extenda Retail
+inputs:
+  ccc-api-url:
+    description: Base URL of the CCC API, e.g. https://ccc-api.retailsvc.dev
+    required: true
+  dry-run:
+    description: If 'true', CCC reports what a sync would change without writing it.
+    required: false
+    default: 'true'
+  service-account-key:
+    description: Cloud Core ci-cd-pipeline credentials that mint the CCC ID token.
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: extenda/actions/setup-gcloud@v0
+      with:
+        service-account-key: ${{ inputs.service-account-key }}
+
+    - name: Sync to CCC
+      shell: bash
+      env:
+        CCC_API_URL: ${{ inputs.ccc-api-url }}
+        DRY_RUN: ${{ inputs.dry-run }}
+      run: |
+        args=(auth print-identity-token --audiences=ccc.ccc-api)
+        if [ "$(jq -r .type "$GOOGLE_APPLICATION_CREDENTIALS")" = external_account ]; then
+          args+=(--impersonate-service-account="$CLOUDSDK_CORE_ACCOUNT" --include-email)
+        fi
+        CCC_TOKEN=$(env -u CLOUDSDK_AUTH_ACCESS_TOKEN gcloud "${args[@]}")
+        echo "::add-mask::$CCC_TOKEN"
+        export CCC_TOKEN
+        node "$GITHUB_ACTION_PATH/sync.mjs"
