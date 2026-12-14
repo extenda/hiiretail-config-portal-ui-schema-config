@@ -102,7 +102,7 @@
     "Feature Toggles": "label.feature-toggles",
     "Business Flow — SCO": "label.business-flow-sco",
     "Bags & PLU": "label.bags-plu",
-    "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API..": "label.per-day-opening-hours-mo-tu-workdays-weekend-are-pattern-keyed-in-the-data-schema-and-cannot-be-rendered-by-json-forms-set-them-via-the-api",
+    "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API.": "label.per-day-opening-hours-mo-tu-workdays-weekend-are-pattern-keyed-in-the-data-schema-and-cannot-be-rendered-by-json-forms-set-them-via-the-api",
     "SSLP Rescan Rules": "label.sslp-rescan-rules",
     "Business Flow — MPOS": "label.business-flow-mpos",
     "Lock & PLU": "label.lock-plu"

@@ -370,7 +370,7 @@
   "Bags & PLU": "Bags & PLU",
   "General": "General",
   "Schedule": "Schedule",
-  "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API..": "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API..",
+  "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API.": "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API.",
   "Prompts": "Prompts",
   "Loyalty": "Loyalty",
   "SSLP Rescan Rules": "SSLP Rescan Rules",

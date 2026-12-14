@@ -1113,7 +1113,7 @@
     "value": "Schedule"
   },
   "label.per-day-opening-hours-mo-tu-workdays-weekend-are-pattern-keyed-in-the-data-schema-and-cannot-be-rendered-by-json-forms-set-them-via-the-api": {
-    "value": "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API.."
+    "value": "Per-day opening hours (MO/TU/…/WORKDAYS/WEEKEND) are pattern-keyed in the data schema and cannot be rendered by JSON Forms — set them via the API."
   },
   "Prompts": {
     "value": "Prompts"
