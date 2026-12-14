@@ -7,16 +7,8 @@ export const TRANSLATIONS_DIR = 'translations';
 export const SOURCE_FILE = 'en-US.json';
 export const RENAMED_KEYS_FILE = 'renamed-keys.json';
 
-export function moduleIdOf(kind) {
-  return `ccc-${kind.replaceAll('.', '-')}`;
-}
-
 export function isValidKey(key) {
   return KEY_PATTERN.test(key) && !RESERVED_KEYS.has(key);
-}
-
-export function escapeBraces(text) {
-  return text.replace(/[{}]/g, (brace) => brace + brace);
 }
 
 // Mirrors the Translation Service tokenizer: `{{`/`}}` are literal braces, `{name}` is a placeholder,
