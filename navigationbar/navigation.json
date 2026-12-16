@@ -2,32 +2,10 @@
     "name": "Navigation Layout",
     "navigation": [
         {
-            "id": "tenders",
-            "label": "Tenders",
+            "id": "checkout-app",
+            "label": "Checkout",
             "type": "group",
             "order": 0,
-            "children": [
-                {
-                    "id": "che.tender.v2",
-                    "label": "List and create tenders",
-                    "type": "kind",
-                    "order": 0,
-                    "path": "/che.tender.v2"
-                },
-                {
-                    "id": "che.tender.v3",
-                    "label": "List and create tenders (new, preview)",
-                    "type": "kind",
-                    "order": 1,
-                    "path": "/che.tender.v3"
-                }
-            ]
-        },
-        {
-            "id": "checkout-app",
-            "label": "Checkout App",
-            "type": "group",
-            "order": 1,
             "children": [
                 {
                     "id": "cha.infrastructure.v1",
@@ -66,54 +44,94 @@
                 },
                 {
                     "id": "cha.menu.v1",
-                    "label": "Menu",
+                    "label": "POS buttons & layout",
                     "type": "kind",
                     "order": 5,
                     "path": "/cha.menu.v1"
-                }
-            ]
-        },
-        {
-            "id": "promotions",
-            "label": "Promotions",
-            "type": "group",
-            "order": 2,
-            "children": [
-                {
-                    "id": "pro.configuration.v2",
-                    "label": "Conflict resolution",
-                    "type": "kind",
-                    "order": 0,
-                    "path": "/pro.configuration.v2"
                 },
-                {
-                    "id": "pro.campaign-price-limits.v1",
-                    "label": "Promotion price limits",
-                    "type": "kind",
-                    "order": 1,
-                    "path": "/pro.campaign-price-limits.v1"
-                },
-                {
-                    "id": "pro.playground-basket.v1",
-                    "label": "Playground baskets",
-                    "type": "kind",
-                    "order": 2,
-                    "path": "/pro.playground-basket.v1"
-                }
-            ]
-        },
-        {
-            "id": "refunds",
-            "label": "Refunds",
-            "type": "group",
-            "order": 5,
-            "children": [
                 {
                     "id": "che.refund-rules.v1",
                     "label": "Refund periods",
                     "type": "kind",
-                    "order": 0,
+                    "order": 6,
                     "path": "/che.refund-rules.v1"
+                },
+                {
+                    "id": "entity-conditions",
+                    "label": "Entity conditions",
+                    "type": "app",
+                    "appId": "entity-conditions",
+                    "order": 7
+                },
+                {
+                    "id": "receipt-layout",
+                    "label": "Receipt layout",
+                    "type": "app",
+                    "appId": "receipt-layout",
+                    "order": 8,
+                    "icon": "receipt_outlined",
+                    "permissions": [
+                        "ccc.configuration.get"
+                    ]
+                },
+                {
+                    "id": "plu",
+                    "label": "PLU",
+                    "type": "app",
+                    "appId": "plu",
+                    "order": 9,
+                    "icon": "local_offer",
+                    "permissions": [
+                        "ccc.configuration.get"
+                    ]
+                },
+                {
+                    "id": "survey-ui",
+                    "label": "Surveys",
+                    "type": "app",
+                    "appId": "survey-ui",
+                    "order": 10,
+                    "icon": "poll_outlined",
+                    "permissions": [
+                        "css.survey.read"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "tenders",
+            "label": "Tenders & currencies",
+            "type": "group",
+            "order": 1,
+            "children": [
+                {
+                    "id": "che.tender.v3",
+                    "label": "Tenders (preview)",
+                    "type": "kind",
+                    "order": 0,
+                    "path": "/che.tender.v3"
+                },
+                {
+                    "id": "currencies",
+                    "label": "Currencies",
+                    "type": "app",
+                    "appId": "currencies",
+                    "order": 1,
+                    "icon": "payments_outlined",
+                    "permissions": [
+                        "ccc.configuration.get"
+                    ]
+                },
+                {
+                    "id": "exchange-rates",
+                    "label": "Exchange rates",
+                    "type": "app",
+                    "appId": "exchange-rates",
+                    "order": 2,
+                    "icon": "currency_exchange",
+                    "permissions": [
+                        "ccc.configuration.get"
+                    ]
                 }
             ]
         },
@@ -121,7 +139,7 @@
             "id": "cpy-card-payments",
             "label": "Card payments",
             "type": "group",
-            "order": 13,
+            "order": 2,
             "children": [
                 {
                     "id": "cpy.payment-router-card.v2",
@@ -131,10 +149,21 @@
                     "path": "/cpy.payment-router-card.v2"
                 },
                 {
+                    "id": "worldline",
+                    "label": "Worldline",
+                    "type": "app",
+                    "appId": "worldline",
+                    "order": 1,
+                    "icon": "settings",
+                    "permissions": [
+                        "ccc.configuration.get"
+                    ]
+                },
+                {
                     "id": "cpy-adyen-cloud",
                     "label": "Adyen cloud",
                     "type": "group",
-                    "order": 1,
+                    "order": 2,
                     "children": [
                         {
                             "id": "cpy.hps-adyen-cloud-config.v1",
@@ -167,7 +196,7 @@
                     "id": "cpy-adyen-local",
                     "label": "Adyen local",
                     "type": "group",
-                    "order": 2,
+                    "order": 3,
                     "children": [
                         {
                             "id": "cpy.hiiconnect-adyen-local-config.v1",
@@ -189,211 +218,68 @@
             ]
         },
         {
-            "id": "integrations",
-            "label": "Integrations",
+            "id": "promotions",
+            "label": "Promotions",
             "type": "group",
-            "order": 14,
+            "order": 3,
             "children": [
                 {
-                    "id": "integrations-worldline",
-                    "label": "Worldline Connector",
-                    "type": "app",
-                    "appId": "worldline",
+                    "id": "pro.configuration.v2",
+                    "label": "Conflict resolution",
+                    "type": "kind",
                     "order": 0,
-                    "icon": "settings",
-                    "permissions": [
-                        "ccc.configuration.get"
-                    ]
+                    "path": "/pro.configuration.v2"
                 },
                 {
-                    "id": "svi.omnium-oms-connector-config.v3",
-                    "label": "OMS – Omnium",
+                    "id": "pro.campaign-price-limits.v1",
+                    "label": "Promotion price limits",
                     "type": "kind",
-                    "order": 13,
-                    "path": "/svi.omnium-oms-connector-config.v3"
+                    "order": 1,
+                    "path": "/pro.campaign-price-limits.v1"
                 },
                 {
-                    "id": "svi.tms-config.v1",
-                    "label": "TMS Connector",
+                    "id": "pro.playground-basket.v1",
+                    "label": "Playground baskets",
                     "type": "kind",
-                    "order": 14,
-                    "path": "/svi.tms-config.v1"
+                    "order": 2,
+                    "path": "/pro.playground-basket.v1"
                 }
             ]
         },
         {
-            "id": "demand",
-            "label": "Demand",
+            "id": "inventory",
+            "label": "Inventory",
             "type": "group",
-            "order": 15,
+            "order": 4,
             "children": [
+                {
+                    "id": "grc.default-reason-codes.v1",
+                    "label": "Goods received reason codes",
+                    "type": "kind",
+                    "order": 0,
+                    "path": "/grc.default-reason-codes.v1"
+                },
+                {
+                    "id": "stc.suspicious-stock-count-generator.v1",
+                    "label": "Suspicious item counts",
+                    "type": "kind",
+                    "order": 1,
+                    "path": "/stc.suspicious-stock-count-generator.v1"
+                },
                 {
                     "id": "dmd.demand-calculation.v1",
                     "label": "Demand calculation",
                     "type": "kind",
-                    "order": 0,
+                    "order": 2,
                     "path": "/dmd.demand-calculation.v1"
                 }
             ]
         },
         {
-            "id": "erpos",
-            "label": "ERPOS",
-            "type": "group",
-            "order": 16,
-            "children": [
-                {
-                    "id": "pos-config",
-                    "label": "POS config",
-                    "type": "app",
-                    "appId": "pos-config",
-                    "order": 0,
-                    "icon": "settings",
-                    "permissions": [
-                        "ccc.configuration.get"
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "ecs-entity-conditions",
-            "label": "Entity conditions",
-            "type": "group",
-            "order": 19,
-            "children": [
-                {
-                    "id": "entity-conditions",
-                    "label": "Entity conditions",
-                    "type": "app",
-                    "appId": "entity-conditions",
-                    "order": 0
-                }
-            ]
-        },
-        {
-            "id": "others",
-            "label": "Others",
-            "type": "group",
-            "order": 20,
-            "children": [
-                {
-                    "id": "others-plu",
-                    "label": "PLU",
-                    "type": "app",
-                    "appId": "plu",
-                    "order": 0,
-                    "icon": "local_offer",
-                    "permissions": [
-                        "ccc.configuration.get"
-                    ]
-                },
-                {
-                    "id": "others-receipt-layout",
-                    "label": "Receipt Layout",
-                    "type": "app",
-                    "appId": "receipt-layout",
-                    "order": 1,
-                    "icon": "receipt_outlined",
-                    "permissions": [
-                        "ccc.configuration.get"
-                    ]
-                },
-                {
-                    "id": "others-exchange-rates",
-                    "label": "Exchange rates",
-                    "type": "app",
-                    "appId": "exchange-rates",
-                    "order": 2,
-                    "icon": "currency_exchange",
-                    "permissions": [
-                        "ccc.configuration.get"
-                    ]
-                },
-                {
-                    "id": "others-currencies",
-                    "label": "Currencies",
-                    "type": "app",
-                    "appId": "currencies",
-                    "order": 3,
-                    "icon": "payments_outlined",
-                    "permissions": [
-                        "ccc.configuration.get"
-                    ]
-                },
-                {
-                    "id": "others-ccc-history",
-                    "label": "CCC history",
-                    "type": "app",
-                    "appId": "ccc-history",
-                    "order": 4,
-                    "icon": "history",
-                    "permissions": [
-                        "ccc.configuration.get"
-                    ]
-                },
-                {
-                    "id": "others-survey-ui",
-                    "label": "Surveys",
-                    "type": "app",
-                    "appId": "survey-ui",
-                    "order": 5,
-                    "icon": "poll_outlined",
-                    "permissions": [
-                        "css.survey.read"
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "goods-received",
-            "label": "Goods received",
-            "type": "group",
-            "order": 21,
-            "children": [
-                {
-                    "id": "grc.default-reason-codes.v1",
-                    "label": "Default reason codes",
-                    "type": "kind",
-                    "order": 0,
-                    "path": "/grc.default-reason-codes.v1"
-                }
-            ]
-        },
-        {
-            "id": "stock-counts",
-            "label": "Stock counts",
-            "type": "group",
-            "order": 22,
-            "children": [
-                {
-                    "id": "stc.suspicious-stock-count-generator.v1",
-                    "label": "Suspicious item counts",
-                    "type": "kind",
-                    "order": 0,
-                    "path": "/stc.suspicious-stock-count-generator.v1"
-                }
-            ]
-        },
-        {
-            "id": "basket",
-            "label": "Basket",
-            "type": "group",
-            "order": 23,
-            "children": [
-                {
-                    "id": "ubm.default-price-calculation-engine.v1",
-                    "label": "Price calculation",
-                    "type": "kind",
-                    "order": 0,
-                    "path": "/ubm.default-price-calculation-engine.v1"
-                }
-            ]
-        },
-        {
             "id": "general-ledger",
-            "label": "General ledger",
+            "label": "General ledger & cash",
             "type": "group",
-            "order": 24,
+            "order": 5,
             "children": [
                 {
                     "id": "gle.tender-rules.v1",
@@ -436,22 +322,56 @@
                     "type": "kind",
                     "order": 5,
                     "path": "/gle.gift-card-rules.v1"
-                }
-            ]
-        },
-        {
-            "id": "cash-management",
-            "label": "Cash management",
-            "type": "group",
-            "order": 25,
-            "children": [
+                },
                 {
                     "id": "cmm.safe-audits-mandatory-properties.v1",
                     "label": "Safe audit properties",
                     "type": "kind",
-                    "order": 0,
+                    "order": 6,
                     "path": "/cmm.safe-audits-mandatory-properties.v1"
                 }
+            ]
+        },
+        {
+            "id": "integrations",
+            "label": "Integrations",
+            "type": "group",
+            "order": 6,
+            "children": [
+                {
+                    "id": "svi.omnium-oms-connector-config.v3",
+                    "label": "OMS – Omnium",
+                    "type": "kind",
+                    "order": 0,
+                    "path": "/svi.omnium-oms-connector-config.v3"
+                },
+                {
+                    "id": "svi.tms-config.v1",
+                    "label": "TMS Connector",
+                    "type": "kind",
+                    "order": 1,
+                    "path": "/svi.tms-config.v1"
+                }
+            ]
+        },
+        {
+            "id": "ccc-history",
+            "label": "Change history",
+            "type": "app",
+            "appId": "ccc-history",
+            "order": 7,
+            "permissions": [
+                "ccc.configuration.get"
+            ]
+        },
+        {
+            "id": "pos-config",
+            "label": "ERPOS config",
+            "type": "app",
+            "appId": "pos-config",
+            "order": 8,
+            "permissions": [
+                "ccc.configuration.get"
             ]
         }
     ]
