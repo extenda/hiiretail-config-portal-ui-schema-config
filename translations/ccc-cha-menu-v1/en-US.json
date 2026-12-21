@@ -1036,5 +1036,59 @@
   },
   "command.conditions.id.HAS_ITEMS.description": {
     "value": "Active (non-voided) items should be present in the transaction. If no items present in the transaction, the operation will fail if invoked."
+  },
+  "additionalConditions.label": {
+    "value": "Additional conditions"
+  },
+  "additionalConditions.description": {
+    "value": "Conditions on top of the ones the action already has. The menu item is enabled only when all of them are fulfilled, for example No active transaction to keep cash-office functions outside a sale."
+  },
+  "additionalConditions.id.label": {
+    "value": "Checkout Engine condition id"
+  },
+  "additionalConditions.id.description": {
+    "value": "Undocumented values can be ignored by the client. There is no expectation on clients to handle conditions until they are described in the API."
+  },
+  "additionalConditions.id.HAS_TRANSACTION": {
+    "value": "Active transaction"
+  },
+  "additionalConditions.id.HAS_TRANSACTION.description": {
+    "value": "An active transaction must exist."
+  },
+  "additionalConditions.id.NO_TRANSACTION": {
+    "value": "No active transaction"
+  },
+  "additionalConditions.id.NO_TRANSACTION.description": {
+    "value": "A transaction should not be active. If a transaction already exists, the operation will fail if invoked."
+  },
+  "additionalConditions.id.INPUT_SELECTION": {
+    "value": "Line selected"
+  },
+  "additionalConditions.id.INPUT_SELECTION.description": {
+    "value": "The operation requires an entity to be selected and passed as input. The selected entity should be passed as a parameter. If set, this implies that the HAS_TRANSACTION condition is fulfilled."
+  },
+  "additionalConditions.id.HAS_LOYALTY": {
+    "value": "Loyalty present"
+  },
+  "additionalConditions.id.HAS_LOYALTY.description": {
+    "value": "The loyalty information should be present in the transaction. If loyalty is not present, the operation will fail if invoked."
+  },
+  "additionalConditions.id.NO_LOYALTY": {
+    "value": "No loyalty"
+  },
+  "additionalConditions.id.NO_LOYALTY.description": {
+    "value": "No loyalty information should be present in the transaction. If loyalty is present, the operation will fail if invoked."
+  },
+  "additionalConditions.id.NO_TENDER": {
+    "value": "No tender"
+  },
+  "additionalConditions.id.NO_TENDER.description": {
+    "value": "No tender (payment) information should be present in the transaction. If the transaction is partially paid, the operation will fail if invoked."
+  },
+  "additionalConditions.id.HAS_ITEMS": {
+    "value": "Has items"
+  },
+  "additionalConditions.id.HAS_ITEMS.description": {
+    "value": "Active (non-voided) items should be present in the transaction. If no items present in the transaction, the operation will fail if invoked."
   }
 }
