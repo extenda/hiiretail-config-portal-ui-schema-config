@@ -68,6 +68,11 @@
               "label": "Enable B2B Customer"
             },
             {
+              "type": "Control",
+              "scope": "#/properties/pos/properties/b2bCustomer/properties/creditRequiresAgent",
+              "label": "Credit requires agent"
+            },
+            {
               "type": "HorizontalLayout",
               "elements": [
                 {
@@ -357,19 +362,9 @@
           "label": "Prompt Input",
           "elements": [
             {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/prompt/properties/decimalMonetary",
-                  "label": "Decimal Monetary Input"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/prompt/properties/integerMonetary",
-                  "label": "Integer-Only Monetary Input"
-                }
-              ]
+              "type": "Control",
+              "scope": "#/properties/pos/properties/prompt/properties/decimalMonetary",
+              "label": "Decimal Monetary Input"
             },
             {
               "type": "Control",
@@ -958,6 +953,11 @@
               "type": "Control",
               "scope": "#/properties/mpos/properties/b2bCustomer/properties/enabled",
               "label": "Enable B2B Customer"
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/mpos/properties/b2bCustomer/properties/creditRequiresAgent",
+              "label": "Credit requires agent"
             },
             {
               "type": "HorizontalLayout",

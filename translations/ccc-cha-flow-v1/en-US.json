@@ -71,12 +71,6 @@
   "#/properties/pos/properties/prompt/properties/decimalMonetary.description": {
     "value": "Enables the decimal monetary input mode, allowing interactive character-by-character editing of monetary values with a fixed decimal point. Defaults to false."
   },
-  "#/properties/pos/properties/prompt/properties/integerMonetary.label": {
-    "value": "Integer-Only Monetary Input"
-  },
-  "#/properties/pos/properties/prompt/properties/integerMonetary.description": {
-    "value": "Indicates if the monetary input should accept decimals or not."
-  },
   "#/properties/pos/properties/prompt/properties/keyboardOverrides.label": {
     "value": "Keyboard overrides"
   },
@@ -115,6 +109,12 @@
   },
   "#/properties/pos/properties/b2bCustomer/properties/enabled.description": {
     "value": "Enables the B2B customer feature."
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/creditRequiresAgent.label": {
+    "value": "Credit requires agent"
+  },
+  "#/properties/pos/properties/b2bCustomer/properties/creditRequiresAgent.description": {
+    "value": "Requires an agent for every CREDIT customer and none for CASH customers; the customer's requireAgent flag then only decides whether manual agents are allowed. Defaults to false."
   },
   "#/properties/pos/properties/b2bCustomer/properties/search.label": {
     "value": "Search"
@@ -916,6 +916,12 @@
   },
   "#/properties/mpos/properties/b2bCustomer/properties/enabled.description": {
     "value": "Enables the B2B customer feature."
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/creditRequiresAgent.label": {
+    "value": "Credit requires agent"
+  },
+  "#/properties/mpos/properties/b2bCustomer/properties/creditRequiresAgent.description": {
+    "value": "Requires an agent for every CREDIT customer and none for CASH customers; the customer's requireAgent flag then only decides whether manual agents are allowed. Defaults to false."
   },
   "#/properties/mpos/properties/b2bCustomer/properties/search.label": {
     "value": "Search"
