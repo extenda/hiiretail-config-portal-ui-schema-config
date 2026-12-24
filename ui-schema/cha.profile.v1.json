@@ -8,6 +8,9 @@
         {
           "type": "Group",
           "label": "App",
+          "options": {
+            "collapsible": true
+          },
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -69,6 +72,10 @@
         {
           "type": "Group",
           "label": "Peripherals",
+          "options": {
+            "collapsible": true,
+            "divider": true
+          },
           "elements": [
             {
               "type": "Group",
@@ -440,6 +447,9 @@
         {
           "type": "Group",
           "label": "Mode",
+          "options": {
+            "collapsible": true
+          },
           "elements": [
             {
               "type": "Control",
@@ -451,6 +461,9 @@
         {
           "type": "Group",
           "label": "Language",
+          "options": {
+            "collapsible": true
+          },
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -498,6 +511,9 @@
         {
           "type": "Group",
           "label": "App",
+          "options": {
+            "collapsible": true
+          },
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -546,6 +562,10 @@
         {
           "type": "Group",
           "label": "Peripherals",
+          "options": {
+            "collapsible": true,
+            "divider": true
+          },
           "elements": [
             {
               "type": "Group",
@@ -634,6 +654,9 @@
         {
           "type": "Group",
           "label": "Display",
+          "options": {
+            "collapsible": true
+          },
           "elements": [
             {
               "type": "HorizontalLayout",
