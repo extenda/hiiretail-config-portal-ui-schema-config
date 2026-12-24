@@ -344,6 +344,14 @@
                               "options": {
                                 "showUnfocusedDescription": true
                               }
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/additionalConditions",
+                              "i18n": "additionalConditions",
+                              "options": {
+                                "showUnfocusedDescription": true
+                              }
                             }
                           ]
                         },
@@ -866,6 +874,14 @@
                               "type": "Control",
                               "scope": "#/properties/action",
                               "i18n": "menuItemAction",
+                              "options": {
+                                "showUnfocusedDescription": true
+                              }
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/additionalConditions",
+                              "i18n": "additionalConditions",
                               "options": {
                                 "showUnfocusedDescription": true
                               }
@@ -1394,6 +1410,14 @@
                               "options": {
                                 "showUnfocusedDescription": true
                               }
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/additionalConditions",
+                              "i18n": "additionalConditions",
+                              "options": {
+                                "showUnfocusedDescription": true
+                              }
                             }
                           ]
                         },
@@ -1916,6 +1940,14 @@
                               "type": "Control",
                               "scope": "#/properties/action",
                               "i18n": "menuItemAction",
+                              "options": {
+                                "showUnfocusedDescription": true
+                              }
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/additionalConditions",
+                              "i18n": "additionalConditions",
                               "options": {
                                 "showUnfocusedDescription": true
                               }
@@ -2444,6 +2476,14 @@
                               "options": {
                                 "showUnfocusedDescription": true
                               }
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/additionalConditions",
+                              "i18n": "additionalConditions",
+                              "options": {
+                                "showUnfocusedDescription": true
+                              }
                             }
                           ]
                         },
@@ -2966,6 +3006,14 @@
                               "type": "Control",
                               "scope": "#/properties/action",
                               "i18n": "menuItemAction",
+                              "options": {
+                                "showUnfocusedDescription": true
+                              }
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/additionalConditions",
+                              "i18n": "additionalConditions",
                               "options": {
                                 "showUnfocusedDescription": true
                               }
