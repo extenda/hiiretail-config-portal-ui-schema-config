@@ -5,6 +5,7 @@
             "id": "checkout-app",
             "label": "Checkout",
             "type": "group",
+            "icon": "point_of_sale",
             "order": 0,
             "children": [
                 {
@@ -102,6 +103,7 @@
             "id": "tenders",
             "label": "Tenders & currencies",
             "type": "group",
+            "icon": "payments_outlined",
             "order": 1,
             "children": [
                 {
@@ -139,6 +141,7 @@
             "id": "cpy-card-payments",
             "label": "Card payments",
             "type": "group",
+            "icon": "card_payment",
             "order": 2,
             "children": [
                 {
@@ -221,6 +224,7 @@
             "id": "promotions",
             "label": "Promotions",
             "type": "group",
+            "icon": "local_offer",
             "order": 3,
             "children": [
                 {
@@ -250,6 +254,7 @@
             "id": "inventory",
             "label": "Inventory",
             "type": "group",
+            "icon": "inventory",
             "order": 4,
             "children": [
                 {
@@ -279,6 +284,7 @@
             "id": "general-ledger",
             "label": "General ledger & cash",
             "type": "group",
+            "icon": "account_balance_wallet",
             "order": 5,
             "children": [
                 {
@@ -336,6 +342,7 @@
             "id": "integrations",
             "label": "Integrations",
             "type": "group",
+            "icon": "code",
             "order": 6,
             "children": [
                 {
@@ -358,6 +365,7 @@
             "id": "ccc-history",
             "label": "Change history",
             "type": "app",
+            "icon": "history",
             "appId": "ccc-history",
             "order": 7,
             "permissions": [
@@ -368,6 +376,7 @@
             "id": "pos-config",
             "label": "ERPOS config",
             "type": "app",
+            "icon": "devices",
             "appId": "pos-config",
             "order": 8,
             "permissions": [

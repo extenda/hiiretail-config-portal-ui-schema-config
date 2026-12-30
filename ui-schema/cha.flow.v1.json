@@ -374,19 +374,9 @@
           "label": "Prompt Input",
           "elements": [
             {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/prompt/properties/decimalMonetary",
-                  "label": "Decimal Monetary Input"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/prompt/properties/integerMonetary",
-                  "label": "Integer-Only Monetary Input"
-                }
-              ]
+              "type": "Control",
+              "scope": "#/properties/pos/properties/prompt/properties/decimalMonetary",
+              "label": "Decimal Monetary Input"
             },
             {
               "type": "Control",
