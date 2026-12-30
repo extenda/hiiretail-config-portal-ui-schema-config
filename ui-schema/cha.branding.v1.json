@@ -7,7 +7,6 @@
       "elements": [
         {
           "type": "Group",
-          "label": "POS",
           "options": {
             "showTitle": false,
             "divider": true
@@ -233,7 +232,6 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Mobile POS",
           "options": {
             "showTitle": false,
             "divider": true

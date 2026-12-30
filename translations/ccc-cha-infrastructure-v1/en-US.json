@@ -370,11 +370,5 @@
   },
   "#/properties/mpos/properties/autoUpdate/properties/channel.stable": {
     "value": "Stable"
-  },
-  "Connectivity": {
-    "value": "Connectivity"
-  },
-  "Operations": {
-    "value": "Operations"
   }
 }

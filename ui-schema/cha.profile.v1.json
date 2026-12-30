@@ -7,7 +7,6 @@
       "elements": [
         {
           "type": "Group",
-          "label": "POS",
           "options": {
             "showTitle": false,
             "divider": true
@@ -454,7 +453,6 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Self-checkout",
           "options": {
             "showTitle": false,
             "divider": true

@@ -1,6 +1,5 @@
 {
   "type": "Group",
-  "label": "Refund rules",
   "options": { "showTitle": false },
   "elements": [
     {
