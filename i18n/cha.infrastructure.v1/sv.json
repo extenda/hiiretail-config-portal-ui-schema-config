@@ -122,5 +122,7 @@
   "#/properties/mpos/properties/connect/properties/provider.softpay": "Softpay",
   "#/properties/mpos/properties/autoUpdate/properties/channel.internal": "Interna",
   "#/properties/mpos/properties/autoUpdate/properties/channel.preview": "Förhandsversion",
-  "#/properties/mpos/properties/autoUpdate/properties/channel.stable": "Stabil"
+  "#/properties/mpos/properties/autoUpdate/properties/channel.stable": "Stabil",
+  "Connectivity": "Anslutning",
+  "Operations": "Drift"
 }
