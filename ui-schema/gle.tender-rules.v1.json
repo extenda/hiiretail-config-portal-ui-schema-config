@@ -81,6 +81,20 @@
           }
         },
         {
+          "type": "Label",
+          "text": "Reference on cashback lines (optional). It is shown on every cashback line in the export.",
+          "rule": {
+            "effect": "SHOW",
+            "condition": {
+              "scope": "#/properties/config/properties/type",
+              "schema": {
+                "type": "string",
+                "const": "CASHBACK"
+              }
+            }
+          }
+        },
+        {
           "type": "Control",
           "scope": "#/properties/config/properties/value",
           "rule": {
