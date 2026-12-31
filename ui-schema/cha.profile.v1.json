@@ -7,65 +7,71 @@
       "elements": [
         {
           "type": "Group",
-          "label": "App",
           "options": {
-            "collapsible": true
+            "showTitle": false,
+            "divider": true
           },
           "elements": [
             {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "App",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/fullscreen",
-                  "label": "Open in Fullscreen"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/fullscreen",
+                      "label": "Open in Fullscreen"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/kiosk",
+                      "label": "Kiosk Mode (hide settings button)"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/zoomFactor",
+                      "label": "Zoom Factor"
+                    }
+                  ]
                 },
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/kiosk",
-                  "label": "Kiosk Mode (hide settings button)"
+                  "type": "Label",
+                  "text": "Scan Audio Feedback"
                 },
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/zoomFactor",
-                  "label": "Zoom Factor"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/enabled",
+                      "label": "Audio Alerts"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/success/properties/enabled",
+                      "label": "Success Sound"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/error/properties/enabled",
+                      "label": "Error Sound"
+                    }
+                  ]
                 }
               ]
             },
             {
-              "type": "Label",
-              "text": "Scan Audio Feedback"
-            },
-            {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "Training mode",
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/enabled",
-                  "label": "Audio Alerts"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/success/properties/enabled",
-                  "label": "Success Sound"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/peripherals/properties/scan/properties/audio/properties/error/properties/enabled",
-                  "label": "Error Sound"
+                  "scope": "#/properties/pos/properties/trainingModeAvailable",
+                  "label": "Training Mode Available"
                 }
               ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Training mode",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/trainingModeAvailable",
-              "label": "Training Mode Available"
             }
           ]
         },
@@ -73,7 +79,6 @@
           "type": "Group",
           "label": "Peripherals",
           "options": {
-            "collapsible": true,
             "divider": true
           },
           "elements": [
@@ -372,6 +377,7 @@
                   "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/thankYou",
                   "label": "Farewell message",
                   "options": {
+                    "elementLabelProp": "text",
                     "detail": {
                       "type": "VerticalLayout",
                       "elements": [
@@ -398,6 +404,7 @@
                   "scope": "#/properties/pos/properties/peripherals/properties/lineDisplay/properties/welcome",
                   "label": "Welcome",
                   "options": {
+                    "elementLabelProp": "text",
                     "detail": {
                       "type": "VerticalLayout",
                       "elements": [
@@ -446,59 +453,62 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Mode",
           "options": {
-            "collapsible": true
+            "showTitle": false,
+            "divider": true
           },
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/sslp/properties/enabled",
-              "label": "Enable SSLP"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Language",
-          "options": {
-            "collapsible": true
-          },
-          "elements": [
-            {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "Mode",
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/sco/properties/language/properties/defaultLanguage",
-                  "label": "Default Language"
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
+                  "scope": "#/properties/sco/properties/sslp/properties/enabled",
+                  "label": "Enable SSLP"
                 }
               ]
             },
             {
-              "type": "Control",
-              "scope": "#/properties/sco/properties/language/properties/availableLanguages",
-              "label": "Available Languages",
-              "options": {
-                "detail": {
-                  "type": "VerticalLayout",
+              "type": "Group",
+              "label": "Language",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
                       "type": "Control",
-                      "scope": "#/properties/id"
+                      "scope": "#/properties/sco/properties/language/properties/defaultLanguage",
+                      "label": "Default Language"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
                     }
                   ]
                 },
-                "deletable": true
-              }
+                {
+                  "type": "Control",
+                  "scope": "#/properties/sco/properties/language/properties/availableLanguages",
+                  "label": "Available Languages",
+                  "options": {
+                    "detail": {
+                      "type": "VerticalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/id"
+                        }
+                      ]
+                    },
+                    "deletable": true
+                  }
+                }
+              ]
             }
           ]
         }
@@ -511,9 +521,6 @@
         {
           "type": "Group",
           "label": "App",
-          "options": {
-            "collapsible": true
-          },
           "elements": [
             {
               "type": "HorizontalLayout",
@@ -563,7 +570,6 @@
           "type": "Group",
           "label": "Peripherals",
           "options": {
-            "collapsible": true,
             "divider": true
           },
           "elements": [
@@ -654,9 +660,6 @@
         {
           "type": "Group",
           "label": "Display",
-          "options": {
-            "collapsible": true
-          },
           "elements": [
             {
               "type": "HorizontalLayout",

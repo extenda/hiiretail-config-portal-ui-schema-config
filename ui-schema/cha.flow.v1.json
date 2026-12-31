@@ -7,138 +7,147 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Feature Toggles",
-          "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/plu/properties/enabled",
-                  "label": "Enable PLU"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/priceVerificationEnabled",
-                  "label": "Enable Price Verification"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/eva/properties/ageVerification/properties/enabled",
-                  "label": "Enable Age Verification"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Customer Orders",
-          "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/customerOrder/properties/enabled"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/customerOrder/properties/searchEnabled"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/customerOrder/properties/cancelAllowed"
-                }
-              ]
-            }
-          ],
-          "scope": "#/properties/pos/properties/customerOrder",
           "options": {
-            "deletable": true
-          }
-        },
-        {
-          "type": "Group",
-          "label": "B2B Customer",
+            "showTitle": false,
+            "divider": true
+          },
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/b2bCustomer/properties/enabled",
-              "label": "Enable B2B Customer"
-            },
-            {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "Feature Toggles",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/b2bCustomer/properties/invoiceSettlement/properties/enabled",
-                  "label": "Enable Invoice Settlement"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/b2bCustomer/properties/invoiceSettlement/properties/itemId",
-                  "label": "Invoice Virtual Item ID"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/plu/properties/enabled",
+                      "label": "Enable PLU"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/priceVerificationEnabled",
+                      "label": "Enable Price Verification"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/eva/properties/ageVerification/properties/enabled",
+                      "label": "Enable Age Verification"
+                    }
+                  ]
                 }
               ]
             },
             {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "Customer Orders",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/b2bCustomer/properties/search/properties/autoAdvance",
-                  "label": "Auto advance"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/b2bCustomer/properties/search/properties/includeInactiveCustomers",
-                  "label": "Include inactive customers"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/customerOrder/properties/enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/customerOrder/properties/searchEnabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/customerOrder/properties/cancelAllowed"
+                    }
+                  ]
                 }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Transactions",
-          "elements": [
+              ],
+              "scope": "#/properties/pos/properties/customerOrder",
+              "options": {
+                "deletable": true
+              }
+            },
             {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "B2B Customer",
               "elements": [
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/transactions/properties/shortcutsEnabled",
-                  "label": "Enable Transaction Search Shortcut"
+                  "scope": "#/properties/pos/properties/b2bCustomer/properties/enabled",
+                  "label": "Enable B2B Customer"
                 },
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/transactions/properties/auth",
-                  "label": "Authorization Provider"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/b2bCustomer/properties/invoiceSettlement/properties/enabled",
+                      "label": "Enable Invoice Settlement"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/b2bCustomer/properties/invoiceSettlement/properties/itemId",
+                      "label": "Invoice Virtual Item ID"
+                    }
+                  ]
                 },
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/transactions/properties/internal/properties/pattern",
-                  "label": "Internal Order Number Pattern"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/b2bCustomer/properties/search/properties/autoAdvance",
+                      "label": "Auto advance"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/b2bCustomer/properties/search/properties/includeInactiveCustomers",
+                      "label": "Include inactive customers"
+                    }
+                  ]
                 }
               ]
             },
             {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "Transactions",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/transactions/properties/external/properties/enabled",
-                  "label": "Detect External Order Numbers"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/transactions/properties/shortcutsEnabled",
+                      "label": "Enable Transaction Search Shortcut"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/transactions/properties/auth",
+                      "label": "Authorization Provider"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/transactions/properties/internal/properties/pattern",
+                      "label": "Internal Order Number Pattern"
+                    }
+                  ]
                 },
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/transactions/properties/external/properties/pattern",
-                  "label": "External Order Number Pattern"
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/transactions/properties/external/properties/enabled",
+                      "label": "Detect External Order Numbers"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/transactions/properties/external/properties/pattern",
+                      "label": "External Order Number Pattern"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
                 }
               ]
             }
@@ -158,6 +167,7 @@
               "label": "Inventory Settings",
               "scope": "#/properties/pos/properties/variantSearch/properties/inventory",
               "options": {
+                "collapsible": true,
                 "defaultExpanded": false,
                 "deletable": true
               },
@@ -180,6 +190,7 @@
                   "label": "Assortment Policy Type",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentPolicyType",
                   "options": {
+                    "collapsible": true,
                     "defaultExpanded": false,
                     "deletable": true
                   },
@@ -199,6 +210,7 @@
                   "label": "Assortment Tags",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/assortmentTags",
                   "options": {
+                    "collapsible": true,
                     "defaultExpanded": false,
                     "deletable": true
                   },
@@ -218,6 +230,7 @@
                   "label": "Brand",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/brand",
                   "options": {
+                    "collapsible": true,
                     "defaultExpanded": false,
                     "deletable": true
                   },
@@ -242,6 +255,7 @@
                   "label": "Business Unit IDs",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/businessUnitIds",
                   "options": {
+                    "collapsible": true,
                     "defaultExpanded": false,
                     "deletable": true
                   },
@@ -261,6 +275,7 @@
                   "label": "Deposit & Fee Rule IDs",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/depositAndFeeRuleIds",
                   "options": {
+                    "collapsible": true,
                     "defaultExpanded": false,
                     "deletable": true
                   },
@@ -280,6 +295,7 @@
                   "label": "Tags",
                   "scope": "#/properties/pos/properties/variantSearch/properties/facetSearchParameters/properties/tags",
                   "options": {
+                    "collapsible": true,
                     "defaultExpanded": false,
                     "deletable": true
                   },
@@ -401,6 +417,7 @@
                   "label": "Lock",
                   "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/lock",
                   "options": {
+                    "collapsible": true,
                     "defaultExpanded": false,
                     "deletable": true
                   },
@@ -442,6 +459,7 @@
                   "label": "Open Item Search",
                   "scope": "#/properties/pos/properties/keyboardShortcuts/properties/keyBindings/properties/openItemSearch",
                   "options": {
+                    "collapsible": true,
                     "defaultExpanded": false,
                     "deletable": true
                   },
@@ -477,10 +495,6 @@
                       ]
                     }
                   ]
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
                 }
               ]
             },
@@ -805,103 +819,112 @@
         },
         {
           "type": "Group",
-          "label": "Loyalty",
+          "options": {
+            "showTitle": false,
+            "divider": true
+          },
           "elements": [
             {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "Loyalty",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/loyalty/properties/enabled",
-                  "label": "Enable Loyalty Card"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/loyalty/properties/enabled",
+                      "label": "Enable Loyalty Card"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/loyalty/properties/countryCodePrefix",
+                      "label": "Card Country Code Prefix"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
                 },
                 {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/loyalty/properties/countryCodePrefix",
-                  "label": "Card Country Code Prefix"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/loyalty/properties/cardReminderEnabled",
+                      "label": "Enable Card Reminder Dialog"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/loyalty/properties/cardReminderTriggers/properties/startTrip",
+                      "label": "Trigger at Trip Start"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/loyalty/properties/cardReminderTriggers/properties/startPayment",
+                      "label": "Trigger at Payment Start"
+                    }
+                  ]
                 },
                 {
-                  "type": "VerticalLayout",
-                  "elements": []
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/type",
+                      "label": "Reminder Media Type"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/sourceUrl",
+                      "label": "Reminder Media Source URL"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/loyalty/properties/qrCode/properties/enabled",
+                      "label": "Enable Loyalty QR Info"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/loyalty/properties/qrCode/properties/data",
+                      "label": "QR Code Data URL"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
                 }
               ]
             },
             {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "SSLP Rescan Rules",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/loyalty/properties/cardReminderEnabled",
-                  "label": "Enable Card Reminder Dialog"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/loyalty/properties/cardReminderTriggers/properties/startTrip",
-                  "label": "Trigger at Trip Start"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/loyalty/properties/cardReminderTriggers/properties/startPayment",
-                  "label": "Trigger at Payment Start"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/type",
-                  "label": "Reminder Media Type"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/loyalty/properties/cardReminderMediaContent/properties/sourceUrl",
-                  "label": "Reminder Media Source URL"
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/loyalty/properties/qrCode/properties/enabled",
-                  "label": "Enable Loyalty QR Info"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/loyalty/properties/qrCode/properties/data",
-                  "label": "QR Code Data URL"
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "SSLP Rescan Rules",
-          "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/sslp/properties/rescan/properties/indicateScanStatus",
-                  "label": "Indicate Scan Status"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/sco/properties/sslp/properties/rescan/properties/clearBasketOnSwitch",
-                  "label": "Clear Basket on Switch to Full Rescan"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/sslp/properties/rescan/properties/indicateScanStatus",
+                      "label": "Indicate Scan Status"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/sco/properties/sslp/properties/rescan/properties/clearBasketOnSwitch",
+                      "label": "Clear Basket on Switch to Full Rescan"
+                    }
+                  ]
                 }
               ]
             }
@@ -915,157 +938,166 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Customer Orders",
-          "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/customerOrder/properties/enabled"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/customerOrder/properties/searchEnabled"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/customerOrder/properties/cancelAllowed"
-                }
-              ]
-            }
-          ],
-          "scope": "#/properties/mpos/properties/customerOrder",
           "options": {
-            "deletable": true
-          }
-        },
-        {
-          "type": "Group",
-          "label": "B2B Customer",
+            "showTitle": false,
+            "divider": true
+          },
           "elements": [
             {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/b2bCustomer/properties/enabled",
-              "label": "Enable B2B Customer"
-            },
-            {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "Customer Orders",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/b2bCustomer/properties/invoiceSettlement/properties/enabled",
-                  "label": "Enable Invoice Settlement"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/b2bCustomer/properties/invoiceSettlement/properties/itemId",
-                  "label": "Invoice Virtual Item ID"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/b2bCustomer/properties/search/properties/autoAdvance",
-                  "label": "Auto advance"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/b2bCustomer/properties/search/properties/includeInactiveCustomers",
-                  "label": "Include inactive customers"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "PLU",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/plu/properties/enabled",
-              "label": "Enable PLU"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Transactions",
-          "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/transactions/properties/shortcutsEnabled",
-                  "label": "Enable Transaction Search Shortcut"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/transactions/properties/auth",
-                  "label": "Authorization Provider"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/transactions/properties/internal/properties/pattern",
-                  "label": "Internal Order Number Pattern"
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/transactions/properties/external/properties/enabled",
-                  "label": "Detect External Order Numbers"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/transactions/properties/external/properties/pattern",
-                  "label": "External Order Number Pattern"
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Prompt",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/prompt/properties/keyboardOverrides",
-              "label": "Keyboard overrides",
-              "options": {
-                "detail": {
-                  "type": "VerticalLayout",
+                  "type": "HorizontalLayout",
                   "elements": [
                     {
-                      "type": "HorizontalLayout",
-                      "elements": [
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/id"
-                        },
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/keyboardType"
-                        }
-                      ]
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/customerOrder/properties/enabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/customerOrder/properties/searchEnabled"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/customerOrder/properties/cancelAllowed"
+                    }
+                  ]
+                }
+              ],
+              "scope": "#/properties/mpos/properties/customerOrder",
+              "options": {
+                "deletable": true
+              }
+            },
+            {
+              "type": "Group",
+              "label": "B2B Customer",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/b2bCustomer/properties/enabled",
+                  "label": "Enable B2B Customer"
+                },
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/b2bCustomer/properties/invoiceSettlement/properties/enabled",
+                      "label": "Enable Invoice Settlement"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/b2bCustomer/properties/invoiceSettlement/properties/itemId",
+                      "label": "Invoice Virtual Item ID"
                     }
                   ]
                 },
-                "deletable": true
-              }
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/b2bCustomer/properties/search/properties/autoAdvance",
+                      "label": "Auto advance"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/b2bCustomer/properties/search/properties/includeInactiveCustomers",
+                      "label": "Include inactive customers"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "PLU",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/plu/properties/enabled",
+                  "label": "Enable PLU"
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Transactions",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/transactions/properties/shortcutsEnabled",
+                      "label": "Enable Transaction Search Shortcut"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/transactions/properties/auth",
+                      "label": "Authorization Provider"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/transactions/properties/internal/properties/pattern",
+                      "label": "Internal Order Number Pattern"
+                    }
+                  ]
+                },
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/transactions/properties/external/properties/enabled",
+                      "label": "Detect External Order Numbers"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/transactions/properties/external/properties/pattern",
+                      "label": "External Order Number Pattern"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Prompt",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/prompt/properties/keyboardOverrides",
+                  "label": "Keyboard overrides",
+                  "options": {
+                    "detail": {
+                      "type": "VerticalLayout",
+                      "elements": [
+                        {
+                          "type": "HorizontalLayout",
+                          "elements": [
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/id"
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/keyboardType"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "deletable": true
+                  }
+                }
+              ]
             }
           ]
         }

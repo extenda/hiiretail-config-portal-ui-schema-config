@@ -145,9 +145,123 @@ const checkUniqueBy = (el, node, here) => {
   }
 };
 
-const walk = (el, ctx, path, ctxId, seenControls) => {
+// Options the portal reads, per element type: the same table as `schemaNotes/knownOptions.ts` in the
+// portal (hiiretail-frontend, apps/configuration-portal). An option that is not here has no effect.
+const KNOWN_OPTIONS = {
+  Control: [
+    'defaultExpanded', 'deletable', 'detail', 'elementLabelProp', 'emptyText', 'maxItems', 'softDelete', 'sortable', 'uniqueBy',
+    'hideRequiredAsterisk', 'readOnly', 'readonly', 'showUnfocusedDescription',
+    'autocomplete', 'checkbox', 'enumSource', 'enumTenants', 'format', 'multi', 'restrict', 'slider', 'toggle', 'trim',
+    'editGuard', 'imagePreview', 'mask', 'preview', 'previewDebounceMs', 'showFilePreview', 'viewable',
+    'ampm', 'dateFormat', 'dateSaveFormat', 'dateTimeFormat', 'dateTimeSaveFormat', 'displayFormat', 'saveFormat',
+    'timeFormat', 'timeSaveFormat', 'views',
+  ],
+  Group: ['collapsible', 'defaultExpanded', 'deletable', 'divider', 'showTitle'],
+  HorizontalLayout: [],
+  VerticalLayout: [],
+  ListWithDetail: ['detail', 'elementLabelProp', 'hideRequiredAsterisk', 'softDelete', 'uniqueBy'],
+  TreeWithDetail: ['childrenProp', 'detail', 'hideRequiredAsterisk', 'idProp', 'labelProp', 'nodeTypes', 'rootFilter'],
+  Action: ['placement'],
+};
+
+const hasChoices = (node) => ['enum', 'oneOf', 'anyOf'].some((k) => Array.isArray(deref(node)?.[k]));
+
+// Arrays of fixed choices that the portal draws as checkboxes instead of a list of items.
+const isChoiceSet = (el, node, items) => {
+  const softDelete = el.options?.softDelete ?? node['x-softDelete'];
+  const props = items.properties ?? {};
+  if (typeof softDelete?.property === 'string') {
+    const idProp = softDelete.idProperty ?? 'id';
+    const flagged = [items, ...(items.oneOf ?? items.anyOf ?? []).map((b) => deref(b))]
+      .find((b) => deref(b?.properties?.[softDelete.property])?.type === 'boolean');
+    if (flagged && Array.isArray(deref(flagged.properties[idProp])?.enum)) return true;
+  }
+  return node.uniqueItems === true && Object.keys(props).join() === 'id' && hasChoices(props.id);
+};
+
+// True for an array Control that the portal draws as a list of items (Repeating items).
+const isItemList = (el, ctx) => {
+  if (el?.type !== 'Control' || typeof el.scope !== 'string') return false;
+  const node = resolve(ctx, el.scope);
+  if (node?.type !== 'array' || Array.isArray(node.items)) return false;
+  const items = deref(node.items);
+  if (!items || !(items.type === 'object' || items.oneOf || items.anyOf || items.allOf)) return false;
+  return !isChoiceSet(el, node, items);
+};
+
+const findItemList = (elements, ctx) => {
+  for (const el of elements ?? []) {
+    const found = isItemList(el, ctx) ? el : el?.type !== 'Control' && findItemList(el?.elements, ctx);
+    if (found) return found;
+  }
+  return undefined;
+};
+
+// A save sends items with an id one by one, so a new order is lost.
+const itemsHaveId = (node) => branches(node).some((b) => b.properties && 'id' in b.properties);
+
+const isMarkedCollapsible = (el) =>
+  el?.type === 'Group' && el.options?.collapsible === true && el.options.showTitle !== false;
+
+// `nest`: where the element sits, as far as opening and closing goes.
+const TOP = { insideCard: false, insideCollapsible: false, inOpenGroup: false };
+
+// Options the portal ignores in this place; it shows the same in its "Schema notes". Returns the
+// `nest` of the element's children.
+const checkIgnoredOptions = (el, ctx, here, nest) => {
+  const options = el.options ?? {};
+  for (const option of Object.keys(options)) {
+    if (KNOWN_OPTIONS[el.type] && !KNOWN_OPTIONS[el.type].includes(option)) {
+      warnings.push(`${here}: options.${option} is not known to the portal on a ${el.type}; check the spelling, or remove it`);
+    }
+  }
+  if (el.type === 'Group') {
+    const list = findItemList(el.elements, ctx);
+    const collapses = isMarkedCollapsible(el) && !nest.insideCollapsible && !list;
+    const ignored = (why) => warnings.push(`${here} "${el.label ?? ''}": options.collapsible is ignored: ${why}`);
+    if (options.collapsible === true && !collapses) {
+      if (options.showTitle === false) ignored('with showTitle: false there is no header to click');
+      else if (nest.insideCollapsible) ignored('it is inside something that already opens and closes, and only one level can');
+      else ignored(`the group holds a list (${list.label ?? list.scope}), so the items of the list collapse instead`);
+    } else if ('defaultExpanded' in options && !collapses) {
+      warnings.push(`${here} "${el.label ?? ''}": options.defaultExpanded is ignored: the group is not collapsible`);
+    }
+    if (options.deletable === true && !/^#\/properties\/./.test(el.scope ?? '')) {
+      warnings.push(`${here} "${el.label ?? ''}": options.deletable is ignored: the group needs a scope that points to an optional object`);
+    }
+    const insideCollapsible = nest.insideCollapsible || collapses;
+    return { insideCard: true, insideCollapsible, inOpenGroup: !insideCollapsible };
+  }
+  if (el.type === 'HorizontalLayout' && nest.inOpenGroup && !el.rule && el.elements?.some(isMarkedCollapsible)) {
+    warnings.push(`${here}: the layout holds collapsible groups, so its elements are stacked, one per row`);
+    return nest;
+  }
+  if (isItemList(el, ctx)) {
+    const node = resolve(ctx, el.scope);
+    if (options.sortable === true && itemsHaveId(node.items)) {
+      warnings.push(`${here}: options.sortable is ignored: the items have an id, and a save cannot keep a new order for those`);
+    }
+    if (typeof options.maxItems === 'number' && options.maxItems > node.maxItems) {
+      warnings.push(`${here}: options.maxItems is ignored: the kind allows at most ${node.maxItems}`);
+    }
+    return { insideCard: true, insideCollapsible: true, inOpenGroup: false };
+  }
+  if (el.type === 'Control') {
+    // An object: a card that collapses at the top level, a plain section inside a card.
+    const collapses = !nest.insideCard && !findItemList([options.detail], resolve(ctx, el.scope));
+    const insideCollapsible = nest.insideCollapsible || collapses;
+    return { insideCard: true, insideCollapsible, inOpenGroup: !insideCollapsible };
+  }
+  if (el.type === 'ListWithDetail' || el.type === 'TreeWithDetail') {
+    return { ...nest, insideCard: true, inOpenGroup: false };
+  }
+  return { ...nest, inOpenGroup: false };
+};
+
+const walk = (el, ctx, path, ctxId, seenControls, nest = TOP) => {
   if (!el || typeof el !== 'object') return;
   const here = `${path}${el.type ? `<${el.type}>` : ''}`;
+  const inner = checkIgnoredOptions(el, ctx, here, nest);
   if (el.rule) {
     const cs = el.rule.condition?.scope;
     const target = checkScope(ctx, cs, `${here} rule.condition`);
@@ -203,7 +317,7 @@ const walk = (el, ctx, path, ctxId, seenControls) => {
     if (el.options?.detail && node) {
       const detailCtx = node.type === 'array' ? deref(node.items) : node;
       const id = `${ctxId}>${el.scope}`;
-      walk(el.options.detail, detailCtx, `${here}.detail`, id, new Set());
+      walk(el.options.detail, detailCtx, `${here}.detail`, id, new Set(), inner);
     }
     return;
   }
@@ -213,7 +327,7 @@ const walk = (el, ctx, path, ctxId, seenControls) => {
     covered.add(`${ctxId}|${scope}`);
     if (el.options?.detail && node) {
       const detailCtx = node.type === 'array' ? deref(node.items) : node;
-      walk(el.options.detail, detailCtx, `${here}.detail`, `${ctxId}>${scope}`, new Set());
+      walk(el.options.detail, detailCtx, `${here}.detail`, `${ctxId}>${scope}`, new Set(), inner);
     }
     if (el.type === 'TreeWithDetail' && Array.isArray(el.options?.nodeTypes) && node) {
       const rootItemCtx = node.type === 'array' ? deref(node.items) : node;
@@ -232,12 +346,12 @@ const walk = (el, ctx, path, ctxId, seenControls) => {
             if (matched) ntCtx = matched;
           }
         }
-        walk(nt.detail, ntCtx, `${here}.nodeTypes[${idx}].detail`, `${ctxId}>${scope}#nt${idx}`, new Set());
+        walk(nt.detail, ntCtx, `${here}.nodeTypes[${idx}].detail`, `${ctxId}>${scope}#nt${idx}`, new Set(), inner);
       }
     }
     return;
   }
-  for (const [i, c] of (el.elements ?? []).entries()) walk(c, ctx, `${here}[${i}]`, ctxId, seenControls);
+  for (const [i, c] of (el.elements ?? []).entries()) walk(c, ctx, `${here}[${i}]`, ctxId, seenControls, inner);
 };
 
 // x-autoFill scopes live at the top of the UI schema (object root) or on the root Control (array root).

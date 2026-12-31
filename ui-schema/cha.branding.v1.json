@@ -7,187 +7,196 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Links",
+          "options": {
+            "showTitle": false,
+            "divider": true
+          },
           "elements": [
             {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "Links",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/inAppLinksEnabled",
-                  "label": "Enable In-App Link Handling"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/inAppLinksEnabled",
+                      "label": "Enable In-App Link Handling"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/externalLinks/properties/enabled",
+                      "label": "Enable External Links"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/pos/properties/externalLinks/properties/enabled",
-                  "label": "Enable External Links"
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
+                  "scope": "#/properties/pos/properties/externalLinks/properties/links",
+                  "label": "Links",
+                  "options": {
+                    "detail": {
+                      "type": "VerticalLayout",
+                      "elements": [
+                        {
+                          "type": "HorizontalLayout",
+                          "elements": [
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/id"
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/url"
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/name"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "HorizontalLayout",
+                          "elements": [
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/shareAuthorizationToken"
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/shareRetailInformation"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "deletable": true
+                  }
                 }
               ]
             },
             {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/externalLinks/properties/links",
-              "label": "Links",
-              "options": {
-                "detail": {
-                  "type": "VerticalLayout",
+              "type": "Group",
+              "label": "Wallpaper",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/wallpaperUri",
+                      "label": "Wallpaper Image URI"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Item Pictures",
+              "elements": [
+                {
+                  "type": "Control",
+                  "scope": "#/properties/pos/properties/itemPicturesEnabled",
+                  "label": "Show Item Pictures"
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Theming",
+              "elements": [
+                {
+                  "type": "Group",
+                  "label": "Colors",
                   "elements": [
                     {
                       "type": "HorizontalLayout",
                       "elements": [
                         {
                           "type": "Control",
-                          "scope": "#/properties/id"
+                          "scope": "#/properties/pos/properties/theme/properties/colors/properties/primary",
+                          "label": "Primary"
                         },
                         {
                           "type": "Control",
-                          "scope": "#/properties/url"
+                          "scope": "#/properties/pos/properties/theme/properties/colors/properties/primaryDark",
+                          "label": "Primary dark"
                         },
                         {
                           "type": "Control",
-                          "scope": "#/properties/name"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "HorizontalLayout",
-                      "elements": [
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/shareAuthorizationToken"
+                          "scope": "#/properties/pos/properties/theme/properties/colors/properties/primaryLight",
+                          "label": "Primary light"
                         },
                         {
                           "type": "Control",
-                          "scope": "#/properties/shareRetailInformation"
+                          "scope": "#/properties/pos/properties/theme/properties/colors/properties/secondary",
+                          "label": "Secondary"
                         }
                       ]
                     }
                   ]
                 },
+                {
+                  "type": "Group",
+                  "label": "Font families",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/heading",
+                          "label": "Heading"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/default",
+                          "label": "Default"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/monospace",
+                          "label": "Monospace"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/pos/properties/theme/properties/roundness",
+                      "label": "Roundness"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
+                }
+              ],
+              "scope": "#/properties/pos/properties/theme",
+              "options": {
                 "deletable": true
               }
             }
           ]
-        },
-        {
-          "type": "Group",
-          "label": "Wallpaper",
-          "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/wallpaperUri",
-                  "label": "Wallpaper Image URI"
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Item Pictures",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/pos/properties/itemPicturesEnabled",
-              "label": "Show Item Pictures"
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Theming",
-          "elements": [
-            {
-              "type": "Group",
-              "label": "Colors",
-              "elements": [
-                {
-                  "type": "HorizontalLayout",
-                  "elements": [
-                    {
-                      "type": "Control",
-                      "scope": "#/properties/pos/properties/theme/properties/colors/properties/primary",
-                      "label": "Primary"
-                    },
-                    {
-                      "type": "Control",
-                      "scope": "#/properties/pos/properties/theme/properties/colors/properties/primaryDark",
-                      "label": "Primary dark"
-                    },
-                    {
-                      "type": "Control",
-                      "scope": "#/properties/pos/properties/theme/properties/colors/properties/primaryLight",
-                      "label": "Primary light"
-                    },
-                    {
-                      "type": "Control",
-                      "scope": "#/properties/pos/properties/theme/properties/colors/properties/secondary",
-                      "label": "Secondary"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "Group",
-              "label": "Font families",
-              "elements": [
-                {
-                  "type": "HorizontalLayout",
-                  "elements": [
-                    {
-                      "type": "Control",
-                      "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/heading",
-                      "label": "Heading"
-                    },
-                    {
-                      "type": "Control",
-                      "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/default",
-                      "label": "Default"
-                    },
-                    {
-                      "type": "Control",
-                      "scope": "#/properties/pos/properties/theme/properties/fontFamilies/properties/monospace",
-                      "label": "Monospace"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/pos/properties/theme/properties/roundness",
-                  "label": "Roundness"
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
-                }
-              ]
-            }
-          ],
-          "scope": "#/properties/pos/properties/theme",
-          "options": {
-            "deletable": true
-          }
         }
       ]
     },
@@ -223,150 +232,159 @@
       "elements": [
         {
           "type": "Group",
-          "label": "Links",
-          "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/inAppLinksEnabled",
-                  "label": "Enable In-App Link Handling"
-                },
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/externalLinks/properties/enabled",
-                  "label": "Enable External Links"
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
-                }
-              ]
-            },
-            {
-              "type": "Control",
-              "scope": "#/properties/mpos/properties/externalLinks/properties/links",
-              "label": "Links",
-              "options": {
-                "detail": {
-                  "type": "VerticalLayout",
-                  "elements": [
-                    {
-                      "type": "HorizontalLayout",
-                      "elements": [
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/id"
-                        },
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/url"
-                        },
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/name"
-                        }
-                      ]
-                    },
-                    {
-                      "type": "HorizontalLayout",
-                      "elements": [
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/shareAuthorizationToken"
-                        },
-                        {
-                          "type": "Control",
-                          "scope": "#/properties/shareRetailInformation"
-                        }
-                      ]
-                    }
-                  ]
-                },
-                "deletable": true
-              }
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Wallpaper",
-          "elements": [
-            {
-              "type": "HorizontalLayout",
-              "elements": [
-                {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/wallpaperUri",
-                  "label": "Wallpaper Image URI"
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "Group",
-          "label": "Theming",
+          "options": {
+            "showTitle": false,
+            "divider": true
+          },
           "elements": [
             {
               "type": "Group",
-              "label": "Colors",
+              "label": "Links",
               "elements": [
                 {
                   "type": "HorizontalLayout",
                   "elements": [
                     {
                       "type": "Control",
-                      "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primary",
-                      "label": "Primary"
+                      "scope": "#/properties/mpos/properties/inAppLinksEnabled",
+                      "label": "Enable In-App Link Handling"
                     },
                     {
                       "type": "Control",
-                      "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primaryDark",
-                      "label": "Primary dark"
+                      "scope": "#/properties/mpos/properties/externalLinks/properties/enabled",
+                      "label": "Enable External Links"
                     },
                     {
-                      "type": "Control",
-                      "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primaryLight",
-                      "label": "Primary light"
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "type": "Control",
+                  "scope": "#/properties/mpos/properties/externalLinks/properties/links",
+                  "label": "Links",
+                  "options": {
+                    "detail": {
+                      "type": "VerticalLayout",
+                      "elements": [
+                        {
+                          "type": "HorizontalLayout",
+                          "elements": [
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/id"
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/url"
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/name"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "HorizontalLayout",
+                          "elements": [
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/shareAuthorizationToken"
+                            },
+                            {
+                              "type": "Control",
+                              "scope": "#/properties/shareRetailInformation"
+                            }
+                          ]
+                        }
+                      ]
                     },
+                    "deletable": true
+                  }
+                }
+              ]
+            },
+            {
+              "type": "Group",
+              "label": "Wallpaper",
+              "elements": [
+                {
+                  "type": "HorizontalLayout",
+                  "elements": [
                     {
                       "type": "Control",
-                      "scope": "#/properties/mpos/properties/theme/properties/colors/properties/secondary",
-                      "label": "Secondary"
+                      "scope": "#/properties/mpos/properties/wallpaperUri",
+                      "label": "Wallpaper Image URI"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
                     }
                   ]
                 }
               ]
             },
             {
-              "type": "HorizontalLayout",
+              "type": "Group",
+              "label": "Theming",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/mpos/properties/theme/properties/roundness",
-                  "label": "Roundness"
+                  "type": "Group",
+                  "label": "Colors",
+                  "elements": [
+                    {
+                      "type": "HorizontalLayout",
+                      "elements": [
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primary",
+                          "label": "Primary"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primaryDark",
+                          "label": "Primary dark"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/mpos/properties/theme/properties/colors/properties/primaryLight",
+                          "label": "Primary light"
+                        },
+                        {
+                          "type": "Control",
+                          "scope": "#/properties/mpos/properties/theme/properties/colors/properties/secondary",
+                          "label": "Secondary"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
-                  "type": "VerticalLayout",
-                  "elements": []
-                },
-                {
-                  "type": "VerticalLayout",
-                  "elements": []
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/mpos/properties/theme/properties/roundness",
+                      "label": "Roundness"
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    },
+                    {
+                      "type": "VerticalLayout",
+                      "elements": []
+                    }
+                  ]
                 }
-              ]
+              ],
+              "scope": "#/properties/mpos/properties/theme",
+              "options": {
+                "deletable": true
+              }
             }
-          ],
-          "scope": "#/properties/mpos/properties/theme",
-          "options": {
-            "deletable": true
-          }
+          ]
         }
       ]
     },
