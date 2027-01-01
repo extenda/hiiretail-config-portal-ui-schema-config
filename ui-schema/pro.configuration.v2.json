@@ -2,92 +2,127 @@
   "type": "VerticalLayout",
   "elements": [
     {
-      "type": "Control",
-      "scope": "#/properties/conflictResolution/properties/types",
-      "label": "Promotion Types"
+      "type": "Label",
+      "text": "When several promotions could discount the same item, the Promotion Engine keeps the combination that gives the customer the biggest total discount. The rules here change that for the pairs of promotion types you name. Pairs without a rule keep the best-deal behaviour, and two promotions of the same type never combine on one item."
     },
     {
-      "type": "Control",
-      "scope": "#/properties/conflictResolution/properties/relations",
-      "label": "Conflict Rules",
-      "options": {
-        "detail": {
-          "type": "VerticalLayout",
-          "elements": [
-            {
-              "type": "Control",
-              "scope": "#/properties/id",
-              "label": "ID"
-            },
-            {
-              "type": "HorizontalLayout",
+      "type": "Group",
+      "label": "1. Promotion types",
+      "elements": [
+        {
+          "type": "Label",
+          "text": "The types people can pick on a promotion, for example sale, staff or coupon. Add the types first: the rules below can only use types from this list. Renaming or removing a type does not update rules or promotions that already use it."
+        },
+        {
+          "type": "Control",
+          "scope": "#/properties/conflictResolution/properties/types",
+          "label": "Promotion types"
+        }
+      ]
+    },
+    {
+      "type": "Group",
+      "label": "2. Rules between types",
+      "elements": [
+        {
+          "type": "Label",
+          "text": "Read each rule as a sentence: [promotion type] [before / disqualifies] [conflicting type]. Use one rule per pair, never pair a type with itself, and do not build circles (A before B, B before A)."
+        },
+        {
+          "type": "ListWithDetail",
+          "scope": "#/properties/conflictResolution/properties/relations",
+          "label": "Rules",
+          "options": {
+            "elementLabelProp": ["id", "promotionType"],
+            "detail": {
+              "type": "VerticalLayout",
               "elements": [
                 {
-                  "type": "Control",
-                  "scope": "#/properties/promotionType",
-                  "label": "Promotion Type",
-                  "options": {
-                    "enumSource": {
-                      "type": "formField",
-                      "path": "conflictResolution.types"
+                  "type": "HorizontalLayout",
+                  "elements": [
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/promotionType",
+                      "label": "Promotion type",
+                      "options": {
+                        "enumSource": {
+                          "type": "formField",
+                          "path": "conflictResolution.types"
+                        }
+                      }
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/strategy",
+                      "label": "Strategy"
+                    },
+                    {
+                      "type": "Control",
+                      "scope": "#/properties/conflictingType",
+                      "label": "Conflicting type",
+                      "options": {
+                        "enumSource": {
+                          "type": "formField",
+                          "path": "conflictResolution.types"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "Label",
+                  "text": "Before: both discounts are given. The promotion type is applied first, on the full price, and the conflicting type on what is left.",
+                  "rule": {
+                    "effect": "SHOW",
+                    "condition": {
+                      "scope": "#/properties/strategy",
+                      "schema": {
+                        "const": "BEFORE"
+                      }
+                    }
+                  }
+                },
+                {
+                  "type": "Label",
+                  "text": "Disqualifies: only the promotion type's discount is given. The conflicting type is removed, even if it would have been the bigger discount.",
+                  "rule": {
+                    "effect": "SHOW",
+                    "condition": {
+                      "scope": "#/properties/strategy",
+                      "schema": {
+                        "const": "DISQUALIFIES"
+                      }
                     }
                   }
                 },
                 {
                   "type": "Control",
-                  "scope": "#/properties/conflictingType",
-                  "label": "Conflicting Type",
-                  "options": {
-                    "enumSource": {
-                      "type": "formField",
-                      "path": "conflictResolution.types"
-                    }
-                  }
+                  "scope": "#/properties/id",
+                  "label": "Rule name"
                 },
                 {
-                  "type": "Control",
-                  "scope": "#/properties/strategy",
-                  "label": "Strategy"
+                  "type": "Label",
+                  "text": "The rule name is shown in the list and must be unique. Say what the rule does, for example sale-before-extrasale."
                 }
               ]
-            },
-            {
-              "type": "Label",
-              "text": "Before: in a 1:1 conflict between these two, both rewards are allowed to trigger after each other — the promotion type's reward is triggered before the conflicting type's.",
-              "rule": {
-                "effect": "SHOW",
-                "condition": {
-                  "scope": "#/properties/strategy",
-                  "schema": {
-                    "const": "BEFORE"
-                  }
-                }
-              }
-            },
-            {
-              "type": "Label",
-              "text": "Disqualifies: in a 1:1 conflict, the promotion type disqualifies the conflicting type — only the promotion type's reward is triggered.",
-              "rule": {
-                "effect": "SHOW",
-                "condition": {
-                  "scope": "#/properties/strategy",
-                  "schema": {
-                    "const": "DISQUALIFIES"
-                  }
-                }
-              }
             }
-          ]
+          }
         }
-      }
+      ]
     },
     {
-      "type": "Control",
-      "scope": "#/properties/conflictResolution/properties/validFrom",
-      "label": "Valid From",
-      "options": {
-        "saveFormat": "iso-utc"
-      }
+      "type": "Group",
+      "label": "3. Valid from",
+      "elements": [
+        {
+          "type": "Control",
+          "scope": "#/properties/conflictResolution/properties/validFrom",
+          "label": "These rules apply from",
+          "options": {
+            "saveFormat": "iso-utc"
+          }
+        }
+      ]
     }
   ]
 }
